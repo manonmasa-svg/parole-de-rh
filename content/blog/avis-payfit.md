@@ -2,7 +2,7 @@
 title: "Avis PayFit : que vaut ce logiciel de paie ?"
 translationKey: "article-avis-payfit"
 date: 2026-10-30T08:00:00+01:00
-lastmod: 2026-10-30T08:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "Avis PayFit : offres et prix publiés, paie réalisée par ses experts, limites, sécurité et IA du logiciel de paie."
 categories: ["Avis"]
 tags: ["PayFit", "avis PayFit", "logiciel de paie", "tarifs PayFit", "paie externalisée"]
@@ -12,9 +12,9 @@ imageAlt: "Dirigeante souriante travaillant sur un ordinateur portable dans un b
 imageCredit: "Photo : Cabri Caldwell sur Unsplash"
 faq:
   - question: "Quel avis sur le logiciel de paie PayFit ?"
-    answer: "PayFit se distingue par un service de paie réalisé par ses experts : l'éditeur annonce produire les bulletins et les déclarations sociales et porter la responsabilité de leur conformité. Le 29 octobre 2026, sa page d'offres publiait des prix pour les très petites entreprises, de 20 à 30 euros hors taxes par collaborateur et par mois plus un abonnement de 49 euros, sans engagement. Ses limites : certaines conventions collectives (BTP, agriculture, paysagisme, agents commerciaux immobiliers) ne sont pas encore intégrées et l'outre-mer n'est pas couvert."
+    answer: "PayFit se distingue par un service de paie réalisé par ses experts : l'éditeur annonce produire les bulletins et les déclarations sociales et porter la responsabilité de leur conformité. Le 28 novembre 2026, sa page d'offres publiait des prix pour les très petites entreprises, de 20 à 32 euros hors taxes par collaborateur et par mois plus un abonnement de 49 euros, sans engagement. Ses limites : certaines conventions collectives (BTP, agriculture, paysagisme, agents commerciaux immobiliers) ne sont pas encore intégrées et l'outre-mer n'est pas couvert."
   - question: "Combien coûte PayFit ?"
-    answer: "Le 29 octobre 2026, avec un simulateur réglé sur 3 collaborateurs, PayFit affichait 26 euros hors taxes par collaborateur et par mois pour l'offre Starter (première paie), puis 20, 27 ou 30 euros par collaborateur selon l'offre, plus un abonnement mensuel de 49 euros. Pour 3 collaborateurs, le total va de 78 à 139 euros hors taxes par mois. À partir de 10 collaborateurs, l'éditeur propose de demander une démonstration."
+    answer: "Le 28 novembre 2026, avec un simulateur réglé sur 3 collaborateurs, PayFit affichait 27 euros hors taxes par collaborateur et par mois pour l'offre Starter (première paie), puis 20, 27 ou 32 euros par collaborateur selon l'offre, plus un abonnement mensuel de 49 euros. Pour 3 collaborateurs, le total va de 81 à 145 euros hors taxes par mois. À partir de 10 collaborateurs, l'éditeur propose de demander une démonstration."
   - question: "PayFit fait-il la paie à la place de l'entreprise ?"
     answer: "Oui, selon l'éditeur. Ses offres annoncent une paie produite par ses experts, une prise en charge des démarches auprès des organismes et une conformité garantie : PayFit indique porter la responsabilité des paies et des déclarations. L'entreprise valide les montants avant de verser les salaires."
   - question: "Où sont hébergées les données de PayFit ?"
@@ -23,7 +23,7 @@ faq:
 
 > **En bref :**
 > 1. **PayFit** est un logiciel et un service de paie qui déclare 22 000 entreprises clientes. Ses offres vont de la création d'entreprise jusqu'aux entreprises de plus de 1 000 collaborateurs (relevé du 29 octobre 2026).
-> 2. Pour une très petite entreprise, les prix publiés vont de 20 à 30 € HT par collaborateur et par mois, plus un abonnement de 49 €, sans engagement. L'offre Starter, pour une première paie, coûte 26 € par collaborateur sans abonnement.
+> 2. Pour une très petite entreprise, les prix publiés vont de 20 à 32 € HT par collaborateur et par mois, plus un abonnement de 49 €, sans engagement. L'offre Starter, pour une première paie, coûte 27 € par collaborateur sans abonnement (prix relevés le 28 novembre 2026).
 > 3. Ses experts produisent la paie et les déclarations sociales, et l'éditeur annonce en porter la responsabilité.
 > 4. Les données sont hébergées en France et PayFit est certifié ISO 27001. Certaines conventions collectives (BTP, agriculture) et l'outre-mer ne sont pas encore couverts.
 
@@ -46,14 +46,14 @@ Ces chiffres sont déclarés par l'éditeur. Deux d'entre eux varient selon la p
 
 ## Les offres et les prix de PayFit
 
-PayFit publie désormais ses prix sur sa page d'offres, ce qui n'était pas le cas sur les pages consultées le 12 octobre 2026. Le simulateur de la page est réglé par défaut sur 3 collaborateurs ; un collaborateur désigne toute personne qui reçoit un bulletin de paie, dirigeant, stagiaires et alternants compris.
+PayFit publie désormais ses prix sur sa page d'offres, ce qui n'était pas le cas sur les pages consultées le 12 octobre 2026. Le simulateur de la page est réglé par défaut sur 3 collaborateurs ; un collaborateur désigne toute personne qui reçoit un bulletin de paie, dirigeant, stagiaires et alternants compris. Les prix ci-dessous ont été relevés le 28 novembre 2026 : depuis le relevé du 29 octobre, l'offre Starter est passée de 26 à 27 € et l'offre RH+ de 30 à 32 € par collaborateur.
 
 | Offre | Prix par collaborateur et par mois (HT) | Abonnement mensuel (HT) | Total pour 3 collaborateurs (HT) |
 |---|---|---|---|
-| Starter (première paie) | 26 € | Aucun | 78 € |
+| Starter (première paie) | 27 € | Aucun | 81 € |
 | Paie | 20 € | 49 € | 109 € |
 | Paie avancée | 27 € | 49 € | 130 € |
-| RH+ | 30 € | 49 € | 139 € |
+| RH+ | 32 € | 49 € | 145 € |
 
 Toutes ces offres sont présentées sans engagement, avec des frais de mise en place offerts. L'abonnement mensuel couvre l'automatisation des déclarations sociales, la veille légale et conventionnelle et la gestion des entrées et sorties de salariés.
 
@@ -140,14 +140,14 @@ Pour une entreprise qui ne veut pas produire sa paie elle-même, PayFit répond 
 <details>
 <summary>Quel avis sur le logiciel de paie PayFit ?</summary>
 
-PayFit se distingue par un service de paie réalisé par ses experts : l'éditeur annonce produire les bulletins et les déclarations sociales et porter la responsabilité de leur conformité. Le 29 octobre 2026, sa page d'offres publiait des prix pour les très petites entreprises, de 20 à 30 euros hors taxes par collaborateur et par mois plus un abonnement de 49 euros, sans engagement. Ses limites : certaines conventions collectives (BTP, agriculture, paysagisme, agents commerciaux immobiliers) ne sont pas encore intégrées et l'outre-mer n'est pas couvert.
+PayFit se distingue par un service de paie réalisé par ses experts : l'éditeur annonce produire les bulletins et les déclarations sociales et porter la responsabilité de leur conformité. Le 28 novembre 2026, sa page d'offres publiait des prix pour les très petites entreprises, de 20 à 32 euros hors taxes par collaborateur et par mois plus un abonnement de 49 euros, sans engagement. Ses limites : certaines conventions collectives (BTP, agriculture, paysagisme, agents commerciaux immobiliers) ne sont pas encore intégrées et l'outre-mer n'est pas couvert.
 
 </details>
 
 <details>
 <summary>Combien coûte PayFit ?</summary>
 
-Le 29 octobre 2026, avec un simulateur réglé sur 3 collaborateurs, PayFit affichait 26 euros hors taxes par collaborateur et par mois pour l'offre Starter (première paie), puis 20, 27 ou 30 euros par collaborateur selon l'offre, plus un abonnement mensuel de 49 euros. Pour 3 collaborateurs, le total va de 78 à 139 euros hors taxes par mois. À partir de 10 collaborateurs, l'éditeur propose de demander une démonstration.
+Le 28 novembre 2026, avec un simulateur réglé sur 3 collaborateurs, PayFit affichait 27 euros hors taxes par collaborateur et par mois pour l'offre Starter (première paie), puis 20, 27 ou 32 euros par collaborateur selon l'offre, plus un abonnement mensuel de 49 euros. Pour 3 collaborateurs, le total va de 81 à 145 euros hors taxes par mois. À partir de 10 collaborateurs, l'éditeur propose de demander une démonstration.
 
 </details>
 
@@ -167,7 +167,7 @@ Selon sa page sécurité, consultée le 29 octobre 2026, PayFit héberge toutes 
 
 ## Sources
 
-- PayFit, [Nos offres](https://payfit.com/fr/nos-offres/), page consultée le 29 octobre 2026.
+- PayFit, [Nos offres](https://payfit.com/fr/nos-offres/), page consultée le 29 octobre et le 28 novembre 2026.
 - PayFit, [page d'accueil](https://payfit.com/fr/), consultée le 29 octobre 2026.
 - PayFit, [Sécurité](https://payfit.com/fr/securite/), page consultée le 29 octobre 2026.
 - PayFit, [Service de paie ETI](https://payfit.com/fr/service-paie-eti/), page consultée le 29 octobre 2026.

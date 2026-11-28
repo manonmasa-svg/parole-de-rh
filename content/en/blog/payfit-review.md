@@ -2,7 +2,7 @@
 title: "PayFit review: is this payroll software worth it?"
 translationKey: "article-avis-payfit"
 date: 2026-10-30T08:00:00+01:00
-lastmod: 2026-10-30T08:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "PayFit review: published plans and prices, payroll run by its experts, limits, security and AI of the French payroll software."
 categories: ["Reviews"]
 tags: ["PayFit", "PayFit review", "payroll software", "PayFit pricing", "outsourced payroll"]
@@ -12,9 +12,9 @@ imageAlt: "Smiling business owner working on a laptop in a bright office, in fro
 imageCredit: "Photo: Cabri Caldwell on Unsplash"
 faq:
   - question: "What is the verdict on PayFit payroll software?"
-    answer: "PayFit stands out for a payroll service run by its experts: the vendor says it produces payslips and social security returns and takes responsibility for their compliance. On 29 October 2026, its plans page published prices for very small businesses, from €20 to €30 excluding VAT per employee per month plus a €49 subscription, with no commitment. Its limits: some collective agreements (construction, agriculture, landscaping, real estate sales agents) are not yet covered, and French overseas departments are not served."
+    answer: "PayFit stands out for a payroll service run by its experts: the vendor says it produces payslips and social security returns and takes responsibility for their compliance. On 28 November 2026, its plans page published prices for very small businesses, from €20 to €32 excluding VAT per employee per month plus a €49 subscription, with no commitment. Its limits: some collective agreements (construction, agriculture, landscaping, real estate sales agents) are not yet covered, and French overseas departments are not served."
   - question: "How much does PayFit cost?"
-    answer: "On 29 October 2026, with a simulator set to 3 employees, PayFit showed €26 excluding VAT per employee per month for the Starter plan (first payroll), then €20, €27 or €30 per employee depending on the plan, plus a €49 monthly subscription. For 3 employees, the total ranges from €78 to €139 excluding VAT per month. From 10 employees, the vendor invites companies to request a demo."
+    answer: "On 28 November 2026, with a simulator set to 3 employees, PayFit showed €27 excluding VAT per employee per month for the Starter plan (first payroll), then €20, €27 or €32 per employee depending on the plan, plus a €49 monthly subscription. For 3 employees, the total ranges from €81 to €145 excluding VAT per month. From 10 employees, the vendor invites companies to request a demo."
   - question: "Does PayFit run payroll for the company?"
     answer: "Yes, according to the vendor. Its plans announce payroll produced by its experts, handling of formalities with the authorities and guaranteed compliance: PayFit states that it takes responsibility for payrolls and returns. The company approves the amounts before paying salaries."
   - question: "Where is PayFit data hosted?"
@@ -23,7 +23,7 @@ faq:
 
 > **In short:**
 > 1. **PayFit** is a French payroll software and service that claims 22,000 customer companies. Its plans range from new businesses to companies with more than 1,000 employees (checked on 29 October 2026).
-> 2. For a very small business, published prices range from €20 to €30 excluding VAT per employee per month, plus a €49 subscription, with no commitment. The Starter plan, for a first payroll, costs €26 per employee with no subscription.
+> 2. For a very small business, published prices range from €20 to €32 excluding VAT per employee per month, plus a €49 subscription, with no commitment. The Starter plan, for a first payroll, costs €27 per employee with no subscription (prices checked on 28 November 2026).
 > 3. Its experts produce payroll and social security returns, and the vendor says it takes responsibility for them.
 > 4. Data is hosted in France and PayFit is ISO 27001 certified. Some collective agreements (construction, agriculture) and French overseas departments are not yet covered.
 
@@ -46,14 +46,14 @@ These figures are declared by the vendor. Two of them vary depending on the page
 
 ## PayFit plans and prices
 
-PayFit now publishes its prices on its plans page, which was not the case on the pages consulted on 12 October 2026. The page's simulator is set to 3 employees by default; an employee means anyone who receives a payslip, including the director, interns and apprentices.
+PayFit now publishes its prices on its plans page, which was not the case on the pages consulted on 12 October 2026. The page's simulator is set to 3 employees by default; an employee means anyone who receives a payslip, including the director, interns and apprentices. The prices below were checked on 28 November 2026: since the 29 October check, the Starter plan has risen from €26 to €27 and the HR+ plan from €30 to €32 per employee.
 
 | Plan | Price per employee per month (excl. VAT) | Monthly subscription (excl. VAT) | Total for 3 employees (excl. VAT) |
 |---|---|---|---|
-| Starter (first payroll) | €26 | None | €78 |
+| Starter (first payroll) | €27 | None | €81 |
 | Payroll | €20 | €49 | €109 |
 | Advanced payroll | €27 | €49 | €130 |
-| HR+ | €30 | €49 | €139 |
+| HR+ | €32 | €49 | €145 |
 
 All these plans are presented with no commitment and free set-up. The monthly subscription covers automated social security returns, legal and collective-agreement monitoring, and handling of employee arrivals and departures.
 
@@ -140,14 +140,14 @@ For a company that does not want to produce its own payroll, PayFit meets that n
 <details>
 <summary>What is the verdict on PayFit payroll software?</summary>
 
-PayFit stands out for a payroll service run by its experts: the vendor says it produces payslips and social security returns and takes responsibility for their compliance. On 29 October 2026, its plans page published prices for very small businesses, from €20 to €30 excluding VAT per employee per month plus a €49 subscription, with no commitment. Its limits: some collective agreements (construction, agriculture, landscaping, real estate sales agents) are not yet covered, and French overseas departments are not served.
+PayFit stands out for a payroll service run by its experts: the vendor says it produces payslips and social security returns and takes responsibility for their compliance. On 28 November 2026, its plans page published prices for very small businesses, from €20 to €32 excluding VAT per employee per month plus a €49 subscription, with no commitment. Its limits: some collective agreements (construction, agriculture, landscaping, real estate sales agents) are not yet covered, and French overseas departments are not served.
 
 </details>
 
 <details>
 <summary>How much does PayFit cost?</summary>
 
-On 29 October 2026, with a simulator set to 3 employees, PayFit showed €26 excluding VAT per employee per month for the Starter plan (first payroll), then €20, €27 or €30 per employee depending on the plan, plus a €49 monthly subscription. For 3 employees, the total ranges from €78 to €139 excluding VAT per month. From 10 employees, the vendor invites companies to request a demo.
+On 28 November 2026, with a simulator set to 3 employees, PayFit showed €27 excluding VAT per employee per month for the Starter plan (first payroll), then €20, €27 or €32 per employee depending on the plan, plus a €49 monthly subscription. For 3 employees, the total ranges from €81 to €145 excluding VAT per month. From 10 employees, the vendor invites companies to request a demo.
 
 </details>
 
@@ -167,7 +167,7 @@ According to its security page, consulted on 29 October 2026, PayFit hosts all i
 
 ## Sources
 
-- PayFit, [Nos offres](https://payfit.com/fr/nos-offres/) (plans), page consulted on 29 October 2026.
+- PayFit, [Nos offres](https://payfit.com/fr/nos-offres/) (plans), page consulted on 29 October and 28 November 2026.
 - PayFit, [home page](https://payfit.com/fr/), consulted on 29 October 2026.
 - PayFit, [Sécurité](https://payfit.com/fr/securite/) (security), page consulted on 29 October 2026.
 - PayFit, [Service de paie ETI](https://payfit.com/fr/service-paie-eti/) (payroll service for mid-sized companies), page consulted on 29 October 2026.

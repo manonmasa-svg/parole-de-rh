@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel RH ?"
 translationKey: "article-meilleur-logiciel-rh"
 date: 2026-10-07T14:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "Meilleur logiciel RH : Lucca, Eurécia, PayFit, Kelio et Factorial comparés sur les tarifs et périmètres publiés par les éditeurs."
 categories: ["Comparatifs"]
 tags: ["logiciel RH", "SIRH", "comparatif", "Lucca", "Kelio", "Eurécia", "Factorial", "PayFit"]
@@ -12,7 +12,7 @@ imageAlt: "Écran affichant un tableau de bord avec des graphiques et des indica
 imageCredit: "Photo : Luke Chesser sur Unsplash"
 faq:
   - question: "Quel est le meilleur logiciel RH ?"
-    answer: "Il n'existe pas de meilleur logiciel RH dans l'absolu : tout dépend du besoin. Sur les critères vérifiables retenus ici (transparence des tarifs, engagement, périmètre publié), Lucca arrive en tête, devant Eurécia, PayFit, Kelio et Factorial. Lucca publie un prix pour chacun de ses modules et annonce un abonnement sans durée d'engagement. Eurécia se distingue par un prix d'entrée public et un essai sans engagement, PayFit par sa spécialisation dans la paie et une grille de prix publiée sans engagement, Kelio par sa grille par taille d'entreprise et son hébergement en France malgré un engagement initial de 3 ans et Factorial par un prix d'entrée public. Ce classement repose sur les informations publiées par les éditeurs le 7 octobre 2026, mises à jour le 5 novembre 2026, pas sur un test des logiciels."
+    answer: "Il n'existe pas de meilleur logiciel RH dans l'absolu : tout dépend du besoin. Sur les critères vérifiables retenus ici (transparence des tarifs, engagement, périmètre publié), Lucca arrive en tête, devant Eurécia, PayFit, Kelio et Factorial. Lucca publie un prix pour chacun de ses modules et annonce un abonnement sans durée d'engagement. Eurécia se distingue par un prix d'entrée public et un essai sans engagement, PayFit par sa spécialisation dans la paie et une grille de prix publiée sans engagement, Kelio par sa grille par taille d'entreprise et son hébergement en France malgré un engagement initial de 3 ans et Factorial par un prix d'entrée public. Ce classement repose sur les informations publiées par les éditeurs le 7 octobre 2026, mises à jour les 5 et 28 novembre 2026, pas sur un test des logiciels."
   - question: "Combien coûte un logiciel RH ?"
     answer: "Le 5 novembre 2026, le prix d'entrée le plus bas était celui de Factorial, à partir de 2,9 euros par utilisateur et par mois (le titre de sa page de tarifs indiquait 6,5 euros). Kelio affiche sa première formule à partir de 3,05 euros hors taxes par salarié et par mois pour 50 salariés, et Eurécia son offre Business à partir de 4,20 euros hors taxes par collaborateur et par mois. Lucca facture par module, par exemple 3,21 euros hors taxes pour le socle RH dans une entreprise de plus de 100 collaborateurs. Ces prix ne sont pas directement comparables : ils ne couvrent ni le même périmètre ni la même taille d'entreprise."
   - question: "Quelle différence entre un logiciel RH et un logiciel de paie ?"
@@ -22,19 +22,19 @@ faq:
 ---
 
 > **En bref :**
-> 1. Il n'existe pas de **meilleur logiciel RH** universel. Ce comparatif classe Lucca, Eurécia, PayFit, Kelio et Factorial sur des critères vérifiables, relevés sur les sites des éditeurs le 7 octobre 2026 et mis à jour le 5 novembre 2026.
+> 1. Il n'existe pas de **meilleur logiciel RH** universel. Ce comparatif classe Lucca, Eurécia, PayFit, Kelio et Factorial sur des critères vérifiables, relevés sur les sites des éditeurs le 7 octobre 2026 et mis à jour les 5 et 28 novembre 2026.
 > 2. Lucca arrive en tête sur ces critères : un prix public pour chaque module, un abonnement sans durée d'engagement et plus de 300 intégrations annoncées.
 > 3. Les prix d'entrée publiés vont de 2,9 euros par utilisateur et par mois (Factorial, relevé du 5 novembre 2026) à 4,20 euros hors taxes par collaborateur et par mois (Eurécia). Ils ne couvrent pas le même périmètre.
 > 4. Le bon choix dépend du besoin principal : paie, gestion des temps, talents ou administration du personnel.
 
 ## Tableau comparatif des meilleurs logiciels RH
 
-Les informations ci-dessous ont été relevées le 7 octobre 2026 sur les pages publiques des éditeurs. Le prix de Factorial et les conditions d'engagement ont été mis à jour le 5 novembre 2026. La mention « non relevé » signale une information qui ne figurait pas sur les pages consultées.
+Les informations ci-dessous ont été relevées le 7 octobre 2026 sur les pages publiques des éditeurs. Le prix de Factorial et les conditions d'engagement ont été mis à jour le 5 novembre 2026, les prix de PayFit le 28 novembre 2026. La mention « non relevé » signale une information qui ne figurait pas sur les pages consultées.
 
 | Critère | Lucca | Eurécia | PayFit | Kelio | Factorial |
 |---|---|---|---|---|---|
-| Prix public | Un prix par module | Prix d'entrée de l'offre Business | Grille par offre (relevé du 5 novembre 2026) | Grille par formule et par taille | Prix d'entrée |
-| Prix relevé | 3,21 € HT par collaborateur et par mois pour le socle RH (plus de 100 collaborateurs) | À partir de 4,20 € HT par collaborateur et par mois | De 20 à 30 € HT par collaborateur et par mois + 49 € d'abonnement, ou 26 € sans abonnement (première paie) | À partir de 3,05 € HT par salarié et par mois (50 salariés) | À partir de 2,9 € par utilisateur et par mois (6,5 € dans le titre de la page) |
+| Prix public | Un prix par module | Prix d'entrée de l'offre Business | Grille par offre (relevé du 28 novembre 2026) | Grille par formule et par taille | Prix d'entrée |
+| Prix relevé | 3,21 € HT par collaborateur et par mois pour le socle RH (plus de 100 collaborateurs) | À partir de 4,20 € HT par collaborateur et par mois | De 20 à 32 € HT par collaborateur et par mois + 49 € d'abonnement, ou 27 € sans abonnement (première paie) | À partir de 3,05 € HT par salarié et par mois (50 salariés) | À partir de 2,9 € par utilisateur et par mois (6,5 € dans le titre de la page) |
 | Mode de tarification | Par module, coût unitaire dégressif | Dégressif selon l'effectif | Offres par taille d'entreprise | Modulaire et dégressif | Plan sur mesure |
 | Engagement | Sans durée d'engagement | Essai sans engagement, conditions de l'abonnement fixées dans le contrat | Sans engagement | 3 ans au départ, puis reconduction annuelle | Abonnement annulable à tout moment |
 | Essai gratuit | Non relevé | Oui, 30 jours | Oui | Non relevé | Oui |
@@ -61,7 +61,7 @@ Désigner le **meilleur logiciel RH** suppose de dire sur quels critères. Les a
 |---|---|---|
 | 1 | Lucca | Seul éditeur du comparatif à publier un prix pour chaque module, avec un abonnement annoncé sans durée d'engagement |
 | 2 | Eurécia | Prix d'entrée public, essai gratuit de 30 jours sans engagement et périmètre RH large, de l'administration aux talents |
-| 3 | PayFit | Grille de prix publiée par offre et offres sans engagement (relevé du 5 novembre 2026), paie au cœur de l'offre complétée par des modules RH |
+| 3 | PayFit | Grille de prix publiée par offre et offres sans engagement (relevé du 28 novembre 2026), paie au cœur de l'offre complétée par des modules RH |
 | 4 | Kelio | Grille publiée par formule et par taille d'entreprise, support et hébergement annoncés en France, mais engagement initial de 3 ans |
 | 5 | Factorial | Prix d'entrée public et essai gratuit, périmètre qui dépasse les RH, mais deux prix d'entrée différents sur sa page de tarifs |
 
@@ -114,7 +114,7 @@ Les produits listés couvrent le portail RH, les congés, les temps et activité
 
 PayFit se présente d'abord comme un logiciel de paie : bulletins, [DSN (déclaration sociale nominative)]({{< relref "dsn-definition.md" >}}) et déclarations événementielles. Des modules RH complètent l'offre : congés et absences, gestion des temps, entretiens, notes de frais.
 
-Le 5 novembre 2026, sa page Nos offres publiait une grille hors taxes : 26 euros par collaborateur et par mois sans abonnement pour une entreprise qui réalise sa première paie, puis 20, 27 ou 30 euros par collaborateur et par mois selon l'offre, plus 49 euros d'abonnement mensuel. Les offres sont annoncées sans engagement. Le 7 octobre 2026, seul le tarif de 26 euros figurait sur la page consultée. L'éditeur déclare 22 000 entreprises clientes et propose un essai gratuit.
+Le 28 novembre 2026, sa page Nos offres publiait une grille hors taxes : 27 euros par collaborateur et par mois sans abonnement pour une entreprise qui réalise sa première paie, puis 20, 27 ou 32 euros par collaborateur et par mois selon l'offre, plus 49 euros d'abonnement mensuel. Les offres sont annoncées sans engagement. Le 7 octobre 2026, seul le tarif de 26 euros figurait sur la page consultée. L'éditeur déclare 22 000 entreprises clientes et propose un essai gratuit.
 
 ### Kelio : la gestion des temps et l'hébergement en France
 
@@ -173,7 +173,7 @@ Le premier besoin est souvent la paie. PayFit et l'offre Starter d'Eurécia cibl
 <details>
 <summary>Quel est le meilleur logiciel RH ?</summary>
 
-Il n'existe pas de meilleur logiciel RH dans l'absolu : tout dépend du besoin. Sur les critères vérifiables retenus ici (transparence des tarifs, engagement, périmètre publié), Lucca arrive en tête, devant Eurécia, PayFit, Kelio et Factorial. Lucca publie un prix pour chacun de ses modules et annonce un abonnement sans durée d'engagement. Eurécia se distingue par un prix d'entrée public et un essai sans engagement, PayFit par sa spécialisation dans la paie et une grille de prix publiée sans engagement, Kelio par sa grille par taille d'entreprise et son hébergement en France malgré un engagement initial de 3 ans et Factorial par un prix d'entrée public. Ce classement repose sur les informations publiées par les éditeurs le 7 octobre 2026, mises à jour le 5 novembre 2026, pas sur un test des logiciels.
+Il n'existe pas de meilleur logiciel RH dans l'absolu : tout dépend du besoin. Sur les critères vérifiables retenus ici (transparence des tarifs, engagement, périmètre publié), Lucca arrive en tête, devant Eurécia, PayFit, Kelio et Factorial. Lucca publie un prix pour chacun de ses modules et annonce un abonnement sans durée d'engagement. Eurécia se distingue par un prix d'entrée public et un essai sans engagement, PayFit par sa spécialisation dans la paie et une grille de prix publiée sans engagement, Kelio par sa grille par taille d'entreprise et son hébergement en France malgré un engagement initial de 3 ans et Factorial par un prix d'entrée public. Ce classement repose sur les informations publiées par les éditeurs le 7 octobre 2026, mises à jour les 5 et 28 novembre 2026, pas sur un test des logiciels.
 
 </details>
 
@@ -204,4 +204,4 @@ Parmi les éditeurs comparés, trois publient une offre destinée aux très peti
 - Kelio, page Tarifs (kelio.com/fr/tarifs.html), consultée le 7 octobre et le 5 novembre 2026.
 - Eurécia, page Offres et tarifs (eurecia.com/tarifs) et page d'accueil, consultées le 7 octobre 2026, page Offres et tarifs revue le 5 novembre 2026.
 - Factorial, page Tarifs (factorial.fr/tarifs), consultée le 7 octobre et le 5 novembre 2026.
-- PayFit, page d'accueil (payfit.com/fr), consultée le 7 octobre 2026, et page Nos offres (payfit.com/fr/nos-offres), consultée le 5 novembre 2026.
+- PayFit, page d'accueil (payfit.com/fr), consultée le 7 octobre 2026, et page Nos offres (payfit.com/fr/nos-offres), consultée le 5 et le 28 novembre 2026.

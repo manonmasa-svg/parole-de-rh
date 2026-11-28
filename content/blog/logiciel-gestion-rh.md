@@ -2,7 +2,7 @@
 title: "Qu'est-ce qu'un logiciel de gestion RH et lequel choisir ?"
 translationKey: "article-logiciel-gestion-rh"
 date: 2026-10-08T08:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "Logiciel de gestion RH : définition, fonctionnalités, éditeurs présents en France et critères de choix, sources à l'appui."
 categories: ["Comparatifs"]
 tags: ["logiciel gestion RH", "logiciel RH", "SIRH", "logiciel de paie", "gestion du personnel"]
@@ -96,7 +96,7 @@ Le tableau ci-dessous reprend les informations publiées par les éditeurs le 7 
 | Kelio | À partir de 3,05 € HT par salarié et par mois (50 salariés) | Gestion des temps, hébergement et support en France | Paie proposée |
 | Eurécia | À partir de 4,20 € HT par collaborateur et par mois | Périmètre RH large, essai gratuit de 30 jours | Préparation et vérification |
 | Factorial | À partir de 2,9 € par utilisateur et par mois (relevé du 5 novembre 2026) | Essai gratuit, modules finance et informatique | Préparation et vérification |
-| PayFit | 26 € par mois et par collaborateur (offre création d'entreprise) | Spécialiste de la paie et de la DSN | Cœur de l'offre |
+| PayFit | 27 € par mois et par collaborateur (offre Starter, première paie, relevé du 28 novembre 2026) | Spécialiste de la paie et de la DSN | Cœur de l'offre |
 
 Parole de RH n'a testé aucun de ces logiciels et n'a de lien commercial avec aucun éditeur. Le classement proposé dans le comparatif repose sur la transparence des informations publiées, pas sur la qualité à l'usage.
 
@@ -170,4 +170,4 @@ Non. Aucun texte n'impose d'utiliser un logiciel de gestion RH. En revanche, plu
 - CNIL, [Les règles pour la gestion du personnel](https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel), page datée du 17 août 2023, consultée le 7 octobre 2026.
 - Entreprendre.Service-Public, [Procédure et formalités d'embauche d'un salarié du secteur privé](https://entreprendre.service-public.gouv.fr/vosdroits/F23107) et [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), fiches consultées le 7 octobre 2026.
 - Service-Public, [Congés payés du salarié dans le secteur privé](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258), [Durée du travail d'un salarié à temps plein](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), [Entretien de parcours professionnel](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040), [Fiche de paie](https://www.service-public.gouv.fr/particuliers/vosdroits/F559) et [Titres-restaurant](https://www.service-public.gouv.fr/particuliers/vosdroits/F21059), fiches consultées le 7 octobre 2026.
-- Sites des éditeurs Lucca, Kelio, Eurécia, Factorial et PayFit (pages d'accueil et pages de tarifs), consultés le 7 octobre 2026. Page de tarifs de Factorial revue le 5 novembre 2026.
+- Sites des éditeurs Lucca, Kelio, Eurécia, Factorial et PayFit (pages d'accueil et pages de tarifs), consultés le 7 octobre 2026. Page de tarifs de Factorial revue le 5 novembre 2026, page Nos offres de PayFit revue le 28 novembre 2026.

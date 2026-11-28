@@ -68,9 +68,9 @@ vendors:
     flags: { price: true, flex: true, secure: true, service: true }
     target: { fr: "De 1 à plus de 1 000 collaborateurs", en: "From 1 to over 1,000 employees" }
     fact:
-      fr: "Paie au cœur de l'offre : bulletins, DSN et déclarations événementielles. De 20 à 30 € HT par collaborateur et par mois plus 49 € d'abonnement, ou 26 € sans abonnement pour une première paie, offres sans engagement. Service de paie réalisée par ses experts, notes de frais en option à 3 € par collaborateur et par mois, certification ISO 27001 et données hébergées en France."
-      en: "Payroll is the core of the offer: payslips, DSN and event-based returns. €20 to €30 excl. VAT per employee per month plus a €49 subscription, or €26 with no subscription for a first payroll, plans with no commitment. Payroll service run by its experts, expense reports as an option at €3 per employee per month, ISO 27001 certification and data hosted in France."
-    checked: { fr: "Relevé des 12 et 29 octobre et des 5 et 16 novembre 2026", en: "Checked on 12 and 29 October and 5 and 16 November 2026" }
+      fr: "Paie au cœur de l'offre : bulletins, DSN et déclarations événementielles. De 20 à 32 € HT par collaborateur et par mois plus 49 € d'abonnement, ou 27 € sans abonnement pour une première paie, offres sans engagement. Service de paie réalisée par ses experts, notes de frais en option à 3 € par collaborateur et par mois, certification ISO 27001 et données hébergées en France."
+      en: "Payroll is the core of the offer: payslips, DSN and event-based returns. €20 to €32 excl. VAT per employee per month plus a €49 subscription, or €27 with no subscription for a first payroll, plans with no commitment. Payroll service run by its experts, expense reports as an option at €3 per employee per month, ISO 27001 certification and data hosted in France."
+    checked: { fr: "Relevé des 12 et 29 octobre et des 5, 16 et 28 novembre 2026", en: "Checked on 12 and 29 October and 5, 16 and 28 November 2026" }
   - name: Kelio
     needs: { paie: 2, temps: 3, planning: 4 }
     sizes: [s3, s4]

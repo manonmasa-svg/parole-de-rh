@@ -94,7 +94,7 @@ PayFit est d'abord un logiciel de paie. Les congés figurent dans toutes ses off
 
 L'abonnement mensuel varie avec l'effectif : 29 € sans collaborateur, 49 € de 1 à 3, 79 € de 4 à 9, 99 € de 10 à 15 et 129 € de 16 à 24 collaborateurs, plus 29 € par établissement supplémentaire. Les offres sont annoncées sans engagement. Une offre Starter, réservée aux entreprises qui réalisent leur première paie, est affichée à 27 € par collaborateur.
 
-Ces prix diffèrent légèrement de ceux relevés le 5 novembre 2026 dans les autres articles du site (30 € pour RH+, 26 € pour Starter) : la page de PayFit a évolué entre les deux relevés.
+Ces prix ont évolué depuis le relevé du 5 novembre 2026 : l'offre RH+ est passée de 30 à 32 € et l'offre Starter de 26 à 27 €. Les autres articles du site ont été mis à jour en conséquence le 28 novembre 2026.
 
 ## Kelio : la gestion des congés dans une suite de gestion des temps
 

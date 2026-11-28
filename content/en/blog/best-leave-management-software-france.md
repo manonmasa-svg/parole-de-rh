@@ -94,7 +94,7 @@ PayFit is primarily payroll software. Leave appears in all its plans, but not wi
 
 The monthly subscription varies with headcount: €29 with no employees, €49 for 1 to 3, €79 for 4 to 9, €99 for 10 to 15 and €129 for 16 to 24 employees, plus €29 per additional site. Plans are advertised with no commitment. A Starter plan, reserved for companies running their first payroll, is shown at €27 per employee.
 
-These prices differ slightly from those checked on 5 November 2026 in the site's other articles (€30 for HR+, €26 for Starter): PayFit's page changed between the two checks.
+These prices have changed since the 5 November 2026 check: the HR+ plan rose from €30 to €32 and the Starter plan from €26 to €27. The site's other articles were updated accordingly on 28 November 2026.
 
 ## Kelio: leave management in a time management suite
 

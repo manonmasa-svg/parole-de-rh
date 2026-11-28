@@ -2,7 +2,7 @@
 title: "What is HR management software and how to choose it?"
 translationKey: "article-logiciel-gestion-rh"
 date: 2026-10-08T08:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "HR management software in France: definition, features, the most established vendors and how to choose, based on verified sources."
 categories: ["Comparisons"]
 tags: ["HR management software", "HR software", "HRIS", "payroll software", "personnel management"]
@@ -96,7 +96,7 @@ The table below uses the information published by the vendors on 7 October 2026.
 | Kelio | From €3.05 excl. tax per employee per month (50 employees) | Time management, hosting and support in France | Payroll offered |
 | Eurécia | From €4.20 excl. tax per employee per month | Broad HR scope, 30-day free trial | Preparation and checking |
 | Factorial | From €2.9 per user per month (checked on 5 November 2026) | Free trial, finance and IT modules | Preparation and checking |
-| PayFit | €26 per month per employee (business creation offer) | Payroll and DSN specialist | Core of the offer |
+| PayFit | €27 per month per employee (Starter plan, first payroll, checked on 28 November 2026) | Payroll and DSN specialist | Core of the offer |
 
 Parole de RH has not tested any of this software and has no commercial link with any vendor. The ranking proposed in the comparison is based on the transparency of the information published, not on quality in use.
 
@@ -170,4 +170,4 @@ No. No text requires the use of HR management software. However, several employe
 - CNIL, [Les règles pour la gestion du personnel](https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel), page dated 17 August 2023, consulted on 7 October 2026.
 - Entreprendre.Service-Public, [Procédure et formalités d'embauche d'un salarié du secteur privé](https://entreprendre.service-public.gouv.fr/vosdroits/F23107) and [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), guides consulted on 7 October 2026.
 - Service-Public, [Congés payés du salarié dans le secteur privé](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258), [Durée du travail d'un salarié à temps plein](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), [Entretien de parcours professionnel](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040), [Fiche de paie](https://www.service-public.gouv.fr/particuliers/vosdroits/F559) and [Titres-restaurant](https://www.service-public.gouv.fr/particuliers/vosdroits/F21059), guides consulted on 7 October 2026.
-- Websites of the vendors Lucca, Kelio, Eurécia, Factorial and PayFit (home pages and pricing pages), consulted on 7 October 2026. Factorial's pricing page reviewed on 5 November 2026.
+- Websites of the vendors Lucca, Kelio, Eurécia, Factorial and PayFit (home pages and pricing pages), consulted on 7 October 2026. Factorial's pricing page reviewed on 5 November 2026, PayFit's offers page reviewed on 28 November 2026.

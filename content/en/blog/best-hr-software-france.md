@@ -2,7 +2,7 @@
 title: "What is the best HR software in France?"
 translationKey: "article-meilleur-logiciel-rh"
 date: 2026-10-07T14:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-11-28T18:00:00+01:00
 description: "Best HR software in France: Lucca, Eurécia, PayFit, Kelio and Factorial compared on the prices and scope published by the vendors."
 categories: ["Comparisons"]
 tags: ["HR software", "HRIS", "comparison", "Lucca", "Kelio", "Eurécia", "Factorial", "PayFit"]
@@ -12,7 +12,7 @@ imageAlt: "Screen showing a dashboard with charts and key figures"
 imageCredit: "Photo: Luke Chesser on Unsplash"
 faq:
   - question: "What is the best HR software in France?"
-    answer: "There is no best HR software in absolute terms: it all depends on the need. On the verifiable criteria used here (price transparency, commitment, published scope), Lucca comes first, ahead of Eurécia, PayFit, Kelio and Factorial. Lucca publishes a price for each of its modules and states that its subscription has no minimum commitment. Eurécia stands out for a public entry price and a trial with no commitment, PayFit for its payroll specialisation and a published price list with no commitment, Kelio for its price grid by company size and its hosting in France despite a 3-year initial commitment and Factorial for a public entry price. This ranking is based on the information published by the vendors on 7 October 2026, updated on 5 November 2026, not on a test of the software."
+    answer: "There is no best HR software in absolute terms: it all depends on the need. On the verifiable criteria used here (price transparency, commitment, published scope), Lucca comes first, ahead of Eurécia, PayFit, Kelio and Factorial. Lucca publishes a price for each of its modules and states that its subscription has no minimum commitment. Eurécia stands out for a public entry price and a trial with no commitment, PayFit for its payroll specialisation and a published price list with no commitment, Kelio for its price grid by company size and its hosting in France despite a 3-year initial commitment and Factorial for a public entry price. This ranking is based on the information published by the vendors on 7 October 2026, updated on 5 and 28 November 2026, not on a test of the software."
   - question: "How much does HR software cost in France?"
     answer: "On 5 November 2026, the lowest entry price was Factorial's, from 2.9 euros per user per month (the title of its pricing page said 6.5 euros). Kelio shows its first plan from 3.05 euros excluding tax per employee per month for 50 employees, and Eurécia its Business plan from 4.20 euros excluding tax per employee per month. Lucca charges per module, for example 3.21 euros excluding tax for the core HR module in a company with more than 100 employees. These prices are not directly comparable: they cover neither the same scope nor the same company size."
   - question: "What is the difference between HR software and payroll software?"
@@ -22,19 +22,19 @@ faq:
 ---
 
 > **In short:**
-> 1. There is no universal **best HR software**. This comparison ranks Lucca, Eurécia, PayFit, Kelio and Factorial on verifiable criteria, taken from the vendors' websites on 7 October 2026 and updated on 5 November 2026.
+> 1. There is no universal **best HR software**. This comparison ranks Lucca, Eurécia, PayFit, Kelio and Factorial on verifiable criteria, taken from the vendors' websites on 7 October 2026 and updated on 5 and 28 November 2026.
 > 2. Lucca comes first on these criteria: a public price for each module, a subscription with no minimum commitment and more than 300 integrations announced.
 > 3. Published entry prices range from 2.9 euros per user per month (Factorial, checked on 5 November 2026) to 4.20 euros excluding tax per employee per month (Eurécia). They do not cover the same scope.
 > 4. The right choice depends on the main need: payroll, time management, talent or personnel administration.
 
 ## Comparison table of the best HR software
 
-The information below was taken on 7 October 2026 from the vendors' public pages. Factorial's price and the commitment terms were updated on 5 November 2026. "Not found" indicates information that did not appear on the pages consulted.
+The information below was taken on 7 October 2026 from the vendors' public pages. Factorial's price and the commitment terms were updated on 5 November 2026, PayFit's prices on 28 November 2026. "Not found" indicates information that did not appear on the pages consulted.
 
 | Criterion | Lucca | Eurécia | PayFit | Kelio | Factorial |
 |---|---|---|---|---|---|
-| Public price | One price per module | Entry price of the Business plan | Price list by plan (checked on 5 November 2026) | Grid by plan and by size | Entry price |
-| Price found | €3.21 excl. tax per employee per month for core HR (more than 100 employees) | From €4.20 excl. tax per employee per month | €20 to €30 excl. VAT per employee per month + €49 subscription, or €26 with no subscription (first payroll) | From €3.05 excl. tax per employee per month (50 employees) | From €2.9 per user per month (€6.5 in the page title) |
+| Public price | One price per module | Entry price of the Business plan | Price list by plan (checked on 28 November 2026) | Grid by plan and by size | Entry price |
+| Price found | €3.21 excl. tax per employee per month for core HR (more than 100 employees) | From €4.20 excl. tax per employee per month | €20 to €32 excl. VAT per employee per month + €49 subscription, or €27 with no subscription (first payroll) | From €3.05 excl. tax per employee per month (50 employees) | From €2.9 per user per month (€6.5 in the page title) |
 | Pricing model | Per module, decreasing unit cost | Decreasing with headcount | Offers by company size | Modular and decreasing | Tailored plan |
 | Commitment | No minimum commitment | Trial with no commitment, subscription terms set in the contract | No commitment | 3 years initially, then renewed yearly | Subscription cancellable at any time |
 | Free trial | Not found | Yes, 30 days | Yes | Not found | Yes |
@@ -61,7 +61,7 @@ Naming the **best HR software** means saying on which criteria. User reviews and
 |---|---|---|
 | 1 | Lucca | The only vendor in the comparison to publish a price for each module, with a subscription announced as having no minimum commitment |
 | 2 | Eurécia | Public entry price, 30-day free trial with no commitment and broad HR scope, from administration to talent |
-| 3 | PayFit | Price list published by plan and plans with no commitment (checked on 5 November 2026), payroll at the core of the offer, complemented by HR modules |
+| 3 | PayFit | Price list published by plan and plans with no commitment (checked on 28 November 2026), payroll at the core of the offer, complemented by HR modules |
 | 4 | Kelio | Grid published by plan and by company size, support and hosting announced in France, but a 3-year initial commitment |
 | 5 | Factorial | Public entry price and free trial, scope that goes beyond HR, but two different entry prices on its pricing page |
 
@@ -114,7 +114,7 @@ The products listed cover the HR portal, leave, time and activities, scheduling,
 
 PayFit presents itself first as payroll software: payslips, [DSN (nominative social declaration)]({{< relref "dsn-definition-french-payroll-declaration.md" >}}) and event declarations. HR modules complete the offer: leave and absences, time management, reviews, expense reports.
 
-On 5 November 2026, its offers page published a price list excluding VAT: 26 euros per employee per month with no subscription for a company running its first payroll, then 20, 27 or 30 euros per employee per month depending on the plan, plus a 49 euro monthly subscription. The plans are announced with no commitment. On 7 October 2026, only the 26 euro price appeared on the page consulted. The vendor states that it has 22,000 client companies and offers a free trial.
+On 28 November 2026, its offers page published a price list excluding VAT: 27 euros per employee per month with no subscription for a company running its first payroll, then 20, 27 or 32 euros per employee per month depending on the plan, plus a 49 euro monthly subscription. The plans are announced with no commitment. On 7 October 2026, only the 26 euro price appeared on the page consulted. The vendor states that it has 22,000 client companies and offers a free trial.
 
 ### Kelio: time management and hosting in France
 
@@ -173,7 +173,7 @@ The first need is often payroll. PayFit and Eurécia's Starter plan explicitly t
 <details>
 <summary>What is the best HR software in France?</summary>
 
-There is no best HR software in absolute terms: it all depends on the need. On the verifiable criteria used here (price transparency, commitment, published scope), Lucca comes first, ahead of Eurécia, PayFit, Kelio and Factorial. Lucca publishes a price for each of its modules and states that its subscription has no minimum commitment. Eurécia stands out for a public entry price and a trial with no commitment, PayFit for its payroll specialisation and a published price list with no commitment, Kelio for its price grid by company size and its hosting in France despite a 3-year initial commitment and Factorial for a public entry price. This ranking is based on the information published by the vendors on 7 October 2026, updated on 5 November 2026, not on a test of the software.
+There is no best HR software in absolute terms: it all depends on the need. On the verifiable criteria used here (price transparency, commitment, published scope), Lucca comes first, ahead of Eurécia, PayFit, Kelio and Factorial. Lucca publishes a price for each of its modules and states that its subscription has no minimum commitment. Eurécia stands out for a public entry price and a trial with no commitment, PayFit for its payroll specialisation and a published price list with no commitment, Kelio for its price grid by company size and its hosting in France despite a 3-year initial commitment and Factorial for a public entry price. This ranking is based on the information published by the vendors on 7 October 2026, updated on 5 and 28 November 2026, not on a test of the software.
 
 </details>
 
@@ -204,4 +204,4 @@ Among the vendors compared, three publish an offer aimed at very small organisat
 - Kelio, pricing page (kelio.com/fr/tarifs.html), consulted on 7 October and 5 November 2026.
 - Eurécia, offers and pricing page (eurecia.com/tarifs) and home page, consulted on 7 October 2026, offers and pricing page reviewed on 5 November 2026.
 - Factorial, pricing page (factorial.fr/tarifs), consulted on 7 October and 5 November 2026.
-- PayFit, home page (payfit.com/fr), consulted on 7 October 2026, and offers page (payfit.com/fr/nos-offres), consulted on 5 November 2026.
+- PayFit, home page (payfit.com/fr), consulted on 7 October 2026, and offers page (payfit.com/fr/nos-offres), consulted on 5 and 28 November 2026.
