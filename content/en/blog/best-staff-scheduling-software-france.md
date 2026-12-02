@@ -2,7 +2,7 @@
 title: "What is the best staff scheduling software?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-11-23T22:30:00+01:00
+lastmod: 2026-12-02T18:00:00+01:00
 description: "Best staff scheduling software in France: Combo, Skello, Planday, Kelio, Eurécia and Factorial compared on prices, legal alerts and trials."
 categories: ["Comparisons"]
 tags: ["staff scheduling software", "employee scheduling", "Combo", "Skello", "Planday", "time management"]
@@ -68,7 +68,7 @@ Combo bills per site, which suits restaurant or retail networks. Two plans are p
 - **Terms**: the home page announces a plan "sans engagement, sans CB" (no commitment, no credit card).
 - **Reported client base**: more than 13,000 companies and 150,000 employees.
 
-On 16 November 2026, the website address of Snapshift, another scheduling tool, redirected to Combo's: Snapshift is therefore not covered separately.
+Combo is the new name of Snapshift, software launched in 2016, according to its company page consulted on 2 December 2026. On 16 November 2026, the Snapshift website address already redirected to Combo's.
 
 ## Skello and Planday: self-service scheduling plans
 
@@ -170,6 +170,7 @@ Yes, with several vendors. On 16 November 2026, Planday offered 30 free days wit
 ## Sources
 
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres) (plans) and [home page](https://combohr.com/fr/), pages consulted on 16 November 2026.
+- Combo, [À propos de l'entreprise Combo](https://combohr.com/fr/about) (company page, in French), page consulted on 2 December 2026.
 - Skello, [Tarifs](https://www.skello.io/pricing) (pricing), page consulted on 16 November 2026.
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales) (terms and conditions, in French), version of 1 December 2025, consulted on 23 November 2026.
 - Planday, [Tarifs et formules](https://www.planday.com/fr/tarifs) (pricing), page consulted on 16 November 2026.

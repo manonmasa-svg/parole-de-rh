@@ -2,7 +2,7 @@
 title: "What is the best time clock software in France?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-11-23T22:30:00+01:00
+lastmod: 2026-12-02T18:00:00+01:00
 description: "Best time clock software in France: Combo, Lucca, Kelio, Eurécia, Skello and Factorial compared on prices, clock-in options and terms."
 categories: ["Comparisons"]
 tags: ["time clock software", "time tracking", "clock-in", "comparison", "Combo", "Kelio", "Skello"]
@@ -36,7 +36,7 @@ The information below was taken on 3 November 2026 from the vendors' public page
 | Published price | €68 or €89 per site per month, time clock option at €2 per employee per month | Timesheets: €3.00 excl. VAT per employee per month (over 100 employees) | From €3.05 excl. VAT per employee per month (50 employees) | From €4.20 excl. VAT per employee per month, in packs of 10 | Clock-in from €59 per month, unit not stated | From €2.9 per user per month (text), €6.5 (page title) |
 | Clock-in options announced | Tablet, smartphone, geolocation, random photo | Self-declared, virtual or physical clock | Virtual clock-in, physical clock as an option | Online, one-click clocking in on the app | Tablet and mobile, geolocation | Computer, mobile, QR code, geolocation |
 | Trial and commitment | Free trial offered, commitment not found | No minimum term | 3-year initial commitment | 30-day trial with no commitment, subscription terms set in the contract | 14-day trial, converted into a subscription unless cancelled | Free trial |
-| Hosting and security stated | "Secure hosting", location not found | OVH in France and Germany, ISO 27001 (checked on 25 October 2026) | France, ISO 27001, HDS | Hosted in France (checked on 21 October 2026) | Not found | European Union, ISO 27001, SOC 2 (checked on 25 October 2026) |
+| Hosting and security stated | European Union, Google Cloud, no certification mentioned (checked on 2 December 2026) | OVH in France and Germany, ISO 27001 (checked on 25 October 2026) | France, ISO 27001, HDS | Hosted in France (checked on 21 October 2026) | Not found | European Union, ISO 27001, SOC 2 (checked on 25 October 2026) |
 | Target | Restaurants, hotels, multi-site retail | Companies over 100 employees for published prices | From 50 to over 50,000 employees | From 1 to over 500 employees | 2 to 200 employees, custom plan above | All sizes |
 | **Key point** | Time clock price published | Price per module, no commitment | Detailed grid, long commitment | Broad HRIS with time tracking | Trial that turns into a subscription | Inconsistent entry price on its page |
 
@@ -73,7 +73,7 @@ Combo targets restaurants, hotels and shops, especially multi-site ones. It is t
 
 - **Clock-in**: in 2 clicks on a tablet or smartphone, with digital signature, random photo and geolocation for mobile teams.
 - **Count**: Combo bills "active" employees, i.e. those appearing at least once in the month on a schedule, using a smoothed monthly average.
-- **Limit**: the hosting location is not stated on the page consulted, which only mentions "secure hosting".
+- **Hosting**: the plans page only mentions "secure hosting". According to the legal notice and the terms and conditions, consulted on 2 December 2026, data is hosted by Google Cloud Platform, on servers located in the European Union. No security certification is mentioned.
 
 Photos and geolocation at clock-in involve personal data. The rules to follow are explained in the article on [HR software and personal data]({{< relref "hr-software-personal-data-gdpr.md" >}}).
 
@@ -210,6 +210,7 @@ Employers must comply with maximum working hours: 10 hours a day and 48 hours in
 ## Sources
 
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres) (plans) and [Pointeuse digitale](https://combohr.com/fr/fonctionnalites/pointeuse-digitale) (time clock), pages consulted on 3 November 2026.
+- Combo, [Conditions générales de vente et d'utilisation](https://combohr.com/fr/cgv-cgu) (terms and conditions, in French) and [Mentions légales](https://combohr.com/fr/mentions-legales) (legal notice, in French), consulted on 2 December 2026.
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/) (pricing) and [Feuilles de temps](https://www.lucca.fr/suivi-des-temps/timesheet/) (timesheets), pages consulted on 3 November 2026.
 - Kelio, [Tarifs](https://www.kelio.com/fr/tarifs.html) (pricing), page consulted on 3 November 2026.
 - Eurécia, [Tarifs](https://www.eurecia.com/tarifs) (pricing) and [Logiciel de pointage](https://www.eurecia.com/logiciel-pointage) (time clock software), pages consulted on 3 November 2026.

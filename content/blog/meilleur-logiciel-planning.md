@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de planning du personnel ?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-11-23T22:30:00+01:00
+lastmod: 2026-12-02T18:00:00+01:00
 description: "Meilleur logiciel de planning : Combo, Skello, Planday, Kelio, Eurécia et Factorial comparés sur leurs prix, alertes légales et essais."
 categories: ["Comparatifs"]
 tags: ["logiciel de planning", "planning du personnel", "Combo", "Skello", "Planday", "gestion des temps"]
@@ -68,7 +68,7 @@ Combo facture par établissement, ce qui convient aux réseaux de restaurants ou
 - **Conditions** : la page d'accueil annonce une offre « sans engagement, sans CB ».
 - **Clientèle déclarée** : plus de 13 000 entreprises et 150 000 employés.
 
-Le 16 novembre 2026, l'adresse du site de Snapshift, autre logiciel de planning, renvoyait vers celui de Combo : Snapshift n'est donc pas étudié séparément.
+Combo est le nouveau nom de Snapshift, logiciel lancé en 2016, selon sa page de présentation consultée le 2 décembre 2026. Le 16 novembre 2026, l'adresse du site de Snapshift renvoyait d'ailleurs vers celui de Combo.
 
 ## Skello et Planday : des offres de planning en libre-service
 
@@ -170,6 +170,7 @@ Oui, chez plusieurs éditeurs. Le 16 novembre 2026, Planday proposait 30 jours g
 ## Sources
 
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres) et [page d'accueil](https://combohr.com/fr/), pages consultées le 16 novembre 2026.
+- Combo, [À propos de l'entreprise Combo](https://combohr.com/fr/about), page consultée le 2 décembre 2026.
 - Skello, [Tarifs](https://www.skello.io/pricing), page consultée le 16 novembre 2026.
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales), version du 1er décembre 2025, consultées le 23 novembre 2026.
 - Planday, [Tarifs et formules](https://www.planday.com/fr/tarifs), page consultée le 16 novembre 2026.

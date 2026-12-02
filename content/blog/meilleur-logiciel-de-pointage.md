@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de pointage ?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-11-23T22:30:00+01:00
+lastmod: 2026-12-02T18:00:00+01:00
 description: "Meilleur logiciel de pointage : Combo, Lucca, Kelio, Eurécia, Skello et Factorial comparés sur leurs prix, badgeuses et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de pointage", "badgeuse", "gestion des temps", "comparatif", "Combo", "Kelio", "Skello"]
@@ -36,7 +36,7 @@ Les informations ci-dessous ont été relevées le 3 novembre 2026 sur les pages
 | Prix publié | 68 € ou 89 € par établissement et par mois, pointeuse en option à 2 € par salarié et par mois | Feuilles de temps : 3,00 € HT par collaborateur et par mois (plus de 100 collaborateurs) | À partir de 3,05 € HT par salarié et par mois (50 salariés) | À partir de 4,20 € HT par collaborateur et par mois, par pack de 10 | Badgeuse dès 59 € par mois, unité non précisée | À partir de 2,9 € par utilisateur et par mois (texte), 6,5 € (titre de la page) |
 | Modes de pointage annoncés | Tablette, smartphone, géolocalisation, photo aléatoire | Déclaratif, badgeuse virtuelle ou physique | Badgeage virtuel, pointeuse physique en option | Pointage en ligne, en un clic sur l'application | Tablette et mobile, géolocalisation | Ordinateur, mobile, QR code, géolocalisation |
 | Essai et engagement | Essai gratuit proposé, engagement non relevé | Sans durée d'engagement | Engagement initial de 3 ans | Essai de 30 jours sans engagement, engagement de l'abonnement fixé au contrat | Essai de 14 jours, converti en abonnement sans démarche contraire | Essai gratuit |
-| Hébergement et sécurité affichés | « Hébergement sécurisé », lieu non relevé | OVH en France et en Allemagne, ISO 27001 (relevé du 25 octobre 2026) | France, ISO 27001, HDS | Hébergé en France (relevé du 21 octobre 2026) | Non relevé | Union européenne, ISO 27001, SOC 2 (relevé du 25 octobre 2026) |
+| Hébergement et sécurité affichés | Union européenne, Google Cloud, aucune certification mentionnée (relevé du 2 décembre 2026) | OVH en France et en Allemagne, ISO 27001 (relevé du 25 octobre 2026) | France, ISO 27001, HDS | Hébergé en France (relevé du 21 octobre 2026) | Non relevé | Union européenne, ISO 27001, SOC 2 (relevé du 25 octobre 2026) |
 | Public visé | Restauration, hôtellerie, commerce multi-sites | Entreprises de plus de 100 collaborateurs pour les prix publiés | De 50 à plus de 50 000 salariés | De 1 à plus de 500 collaborateurs | 2 à 200 salariés, offre sur mesure au-delà | Toutes tailles |
 | **À retenir** | Prix de la pointeuse publié | Prix par module, sans engagement | Grille détaillée, engagement long | Large SIRH avec pointage | Essai qui se transforme en abonnement | Prix d'entrée incohérent sur sa page |
 
@@ -73,7 +73,7 @@ Combo vise les restaurants, hôtels et commerces, notamment multi-sites. C'est l
 
 - **Pointage** : en 2 clics sur tablette ou smartphone, avec signature numérique, prise de photo aléatoire et géolocalisation pour les équipes mobiles.
 - **Décompte** : Combo facture les salariés « actifs », c'est-à-dire présents au moins une fois dans le mois sur un planning, avec une moyenne mensuelle lissée.
-- **Limite** : le lieu d'hébergement n'est pas précisé sur la page consultée, qui mentionne seulement un « hébergement sécurisé ».
+- **Hébergement** : la page des offres mentionne seulement un « hébergement sécurisé ». Selon les mentions légales et les conditions générales, consultées le 2 décembre 2026, les données sont hébergées chez Google Cloud Platform, sur des serveurs situés dans l'Union européenne. Aucune certification de sécurité n'est mentionnée.
 
 La photo et la géolocalisation au moment du pointage portent sur des données personnelles. Les règles à respecter sont détaillées dans l'article sur le [logiciel RH et les données personnelles]({{< relref "logiciel-rh-donnees-personnelles-rgpd.md" >}}).
 
@@ -210,6 +210,7 @@ L'employeur doit respecter les durées maximales de travail : 10 heures par jour
 ## Sources
 
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres) et [Pointeuse digitale](https://combohr.com/fr/fonctionnalites/pointeuse-digitale), pages consultées le 3 novembre 2026.
+- Combo, [Conditions générales de vente et d'utilisation](https://combohr.com/fr/cgv-cgu) et [Mentions légales](https://combohr.com/fr/mentions-legales), consultées le 2 décembre 2026.
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/) et [Feuilles de temps](https://www.lucca.fr/suivi-des-temps/timesheet/), pages consultées le 3 novembre 2026.
 - Kelio, [Tarifs](https://www.kelio.com/fr/tarifs.html), page consultée le 3 novembre 2026.
 - Eurécia, [Tarifs](https://www.eurecia.com/tarifs) et [Logiciel de pointage](https://www.eurecia.com/logiciel-pointage), pages consultées le 3 novembre 2026.
