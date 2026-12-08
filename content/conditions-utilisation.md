@@ -4,7 +4,7 @@ description: "Conditions générales d'utilisation de Parole de RH : accès au s
 translationKey: "terms"
 ---
 
-Dernière mise à jour : 5 novembre 2026.
+Dernière mise à jour : 8 décembre 2026.
 
 ## Objet
 
@@ -29,6 +29,10 @@ Le questionnaire propose une première sélection de logiciels à partir des ré
 ## Comparatifs
 
 Les comparatifs de logiciels et de services reposent sur les informations publiées par les éditeurs à la date du relevé, indiquée dans l'article. À ce jour, Parole de RH n'a de lien commercial avec aucun éditeur cité. Le site peut conclure des partenariats avec des éditeurs, des organismes de formation ou d'autres acteurs des ressources humaines. Tout contenu publié dans ce cadre est signalé comme tel, et un partenariat avec un éditeur est indiqué dans chaque comparatif où cet éditeur figure. Les prix et les fonctionnalités peuvent changer : ils sont à confirmer auprès de chaque éditeur.
+
+## Contenus sponsorisés
+
+Parole de RH peut publier des articles rémunérés par un annonceur, directement ou par l'intermédiaire d'une plateforme. Ces articles portent la mention « Contenu sponsorisé » en tête de page et nomment l'annonceur. Ils sont rédigés par la rédaction et suivent les mêmes règles que les autres articles : sources consultables, chiffres vérifiés à la date indiquée. Un annonceur n'a aucune influence sur le classement des comparatifs, qui repose uniquement sur les critères décrits dans chaque article.
 
 ## Propriété intellectuelle
 

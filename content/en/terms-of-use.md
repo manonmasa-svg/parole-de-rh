@@ -4,7 +4,7 @@ description: "Parole de RH terms of use: access to the site, nature of the conte
 translationKey: "terms"
 ---
 
-Last updated: 5 November 2026.
+Last updated: 8 December 2026.
 
 ## Purpose
 
@@ -29,6 +29,10 @@ The questionnaire offers a first shortlist of software based on the answers give
 ## Comparisons
 
 Comparisons of software and services are based on the information published by vendors on the date of the review, shown in the article. To date, Parole de RH has no commercial link with any vendor mentioned. The site may enter into partnerships with software vendors, training providers or other HR businesses. Any content published in that context is clearly labelled as such, and a partnership with a vendor is disclosed in every comparison in which that vendor appears. Prices and features may change: they should be confirmed with each vendor.
+
+## Sponsored content
+
+Parole de RH may publish articles paid for by an advertiser, either directly or through a platform. These articles carry the label "Sponsored content" at the top of the page and name the advertiser. They are written by the editorial team and follow the same rules as other articles: sources that can be consulted, figures checked on the date shown. An advertiser has no influence on the ranking of comparisons, which is based solely on the criteria described in each article.
 
 ## Intellectual property
 
