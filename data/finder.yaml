@@ -16,8 +16,8 @@ steps:
     label: { fr: "Besoin", en: "Need" }
     question: { fr: "Quel est votre besoin principal ?", en: "What is your main need?" }
     help:
-      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, planning, congés, recrutement, formation ou notes de frais."
-      en: "Your main need determines the type of software: payroll, HRIS, time management, scheduling, leave, recruitment, training or expense reports."
+      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, planning, congés, recrutement, onboarding, formation ou notes de frais."
+      en: "Your main need determines the type of software: payroll, HRIS, time management, scheduling, leave, recruitment, onboarding, training or expense reports."
     options:
       - { value: paie, label: { fr: "Produire la paie et la DSN", en: "Run payroll and the DSN" }, hint: { fr: "Bulletins, déclarations sociales, conventions collectives", en: "Payslips, social security returns, collective agreements" } }
       - { value: sirh, label: { fr: "Centraliser la gestion RH", en: "Centralise HR management" }, hint: { fr: "Dossiers du personnel, congés et absences, entretiens", en: "Employee records, leave and absence, reviews" } }
@@ -25,6 +25,7 @@ steps:
       - { value: planning, label: { fr: "Organiser les plannings des équipes", en: "Schedule teams" }, hint: { fr: "Horaires, rotations, alertes sur la durée du travail", en: "Shifts, rotations, working time alerts" } }
       - { value: conges, label: { fr: "Gérer les congés et absences", en: "Manage leave and absences" }, hint: { fr: "Demandes, validation, compteurs de congés", en: "Requests, approval, leave balances" } }
       - { value: recrutement, label: { fr: "Recruter", en: "Recruit" }, hint: { fr: "Offres d'emploi, candidatures, suivi des candidats", en: "Job ads, applications, candidate tracking" } }
+      - { value: onboarding, label: { fr: "Accueillir les nouveaux salariés", en: "Onboard new employees" }, hint: { fr: "Documents avant l'arrivée, parcours d'intégration, DPAE", en: "Documents before arrival, onboarding journeys, DPAE" } }
       - { value: formation, label: { fr: "Former les salariés", en: "Train employees" }, hint: { fr: "E-learning, parcours, plan de formation", en: "E-learning, learning paths, training plan" } }
       - { value: frais, label: { fr: "Gérer les notes de frais", en: "Manage expense reports" }, hint: { fr: "Justificatifs, frais kilométriques, remboursements", en: "Receipts, mileage, reimbursements" } }
   - key: size
@@ -60,12 +61,13 @@ articles:
   frais: { fr: meilleur-logiciel-note-de-frais.md, en: best-expense-report-software-france.md }
   planning: { fr: meilleur-logiciel-planning.md, en: best-staff-scheduling-software-france.md }
   conges: { fr: meilleur-logiciel-gestion-conges.md, en: best-leave-management-software-france.md }
+  onboarding: { fr: meilleur-logiciel-onboarding.md, en: best-employee-onboarding-software-france.md }
 
 # needs : besoin -> ordre dans le comparatif correspondant (sert à départager deux scores égaux)
 # sizes : tranches pour lesquelles l'éditeur publie une offre (liste vide = non relevé, sans effet)
 vendors:
   - name: PayFit
-    needs: { paie: 1, frais: 5, conges: 3 }
+    needs: { paie: 1, frais: 5, conges: 3, onboarding: 3 }
     sizes: [s1, s2, s3, s4]
     flags: { price: true, flex: true, secure: true, service: true }
     target: { fr: "De 1 à plus de 1 000 collaborateurs", en: "From 1 to over 1,000 employees" }
@@ -110,7 +112,7 @@ vendors:
       en: "Two payroll products: Sage Business Cloud Paie for small businesses, Sage 100 Paie & RH for SMEs and mid-sized companies. Payroll outsourcing mentioned, no price found."
     checked: { fr: "Relevé du 12 octobre 2026", en: "Checked on 12 October 2026" }
   - name: Lucca
-    needs: { sirh: 1, temps: 2, recrutement: 3, formation: 5, frais: 4, conges: 1 }
+    needs: { sirh: 1, temps: 2, recrutement: 3, formation: 5, frais: 4, conges: 1, onboarding: 1 }
     sizes: [s3, s4]
     flags: { price: true, flex: true, secure: true }
     target: { fr: "Tarifs publiés au-delà de 100 collaborateurs", en: "Prices published for over 100 employees" }
@@ -119,7 +121,7 @@ vendors:
       en: "A published price for each module, for example €3.21 excl. VAT per employee per month for core HR, training or recruitment, €3.00 for timesheets, €3.11 for absences and €5.81 excl. VAT per claimant for business expenses, with no minimum term. Hosting with OVH in France and Germany, ISO 27001 certification."
     checked: { fr: "Relevé des 21 et 25 octobre et des 16, 24 et 28 novembre 2026", en: "Checked on 21 and 25 October and 16, 24 and 28 November 2026" }
   - name: Eurécia
-    needs: { sirh: 2, temps: 4, formation: 6, frais: 6, planning: 5, conges: 2 }
+    needs: { sirh: 2, temps: 4, formation: 6, frais: 6, planning: 5, conges: 2, onboarding: 2 }
     sizes: [s1, s2, s3, s4]
     flags: { price: true, flex: true, secure: true }
     target: { fr: "De 1 à plus de 500 collaborateurs", en: "From 1 to over 500 employees" }
@@ -128,7 +130,7 @@ vendors:
       en: "From €4.20 excl. VAT per employee per month (Business plan, 11 to 500 employees, all modules including scheduling, training and expense reports), 30-day free trial with no commitment (subscription terms set in the contract), hosting stated as based in France. Starter plan for 1 to 10 employees through the accounting firm."
     checked: { fr: "Relevé des 21 octobre, 5, 16 et 24 novembre 2026", en: "Checked on 21 October, 5, 16 and 24 November 2026" }
   - name: Factorial
-    needs: { sirh: 3, temps: 6, planning: 6, conges: 7 }
+    needs: { sirh: 3, temps: 6, planning: 6, conges: 7, onboarding: 4 }
     sizes: [s1, s2, s3, s4]
     flags: { price: true, flex: true, secure: true }
     target: { fr: "Toutes tailles d'entreprise", en: "Companies of all sizes" }
@@ -362,6 +364,24 @@ vendors:
       fr: "Planning à 2,99 € par utilisateur et par mois (Starter, 5 utilisateurs minimum) ou 4,99 € plus 25 € d'abonnement mensuel (Plus, 10 utilisateurs minimum). 30 jours gratuits sans carte bancaire, annulation possible à tout moment."
       en: "Scheduling at €2.99 per user per month (Starter, 5 users minimum) or €4.99 plus a €25 monthly subscription (Plus, 10 users minimum). 30 days free with no credit card, cancellation possible at any time."
     checked: { fr: "Relevé du 16 novembre 2026", en: "Checked on 16 November 2026" }
+  - name: HeyTeam
+    needs: { onboarding: 5 }
+    sizes: []
+    flags: {}
+    target: { fr: "Plusieurs filiales, fuseaux horaires et langues", en: "Several subsidiaries, time zones and languages" }
+    fact:
+      fr: "Spécialiste des parcours d'intégration : programmes séquencés, contact entre l'embauche et le premier jour, services prévenus avant l'arrivée, livret d'accueil numérique, statistiques, connexion au SIRH, à l'ATS ou au LMS. Aucun prix publié, accès sur démonstration."
+      en: "Onboarding journey specialist: sequenced programmes, contact between hiring and the first day, departments alerted before arrival, digital welcome booklet, statistics, connection to the HRIS, ATS or LMS. No published price, access through a demo."
+    checked: { fr: "Relevé du 9 décembre 2026", en: "Checked on 9 December 2026" }
+  - name: Workelo
+    needs: { onboarding: 6 }
+    sizes: [s4]
+    flags: { secure: true }
+    target: { fr: "ETI, grands groupes, santé et secteur public", en: "Mid-sized companies, large groups, healthcare and the public sector" }
+    fact:
+      fr: "Spécialiste de l'onboarding : collecte et vérification des documents d'arrivée avec l'aide de l'IA, signature électronique, tâches réparties entre manager, informatique, paie et RH, connexion aux ATS et SIRH. Hébergement annoncé en Europe, aucun prix publié."
+      en: "Onboarding specialist: collection and checking of arrival documents with the help of AI, e-signature, tasks shared between the manager, IT, payroll and HR, connection to ATS and HRIS. Hosting stated as based in Europe, no published price."
+    checked: { fr: "Relevé du 9 décembre 2026", en: "Checked on 9 December 2026" }
 
 # Les cinq critères affichés sous le questionnaire (repris des comparatifs SIRH et paie)
 criteria:

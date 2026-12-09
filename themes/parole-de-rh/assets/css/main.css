@@ -3044,6 +3044,7 @@ h1, h2, h3, .section-title, .card-title, .article-title, .page-hero h1 {
     padding: 1rem 1rem 1rem 0.2rem; border-bottom: 1px solid var(--hair); cursor: pointer; transition: background 0.15s ease;
 }
 .finder-opt:nth-child(even) { padding-left: 1.2rem; border-left: 1px solid var(--hair); }
+.finder-opt:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .finder-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .finder-opt-n { grid-row: span 2; font-family: var(--serif); font-size: 1.4rem; font-weight: 300; color: var(--ink-soft); }
 .finder-opt-t { font-weight: 700; font-size: 1.02rem; }

@@ -53,13 +53,18 @@
             <legend class="finder-question"><span class="kicker">{{ T "finderQuestion" }} {{ add $i 1 }} / {{ $total }}</span>{{ partial "typo.html" (index $s.question $lang) }}</legend>
             <p class="finder-help">{{ partial "typo.html" (index $s.help $lang) }}</p>
             <div class="finder-options">
-                {{ range $j, $o := $s.options }}
+                {{/* Un besoin n'est propose que si son comparatif est publie (article programme : l'option apparait le jour de sa mise en ligne) */}}
+                {{ $j := 0 }}
+                {{ range $o := $s.options }}
+                {{ if or (ne $s.key "need") (isset $articles $o.value) }}
                 <label class="finder-opt">
                     <input type="radio" name="{{ $s.key }}" value="{{ $o.value }}">
-                    <span class="finder-opt-n" aria-hidden="true">{{ index (slice "A" "B" "C" "D" "E" "F") $j }}</span>
+                    <span class="finder-opt-n" aria-hidden="true">{{ index (split "ABCDEFGHIJKLMNOP" "") $j }}</span>
                     <span class="finder-opt-t">{{ partial "typo.html" (index $o.label $lang) }}</span>
                     <span class="finder-opt-h">{{ partial "typo.html" (index $o.hint $lang) }}</span>
                 </label>
+                {{ $j = add $j 1 }}
+                {{ end }}
                 {{ end }}
             </div>
             {{ if gt $i 0 }}<button type="button" class="finder-back">← {{ T "finderBack" }}</button>{{ end }}
