@@ -6,6 +6,9 @@
 <!-- Canonical (aucun sur la page 404) -->
 {{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 
+<!-- Verification de propriete Linkavista (9 decembre 2026, demande de Manon) : ne pas supprimer -->
+{{ if .IsHome }}<meta name="linkavista" content="9d91d7c7aaf80a64a3319b22955fb0a82f514e7d">{{ end }}
+
 <!-- Hreflang -->
 {{ if and .IsTranslated (ne .Kind "404") }}
 {{ range .AllTranslations }}
