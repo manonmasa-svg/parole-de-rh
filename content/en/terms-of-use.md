@@ -4,7 +4,7 @@ description: "Parole de RH terms of use: access to the site, nature of the conte
 translationKey: "terms"
 ---
 
-Last updated: 8 December 2026.
+Last updated: 9 December 2026.
 
 ## Purpose
 
@@ -32,7 +32,7 @@ Comparisons of software and services are based on the information published by v
 
 ## Sponsored content
 
-Parole de RH may publish articles paid for by an advertiser, either directly or through a platform. These articles carry the label "Sponsored content" at the top of the page and name the advertiser. They are written by the editorial team and follow the same rules as other articles: sources that can be consulted, figures checked on the date shown. An advertiser has no influence on the ranking of comparisons, which is based solely on the criteria described in each article.
+Parole de RH may publish articles paid for by an advertiser, either directly or through a platform. These articles carry the label "Sponsored content" at the top of the page and name the advertiser. They are written by the editorial team, or supplied by the advertiser and then reviewed and edited by the editorial team. In both cases, they follow the same rules as other articles: sources that can be consulted, figures checked on the date shown. An advertiser has no influence on the ranking of comparisons, which is based solely on the criteria described in each article.
 
 ## Intellectual property
 

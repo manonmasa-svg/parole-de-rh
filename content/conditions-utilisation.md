@@ -4,7 +4,7 @@ description: "Conditions générales d'utilisation de Parole de RH : accès au s
 translationKey: "terms"
 ---
 
-Dernière mise à jour : 8 décembre 2026.
+Dernière mise à jour : 9 décembre 2026.
 
 ## Objet
 
@@ -32,7 +32,7 @@ Les comparatifs de logiciels et de services reposent sur les informations publi�
 
 ## Contenus sponsorisés
 
-Parole de RH peut publier des articles rémunérés par un annonceur, directement ou par l'intermédiaire d'une plateforme. Ces articles portent la mention « Contenu sponsorisé » en tête de page et nomment l'annonceur. Ils sont rédigés par la rédaction et suivent les mêmes règles que les autres articles : sources consultables, chiffres vérifiés à la date indiquée. Un annonceur n'a aucune influence sur le classement des comparatifs, qui repose uniquement sur les critères décrits dans chaque article.
+Parole de RH peut publier des articles rémunérés par un annonceur, directement ou par l'intermédiaire d'une plateforme. Ces articles portent la mention « Contenu sponsorisé » en tête de page et nomment l'annonceur. Ils sont rédigés par la rédaction, ou fournis par l'annonceur puis relus et corrigés par la rédaction. Dans les deux cas, ils suivent les mêmes règles que les autres articles : sources consultables, chiffres vérifiés à la date indiquée. Un annonceur n'a aucune influence sur le classement des comparatifs, qui repose uniquement sur les critères décrits dans chaque article.
 
 ## Propriété intellectuelle
 
