@@ -51,11 +51,6 @@ jobs:
         # L adresse du site vient de baseURL dans hugo.toml (https://parole-de-rh.fr/)
         run: hugo --gc --minify
 
-      - name: Commentaire de verification RocketLinks (temporaire, 9 decembre 2026)
-        # La minification d Hugo supprime les commentaires HTML : celui-ci est ajoute apres le build,
-        # sur l accueil seulement. A retirer quand RocketLinks a valide le site (consigne de RocketLinks)
-        run: sed -i '0,/<head>/s//<head><!-- 172624811cae6687 -->/' public/index.html && grep -c "172624811cae6687" public/index.html
-
       - name: IndexNow, liste des adresses nouvelles ou modifiees
         # Compare le sitemap en ligne (encore l ancienne version) avec celui qui vient d etre genere
         continue-on-error: true
