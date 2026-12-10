@@ -2,14 +2,14 @@
 title: "Quel est le meilleur logiciel d'onboarding RH ?"
 translationKey: "article-meilleur-logiciel-onboarding"
 date: 2026-12-10T08:00:00+01:00
-lastmod: 2026-12-10T08:00:00+01:00
+lastmod: 2026-12-10T21:30:00+01:00
 description: "Meilleur logiciel onboarding RH : Lucca, Eurécia, PayFit, Factorial, HeyTeam et Workelo comparés sur prix, engagement et fonctions."
 categories: ["Comparatifs"]
 tags: ["logiciel onboarding RH", "onboarding", "intégration des salariés", "comparatif", "Lucca", "HeyTeam"]
 author: "julien-carrel"
-image: "/images/blog/meilleur-logiciel-onboarding.jpg"
-imageAlt: "Deux hommes se serrent la main devant un bureau d'accueil, à côté d'un écran d'ordinateur et de documents"
-imageCredit: "Photo : Monstera Production sur Pexels"
+image: "/images/blog/meilleur-logiciel-onboarding-accueil.jpg"
+imageAlt: "Une salariée serre la main d'un collègue portant un badge d'entreprise, dans un bureau"
+imageCredit: "Photo : Felicity Tai sur Pexels"
 faq:
   - question: "Quel est le meilleur logiciel d'onboarding RH ?"
     answer: "Il n'existe pas de meilleur logiciel d'onboarding RH dans l'absolu. Sur les critères vérifiables relevés le 9 décembre 2026 (prix publié, engagement, fonctions d'arrivée annoncées), Lucca arrive en tête : son module Socle RH, qui comprend l'onboarding et l'automatisation de la DPAE, coûte 3,21 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement. Suivent Eurécia (dès 4,20 euros HT, essai de 30 jours), PayFit (processus d'arrivée dès l'offre Paie avancée à 27 euros HT par collaborateur, plus 49 euros d'abonnement), Factorial (onboarding inclus dans toutes les offres, prix d'entrée incohérent sur sa page), puis les spécialistes HeyTeam et Workelo, qui ne publient pas leurs prix."

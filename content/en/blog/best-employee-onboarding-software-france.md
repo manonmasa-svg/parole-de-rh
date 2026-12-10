@@ -2,14 +2,14 @@
 title: "What is the best employee onboarding software?"
 translationKey: "article-meilleur-logiciel-onboarding"
 date: 2026-12-10T08:00:00+01:00
-lastmod: 2026-12-10T08:00:00+01:00
+lastmod: 2026-12-10T21:30:00+01:00
 description: "Best employee onboarding software in France: Lucca, Eurécia, PayFit, Factorial, HeyTeam and Workelo compared on price and features."
 categories: ["Comparisons"]
 tags: ["onboarding software", "employee onboarding", "new hire integration", "comparison", "Lucca", "HeyTeam"]
 author: "julien-carrel"
-image: "/images/blog/meilleur-logiciel-onboarding.jpg"
-imageAlt: "Two men shake hands in front of a reception desk, next to a computer screen and documents"
-imageCredit: "Photo: Monstera Production on Pexels"
+image: "/images/blog/meilleur-logiciel-onboarding-accueil.jpg"
+imageAlt: "An employee shakes hands with a colleague wearing a company badge, in an office"
+imageCredit: "Photo: Felicity Tai on Pexels"
 faq:
   - question: "What is the best employee onboarding software?"
     answer: "There is no single best onboarding software. On the verifiable criteria checked on 9 December 2026 (published price, commitment, onboarding features announced), Lucca comes first: its Core HR module, which includes onboarding and automated DPAE, costs 3.21 euros excluding VAT per employee per month above 100 employees, with no minimum commitment. It is followed by Eurécia (from 4.20 euros excluding VAT, 30-day trial), PayFit (onboarding processes from the Advanced Payroll plan at 27 euros excluding VAT per employee, plus a 49-euro subscription), Factorial (onboarding included in all plans, inconsistent starting price on its page), then the specialists HeyTeam and Workelo, which do not publish their prices."
