@@ -2,7 +2,7 @@
 title: "DSN: definition of the French nominative social declaration"
 translationKey: "article-dsn"
 date: 2026-10-04T10:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-13T22:00:00+01:00
 description: "DSN: definition of the French nominative social declaration, employers covered, monthly deadlines and event notifications."
 categories: ["HR glossary"]
 tags: ["DSN", "nominative social declaration", "payroll", "social declarations"]
@@ -81,7 +81,7 @@ If the deadline falls on a public holiday or a non-working day, it moves to the 
 
 ### Event notifications
 
-Between two monthly DSNs, an event may need to be reported without waiting: sick leave, workplace accident, end of contract. This notification is sent within 5 days of the event.
+Between two monthly DSNs, an event may need to be reported without waiting: sick leave, workplace accident, end of contract. This notification is sent within 5 working days of the event.
 
 ### Paying contributions
 
@@ -117,4 +117,4 @@ Notifications are sent in the event of sick leave, maternity leave, paternity le
 ## Sources
 
 - net-entreprises, [Déclaration sociale nominative (DSN)](https://www.net-entreprises.fr/declaration/dsn-info/), page consulted on 4 October 2026.
-- Entreprendre.Service-Public, [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), guide checked on 4 May 2026, consulted on 7 October 2026.
+- Entreprendre.Service-Public, [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), guide checked on 4 May 2026, consulted on 13 December 2026.

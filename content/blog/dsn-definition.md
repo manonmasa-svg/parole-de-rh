@@ -2,7 +2,7 @@
 title: "DSN : définition de la déclaration sociale nominative"
 translationKey: "article-dsn"
 date: 2026-10-04T10:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-13T22:00:00+01:00
 description: "DSN : définition de la déclaration sociale nominative, employeurs concernés, échéances mensuelles et signalements d'événements."
 categories: ["Définitions RH"]
 tags: ["DSN", "déclaration sociale nominative", "paie", "déclarations sociales"]
@@ -81,7 +81,7 @@ Si la date limite tombe un jour férié ou non ouvré, elle est reportée au jou
 
 ### Le signalement d'événement
 
-Entre deux DSN mensuelles, un événement peut devoir être signalé sans attendre : arrêt maladie, accident du travail, fin de contrat. Ce signalement est transmis dans les 5 jours qui suivent l'événement.
+Entre deux DSN mensuelles, un événement peut devoir être signalé sans attendre : arrêt maladie, accident du travail, fin de contrat. Ce signalement est transmis dans les 5 jours ouvrés qui suivent l'événement.
 
 ### Le paiement des cotisations
 
@@ -117,4 +117,4 @@ Des signalements sont transmis en cas d'arrêt de travail pour maladie, maternit
 ## Sources
 
 - net-entreprises, [Déclaration sociale nominative (DSN)](https://www.net-entreprises.fr/declaration/dsn-info/), page consultée le 4 octobre 2026.
-- Entreprendre.Service-Public, [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), fiche vérifiée le 4 mai 2026, consultée le 7 octobre 2026.
+- Entreprendre.Service-Public, [Déclaration sociale nominative (DSN)](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), fiche vérifiée le 4 mai 2026, consultée le 13 décembre 2026.
