@@ -13,6 +13,7 @@
     </a>
     {{ end }}
     <div class="card-body">
+        {{ partial "sponsor-badge.html" $p }}
         {{ with $cat }}<a href="{{ .RelPermalink }}" class="kicker">{{ .Title }}</a>{{ end }}
         {{ if eq .level "h2" }}
         <h2 class="card-title"><a href="{{ $p.RelPermalink }}">{{ partial "typo.html" $p.Title }}</a></h2>

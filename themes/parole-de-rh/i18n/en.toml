@@ -157,4 +157,3 @@ tribuneNote = "This text is an op-ed signed by an author from outside the editor
 
 # Sponsored content (`sponsor: "Advertiser name"` in the front matter)
 sponsoredLabel = "Sponsored content"
-sponsoredNote = "This article was supplied by {{ .Sponsor }} and published as part of a paid partnership with Parole de RH. It presents the advertiser's point of view and does not represent that of the editorial team."

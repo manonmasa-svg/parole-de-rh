@@ -1,0 +1,2 @@
+{{/* Badge « Contenu sponsorise », actif si `sponsor: "Nom"` est dans le frontmatter */}}
+{{- with .Params.sponsor }}<span class="sponsor-badge">{{ T "sponsoredLabel" }}</span>{{ end -}}

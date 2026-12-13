@@ -42,6 +42,7 @@
             <a href="{{ .RelPermalink }}" class="une-image" tabindex="-1" aria-hidden="true">
                 {{ with .Params.image }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="1600" height="1000" fetchpriority="high">{{ end }}
             </a>
+            {{ partial "sponsor-badge.html" . }}
             {{ with $cat }}<a href="{{ .RelPermalink }}" class="kicker">{{ .Title }}</a>{{ end }}
             <h2 class="une-title"><a href="{{ .RelPermalink }}">{{ partial "typo.html" .Title }}</a></h2>
             <p class="une-chapo">{{ partial "typo.html" .Description }}</p>
@@ -58,6 +59,7 @@
                 {{ range first 3 (after 1 .) }}
                 {{ $cat := false }}{{ with .GetTerms "categories" }}{{ $cat = index . 0 }}{{ end }}
                 <li class="side-item">
+                    {{ partial "sponsor-badge.html" . }}
                     {{ with $cat }}<span class="kicker">{{ .Title }}</span>{{ end }}
                     <h3 class="side-item-title"><a href="{{ .RelPermalink }}">{{ partial "typo.html" .Title }}</a></h3>
                 </li>

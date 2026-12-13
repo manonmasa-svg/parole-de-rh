@@ -22,18 +22,11 @@
             </ol>
         </nav>
 
-        {{ with .Params.sponsor }}
-        <!-- Bandeau contenu sponsorise -->
-        <aside class="sponsor-note" aria-label="{{ T "sponsoredLabel" }}">
-            <span class="kicker">{{ T "sponsoredLabel" }}</span>
-            <p>{{ partial "typo.html" (T "sponsoredNote" (dict "Sponsor" .)) }}</p>
-        </aside>
-        {{ end }}
-
         <!-- En-tete de l'article -->
         <header class="article-hero">
             <div class="article-hero-text">
                 <div class="article-hero-top">
+                    {{ partial "sponsor-badge.html" . }}
                     {{ with $category }}<a href="{{ .RelPermalink }}" class="pill">{{ .Title }}</a>{{ end }}
                     <span>{{ .ReadingTime }} {{ T "minRead" }}</span>
                 </div>

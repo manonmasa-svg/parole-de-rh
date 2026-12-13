@@ -157,4 +157,3 @@ tribuneNote = "Ce texte est une tribune signée par un auteur extérieur à la r
 
 # Contenu sponsorise (`sponsor: "Nom de l'annonceur"` dans le frontmatter)
 sponsoredLabel = "Contenu sponsorisé"
-sponsoredNote = "Cet article a été fourni par {{ .Sponsor }} et publié dans le cadre d'un partenariat rémunéré avec Parole de RH. Il présente le point de vue de l'annonceur et n'engage pas la rédaction."
