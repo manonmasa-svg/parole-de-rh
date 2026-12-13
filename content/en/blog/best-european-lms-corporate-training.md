@@ -8,9 +8,9 @@ categories: ["Training"]
 tags: ["European LMS", "corporate training", "data hosting", "GDPR"]
 author: "beedeez"
 sponsor: "Beedeez"
-image: "/images/blog/meilleurs-lms-europeens.jpg"
-imageAlt: "A smiling shop assistant holds a smartphone in a clothing store"
-imageCredit: "Photo: Mel Navala on Pexels"
+image: "/images/blog/meilleurs-lms-europeens-formation.jpg"
+imageAlt: "Two colleagues seen from behind follow an online course on a laptop in a workshop"
+imageCredit: "Photo: Thirdman on Pexels"
 faq:
   - question: "What is a European LMS?"
     answer: "It is a training platform published by a company headquartered in Europe. The term says nothing about where data is hosted: a European vendor can host with an American provider, in a European region. Headquarters, hosting and hosting provider must therefore be checked separately."

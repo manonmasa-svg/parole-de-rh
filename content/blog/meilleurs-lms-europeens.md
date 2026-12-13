@@ -8,9 +8,9 @@ categories: ["Formation"]
 tags: ["LMS européen", "formation en entreprise", "hébergement des données", "RGPD"]
 author: "beedeez"
 sponsor: "Beedeez"
-image: "/images/blog/meilleurs-lms-europeens.jpg"
-imageAlt: "Une vendeuse souriante tient un smartphone dans une boutique de vêtements"
-imageCredit: "Photo : Mel Navala sur Pexels"
+image: "/images/blog/meilleurs-lms-europeens-formation.jpg"
+imageAlt: "Deux collègues de dos suivent un cours en ligne sur un ordinateur portable, dans un atelier"
+imageCredit: "Photo : Thirdman sur Pexels"
 faq:
   - question: "Qu'est-ce qu'un LMS européen ?"
     answer: "C'est une plateforme de formation éditée par une entreprise dont le siège est en Europe. Le terme ne renseigne pas sur le lieu d'hébergement : un éditeur européen peut héberger chez un fournisseur américain, dans une région européenne. Il faut donc vérifier séparément le siège, l'hébergement et l'hébergeur."
