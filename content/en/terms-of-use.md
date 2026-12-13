@@ -4,7 +4,7 @@ description: "Parole de RH terms of use: access to the site, nature of the conte
 translationKey: "terms"
 ---
 
-Last updated: 9 December 2026.
+Last updated: 13 December 2026.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ The questionnaire offers a first shortlist of software based on the answers give
 
 ## Comparisons
 
-Comparisons of software and services are based on the information published by vendors on the date of the review, shown in the article. To date, Parole de RH has no commercial link with any vendor mentioned. The site may enter into partnerships with software vendors, training providers or other HR businesses. Any content published in that context is clearly labelled as such, and a partnership with a vendor is disclosed in every comparison in which that vendor appears. Prices and features may change: they should be confirmed with each vendor.
+Comparisons of software and services are based on the information published by vendors on the date of the review, shown in the article. Parole de RH has a paid partnership with Beedeez, an LMS vendor, which does not appear in any of the editorial team's comparisons. The site may enter into partnerships with software vendors, training providers or other HR businesses. Any content published in that context is clearly labelled as such, and a partnership with a vendor is disclosed in every comparison in which that vendor appears. Prices and features may change: they should be confirmed with each vendor.
 
 ## Sponsored content
 
