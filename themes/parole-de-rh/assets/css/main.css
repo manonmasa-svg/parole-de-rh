@@ -3354,3 +3354,22 @@ h1, h2, h3, .section-title, .card-title, .article-title, .page-hero h1 {
     color: var(--text-light);
     font-style: italic;
 }
+
+/* Contenu sponsorise : bandeau pleine largeur au-dessus du titre de l'article (13 decembre 2026).
+   Active par `sponsor: "Nom"` dans le frontmatter. */
+.sponsor-note {
+    background: #F7F4EE;
+    border-top: 2px solid var(--accent, #C8452F);
+    border-bottom: 1px solid var(--border);
+    padding: 0.9rem 1.1rem 1rem;
+    margin: 0 0 2rem;
+}
+.sponsor-note .kicker {
+    margin-bottom: 0.35rem;
+}
+.sponsor-note p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--text);
+}

@@ -178,3 +178,22 @@ franck-prime:
     fr: ["Événementiel", "Formation professionnelle"]
     en: ["Events industry", "Professional training"]
   topics: []
+
+# Annonceurs (contenus sponsorises) : `sponsor: "Nom"` dans le frontmatter de l'article affiche le
+# bandeau « Contenu sponsorise ». L'article est signe par l'annonceur, jamais par un nom de plume.
+
+beedeez:
+  id: beedeez
+  name: Beedeez
+  type: organization
+  guest: true
+  employer: Beedeez
+  avatar: ""
+  linkedinUrl: ""
+  role:
+    fr: Annonceur, éditeur de LMS
+    en: Advertiser, LMS vendor
+  bio:
+    fr: "Beedeez est un éditeur français de LMS destiné aux équipes terrain. Cet article a été fourni par Beedeez dans le cadre d'un partenariat rémunéré avec Parole de RH."
+    en: "Beedeez is a French LMS vendor for frontline teams. This article was supplied by Beedeez as part of a paid partnership with Parole de RH."
+  topics: []

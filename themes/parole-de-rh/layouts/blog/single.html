@@ -22,6 +22,14 @@
             </ol>
         </nav>
 
+        {{ with .Params.sponsor }}
+        <!-- Bandeau contenu sponsorise -->
+        <aside class="sponsor-note" aria-label="{{ T "sponsoredLabel" }}">
+            <span class="kicker">{{ T "sponsoredLabel" }}</span>
+            <p>{{ partial "typo.html" (T "sponsoredNote" (dict "Sponsor" .)) }}</p>
+        </aside>
+        {{ end }}
+
         <!-- En-tete de l'article -->
         <header class="article-hero">
             <div class="article-hero-text">

@@ -96,7 +96,8 @@
 {{ with $author }}
     {{ $worksFor := dict "@id" $orgId }}
     {{ if .guest }}{{ $worksFor = dict "@type" "Organization" "name" .employer }}{{ end }}
-    {{ $person := dict "@type" (cond (eq .type "organization") "Organization" "Person") "name" .name "worksFor" $worksFor }}
+    {{ $person := dict "@type" (cond (eq .type "organization") "Organization" "Person") "name" .name }}
+    {{ if ne .type "organization" }}{{ $person = merge $person (dict "worksFor" $worksFor) }}{{ end }}
     {{ with index .jobTitle $lang }}{{ $person = merge $person (dict "jobTitle" .) }}{{ end }}
     {{ with index .bio $lang }}{{ $person = merge $person (dict "description" .) }}{{ end }}
     {{ with index .expertise $lang }}{{ $person = merge $person (dict "knowsAbout" .) }}{{ end }}
