@@ -2,7 +2,7 @@
 title: "What is the best HRIS software in France?"
 translationKey: "article-meilleur-logiciel-sirh"
 date: 2026-10-22T08:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best HRIS software in France: Lucca, Eurécia, Factorial, Sesame HR, Cegid HR and Nibelis compared on modules, prices and hosting."
 categories: ["Comparisons"]
 tags: ["HRIS", "HRIS software", "comparison", "Lucca", "Eurécia", "Factorial", "Cegid"]
@@ -40,7 +40,7 @@ The information below was taken on 21 October 2026 from the vendors' public page
 | Companies targeted | Prices published above 100 employees | From 1 to more than 500 employees | All sizes | Up to large organisations (Scale plan) | Mid-caps and large groups | SMEs with 50 to 250 employees and mid-caps |
 | **Key point** | Most detailed prices | Public price, trial and hosting in France | Public entry price | Clear plans, time and talent | Complete suite for large organisations | HRIS and payroll in one tool |
 
-This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any vendor. The ranking relies on what each vendor publishes.
+This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any of the vendors compared. The ranking relies on what each vendor publishes.
 
 ## What is HRIS software?
 

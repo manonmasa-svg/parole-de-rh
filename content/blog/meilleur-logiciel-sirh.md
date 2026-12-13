@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel SIRH ?"
 translationKey: "article-meilleur-logiciel-sirh"
 date: 2026-10-22T08:00:00+02:00
-lastmod: 2026-11-05T20:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel SIRH : Lucca, Eurécia, Factorial, Sesame HR, Cegid HR et Nibelis comparés sur leurs modules, prix et hébergement."
 categories: ["Comparatifs"]
 tags: ["SIRH", "logiciel SIRH", "comparatif", "Lucca", "Eurécia", "Factorial", "Cegid"]
@@ -40,7 +40,7 @@ Les informations ci-dessous ont été relevées le 21 octobre 2026 sur les pages
 | Entreprises visées | Tarifs publiés au-delà de 100 collaborateurs | De 1 à plus de 500 collaborateurs | Toutes tailles | Jusqu'aux grandes organisations (forfait Scale) | ETI et grands groupes | PME de 50 à 250 salariés et ETI |
 | **À retenir** | Prix les plus détaillés | Prix public, essai et hébergement en France | Prix d'entrée public | Forfaits clairs, temps et talents | Suite complète pour les grandes structures | SIRH et paie dans un même outil |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Qu'est-ce qu'un logiciel SIRH ?
 

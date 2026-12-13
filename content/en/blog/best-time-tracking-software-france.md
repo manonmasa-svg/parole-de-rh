@@ -2,7 +2,7 @@
 title: "What is the best time clock software in France?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-12-02T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best time clock software in France: Combo, Lucca, Kelio, Eurécia, Skello and Factorial compared on prices, clock-in options and terms."
 categories: ["Comparisons"]
 tags: ["time clock software", "time tracking", "clock-in", "comparison", "Combo", "Kelio", "Skello"]
@@ -42,7 +42,7 @@ The information below was taken on 3 November 2026 from the vendors' public page
 
 ## Best time clock software: how this ranking is built
 
-This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any vendor. The ranking relies on what each vendor publishes, using four verifiable criteria:
+This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking relies on what each vendor publishes, using four verifiable criteria:
 
 1. **Published time-tracking price**: price of the clock or time module, with a clearly stated billing unit.
 2. **Clock-in options announced**: computer, mobile, tablet, physical clock, geolocation.

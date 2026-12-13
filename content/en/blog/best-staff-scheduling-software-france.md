@@ -2,7 +2,7 @@
 title: "What is the best staff scheduling software?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-12-02T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best staff scheduling software in France: Combo, Skello, Planday, Kelio, Eurécia and Factorial compared on prices, legal alerts and trials."
 categories: ["Comparisons"]
 tags: ["staff scheduling software", "employee scheduling", "Combo", "Skello", "Planday", "time management"]
@@ -40,7 +40,7 @@ The information below was taken on 16 November 2026 from the vendors' public pag
 | 5 | Eurécia | HRIS module, Business plan from €4.20 excl. VAT per employee (all modules) | 30-day free trial | Real-time alerts on legal rules | Synchronised with absences and training |
 | 6 | Factorial | €2.9 per user in the text, €6.5 in the page title | Free trial | Not found | Unlimited schedules, inconsistent entry price |
 
-This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any vendor. The ranking is based on what each vendor publishes.
+This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking is based on what each vendor publishes.
 
 ## Best staff scheduling software: how this ranking is built
 

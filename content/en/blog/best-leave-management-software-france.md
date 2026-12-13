@@ -2,7 +2,7 @@
 title: "What is the best leave management software?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-11-30T08:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best leave management software in France: Lucca, Eurécia, PayFit, Kelio, Combo, Skello and Factorial compared on prices and terms."
 categories: ["Comparisons"]
 tags: ["leave management software", "paid leave", "absences", "comparison", "Lucca", "Eurécia"]
@@ -41,7 +41,7 @@ The information below was checked on 28 November 2026 on the vendors' public pag
 | 6 | Skello | From €79 per month (Planning Standard), unit not stated | 14-day trial, converted into a subscription unless the customer acts | Scheduling, time and absences | Year N-1 and N leave counters, RTT |
 | 7 | Factorial | €2.9 per user per month in the text, €6.5 in the page title | Free trial with no credit card, cancellable at any time | Depends on the plan | Inconsistent entry price on its page |
 
-This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any vendor. The ranking is based on what each vendor publishes.
+This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking is based on what each vendor publishes.
 
 ## Best leave management software: how this ranking is built
 

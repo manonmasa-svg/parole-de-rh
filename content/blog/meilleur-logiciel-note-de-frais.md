@@ -2,7 +2,7 @@
 title: "Quels sont les 10 meilleurs logiciels de note de frais ?"
 translationKey: "article-meilleur-logiciel-note-de-frais"
 date: 2026-11-17T08:00:00+01:00
-lastmod: 2026-11-17T21:30:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel de note de frais : N2F, Rydoo, Pleo, Lucca, PayFit, Eurécia, Spendesk, Mooncard, Expensya et Jenji comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel note de frais", "notes de frais", "frais professionnels", "N2F", "Rydoo", "Pleo"]
@@ -44,7 +44,7 @@ Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les page
 | 9 | Expensya | Sur devis (offre Premium) | Non relevé | Indemnités journalières, archivage légal |
 | 10 | Jenji | Non publié | Non relevé | Offre liée au logiciel de paie Silae |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Meilleur logiciel de note de frais : comment ce classement est établi
 

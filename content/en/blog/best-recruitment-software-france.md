@@ -2,7 +2,7 @@
 title: "What is the best recruitment software in France?"
 translationKey: "article-meilleur-logiciel-de-recrutement"
 date: 2026-10-21T15:00:00+02:00
-lastmod: 2026-10-21T16:10:00+02:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best recruitment software (ATS) in France: We Recruit, Flatchr, Lucca, Teamtailor, Taleez and Recruitee compared on published offers."
 categories: ["Comparisons"]
 tags: ["recruitment software", "ATS", "comparison", "recruitment", "Flatchr", "Teamtailor", "Taleez"]
@@ -40,7 +40,7 @@ The information below was taken on 21 October 2026 from the vendors' public page
 | Announced AI features | Application analysis and scoring (Avancé plan) | Job offer templates | Not found | AI assistant included | Note-taking, CV matching, writing assistance | Job offer translation (Advance plan) |
 | **Key point** | Public prices and long trial | No commitment, for frontline jobs | Module of an HR suite | Very complete, international tool | Human support | Detailed plans, no prices |
 
-This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any vendor. The ranking relies on what each vendor publishes.
+This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any of the vendors compared. The ranking relies on what each vendor publishes.
 
 ## Best recruitment software: how this ranking is built
 

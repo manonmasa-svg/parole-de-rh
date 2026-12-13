@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel RH ?"
 translationKey: "article-meilleur-logiciel-rh"
 date: 2026-10-07T14:00:00+02:00
-lastmod: 2026-11-28T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel RH : Lucca, Eurécia, PayFit, Kelio et Factorial comparés sur les tarifs et périmètres publiés par les éditeurs."
 categories: ["Comparatifs"]
 tags: ["logiciel RH", "SIRH", "comparatif", "Lucca", "Kelio", "Eurécia", "Factorial", "PayFit"]
@@ -42,7 +42,7 @@ Les informations ci-dessous ont été relevées le 7 octobre 2026 sur les pages 
 | Entreprises visées | Tarifs indicatifs publiés pour les plus de 100 collaborateurs | De 1 à plus de 500 collaborateurs | De 1 à plus de 1 000 collaborateurs | De 50 à plus de 50 000 salariés | Toutes tailles |
 | **À retenir** | Tarifs les plus détaillés | Plateforme RH large pour PME | Spécialiste de la paie | Gestion des temps et hébergement en France | Périmètre étendu à la finance et à l'informatique |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Meilleur logiciel RH : comment ce classement est établi
 

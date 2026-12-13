@@ -2,7 +2,7 @@
 title: "What is the best HR software in France?"
 translationKey: "article-meilleur-logiciel-rh"
 date: 2026-10-07T14:00:00+02:00
-lastmod: 2026-11-28T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best HR software in France: Lucca, Eurécia, PayFit, Kelio and Factorial compared on the prices and scope published by the vendors."
 categories: ["Comparisons"]
 tags: ["HR software", "HRIS", "comparison", "Lucca", "Kelio", "Eurécia", "Factorial", "PayFit"]
@@ -42,7 +42,7 @@ The information below was taken on 7 October 2026 from the vendors' public pages
 | Target companies | Indicative prices published for more than 100 employees | From 1 to more than 500 employees | From 1 to more than 1,000 employees | From 50 to more than 50,000 employees | All sizes |
 | **Key point** | Most detailed prices | Broad HR platform for SMEs | Payroll specialist | Time management and hosting in France | Scope extended to finance and IT |
 
-This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any vendor. The ranking relies on what each vendor publishes.
+This comparison is not based on a test of the software. Parole de RH has not used any of these tools and has no commercial link with any of the vendors compared. The ranking relies on what each vendor publishes.
 
 ## Best HR software: how this ranking is built
 

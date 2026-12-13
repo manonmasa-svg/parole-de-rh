@@ -2,7 +2,7 @@
 title: "Qu'est-ce qu'un logiciel de gestion RH et lequel choisir ?"
 translationKey: "article-logiciel-gestion-rh"
 date: 2026-10-08T08:00:00+02:00
-lastmod: 2026-11-28T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Logiciel de gestion RH : définition, fonctionnalités, éditeurs présents en France et critères de choix, sources à l'appui."
 categories: ["Comparatifs"]
 tags: ["logiciel gestion RH", "logiciel RH", "SIRH", "logiciel de paie", "gestion du personnel"]
@@ -98,7 +98,7 @@ Le tableau ci-dessous reprend les informations publiées par les éditeurs le 7 
 | Factorial | À partir de 2,9 € par utilisateur et par mois (relevé du 5 novembre 2026) | Essai gratuit, modules finance et informatique | Préparation et vérification |
 | PayFit | 27 € par mois et par collaborateur (offre Starter, première paie, relevé du 28 novembre 2026) | Spécialiste de la paie et de la DSN | Cœur de l'offre |
 
-Parole de RH n'a testé aucun de ces logiciels et n'a de lien commercial avec aucun éditeur. Le classement proposé dans le comparatif repose sur la transparence des informations publiées, pas sur la qualité à l'usage.
+Parole de RH n'a testé aucun de ces logiciels et n'a de lien commercial avec aucun des éditeurs comparés. Le classement proposé dans le comparatif repose sur la transparence des informations publiées, pas sur la qualité à l'usage.
 
 ### Quel logiciel pour quelle situation ?
 

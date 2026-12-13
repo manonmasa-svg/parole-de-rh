@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de planning du personnel ?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-12-02T18:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel de planning : Combo, Skello, Planday, Kelio, Eurécia et Factorial comparés sur leurs prix, alertes légales et essais."
 categories: ["Comparatifs"]
 tags: ["logiciel de planning", "planning du personnel", "Combo", "Skello", "Planday", "gestion des temps"]
@@ -40,7 +40,7 @@ Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les page
 | 5 | Eurécia | Module du SIRH, offre Business dès 4,20 € HT par collaborateur (tous modules) | Essai gratuit de 30 jours | Alertes en temps réel sur les règles légales | Synchronisation avec absences et formations |
 | 6 | Factorial | 2,9 € par utilisateur dans le texte, 6,5 € dans le titre de la page | Essai gratuit | Non relevé | Plannings illimités, prix d'entrée incohérent |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Meilleur logiciel de planning : comment ce classement est établi
 

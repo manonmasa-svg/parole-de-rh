@@ -18,5 +18,5 @@ Chaque comparatif de Parole de RH classe des solutions sur des critères vérifi
 
 - **Des critères vérifiables** : prix publié, essai gratuit et durée d'engagement, hébergement et sécurité affichés, fonctions annoncées, entreprises visées.
 - **Des relevés datés** : les informations viennent des pages publiques des éditeurs, et chaque article indique la date de ses relevés. La mention « non relevé » signale une information absente des pages consultées.
-- **Aucun test ni lien commercial** : les logiciels et les cartes comparés n'ont pas été testés, et Parole de RH n'a de lien commercial avec aucun éditeur ni émetteur.
+- **Aucun test ni lien commercial** : les logiciels et les cartes comparés n'ont pas été testés, et Parole de RH n'a de lien commercial avec aucun des éditeurs et émetteurs comparés.
 - **Des sources officielles pour les dispositifs RH** : les comparatifs de contrats, de ruptures ou d'avantages salariés s'appuient sur les fiches officielles de Service-Public.

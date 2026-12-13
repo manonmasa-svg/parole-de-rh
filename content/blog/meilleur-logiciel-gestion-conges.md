@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de gestion des congés ?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-11-30T08:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel de gestion des congés : Lucca, Eurécia, PayFit, Kelio, Combo, Skello et Factorial comparés sur prix et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de gestion des congés", "congés payés", "absences", "comparatif", "Lucca", "Eurécia"]
@@ -41,7 +41,7 @@ Les informations ci-dessous ont été relevées le 28 novembre 2026 sur les page
 | 6 | Skello | Dès 79 € par mois (Planning Standard), unité non précisée | Essai de 14 jours, converti en abonnement sans démarche contraire | Planning, temps et absences | Compteurs de congés N-1 et N, RTT |
 | 7 | Factorial | 2,9 € par utilisateur et par mois dans le texte, 6,5 € dans le titre de la page | Essai gratuit sans carte bancaire, annulable à tout moment | Selon l'offre | Prix d'entrée incohérent sur sa page |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Meilleur logiciel de gestion des congés : comment ce classement est établi
 

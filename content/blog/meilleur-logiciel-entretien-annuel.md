@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel d'entretien annuel ?"
 translationKey: "article-meilleur-logiciel-entretien-annuel"
 date: 2026-12-11T10:45:00+01:00
-lastmod: 2026-12-11T10:45:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Meilleur logiciel entretien annuel : Lucca, Eurécia, PayFit, Factorial, Zola et Elevo comparés sur prix, engagement et fonctions."
 categories: ["Comparatifs"]
 tags: ["logiciel entretien annuel", "entretien annuel d'évaluation", "entretien de parcours professionnel", "comparatif", "Lucca", "Zola"]
@@ -40,7 +40,7 @@ Les informations ci-dessous ont été relevées le 11 décembre 2026 sur les pag
 | 5 | Zola | Spécialiste talents | Non publié (devis) | Non publié | Tous types d'entretiens, objectifs, modèles mis à jour, ISO 27001, données en France |
 | 6 | Elevo | Spécialiste talents | Non publié (démonstration) | Non publié | Entretiens annuels et professionnels, objectifs, People Review, feedback 360 |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun éditeur. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
 
 ## Notre méthode de classement
 

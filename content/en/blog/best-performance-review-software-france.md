@@ -2,7 +2,7 @@
 title: "What is the best performance review software?"
 translationKey: "article-meilleur-logiciel-entretien-annuel"
 date: 2026-12-11T10:45:00+01:00
-lastmod: 2026-12-11T10:45:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best performance review software in France: Lucca, Eurécia, PayFit, Factorial, Zola and Elevo compared on price and features."
 categories: ["Comparisons"]
 tags: ["performance review software", "annual performance review", "career path review", "comparison", "Lucca", "Zola"]
@@ -40,7 +40,7 @@ The information below was checked on 11 December 2026 on the vendors' public Fre
 | 5 | Zola | Talent specialist | Not published (quote) | Not published | All review types, objectives, updated templates, ISO 27001, data in France |
 | 6 | Elevo | Talent specialist | Not published (demo) | Not published | Annual and career reviews, objectives, People Review, 360 feedback |
 
-This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial link with any vendor. The ranking is based on what each vendor publishes.
+This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial link with any of the vendors compared. The ranking is based on what each vendor publishes.
 
 ## Our ranking method
 

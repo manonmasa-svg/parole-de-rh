@@ -2,7 +2,7 @@
 title: "What is the best training software (LMS)?"
 translationKey: "article-meilleur-logiciel-formation"
 date: 2026-11-27T08:00:00+01:00
-lastmod: 2026-11-27T08:00:00+01:00
+lastmod: 2026-12-13T22:19:00+01:00
 description: "Best training software: 10 LMS and training management tools compared on published prices, trials, commitments and security."
 categories: ["Comparisons"]
 tags: ["training software", "LMS", "e-learning", "skills development plan", "comparison"]
@@ -44,7 +44,7 @@ The information below was checked on 24 November 2026 on the vendors' public pag
 | 9 | Docebo | LMS | On quote | One-year minimum contract | Most customers sign for 3 to 5 years |
 | 10 | Teach Up | LMS and authoring tool | On quote | Not found | Two offers, Studio and Platform |
 
-This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any vendor. The ranking is based on what each vendor publishes.
+This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking is based on what each vendor publishes.
 
 ## Best training software: how this ranking is built
 
