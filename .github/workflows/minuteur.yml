@@ -1,0 +1,39 @@
+name: Minuteur de publication
+
+# Met le site en ligne a une heure precise, sans dependre des taches planifiees de GitHub
+# (souvent executees avec plusieurs heures de retard). Lancement manuel :
+#   gh workflow run minuteur.yml --ref main -f heure=2026-12-15T08:01:00+01:00
+# L environnement "minuteur" porte une attente en minutes (wait_timer), reglee AVANT le lancement.
+# Le reste du temps (quelques minutes) est attendu dans le job, puis hugo.yml est lance.
+
+on:
+  workflow_dispatch:
+    inputs:
+      heure:
+        description: "Heure de publication, avec fuseau (ex : 2026-12-15T08:01:00+01:00)"
+        type: string
+        required: true
+
+permissions:
+  actions: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    environment: minuteur
+    steps:
+      - name: Attendre l heure de publication
+        env:
+          HEURE: ${{ inputs.heure }}
+        run: |
+          cible=$(date -d "$HEURE" +%s)
+          reste=$(( cible - $(date +%s) ))
+          echo "Publication prevue le $(date -u -d "@$cible"), reste $reste secondes"
+          if [ "$reste" -gt 19800 ]; then echo "Attente trop longue : regler wait_timer"; exit 1; fi
+          if [ "$reste" -gt 0 ]; then sleep "$reste"; fi
+
+      - name: Lancer la mise en ligne
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hugo.yml --ref main --repo "$GITHUB_REPOSITORY"
