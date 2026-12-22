@@ -16,8 +16,8 @@ steps:
     label: { fr: "Besoin", en: "Need" }
     question: { fr: "Quel est votre besoin principal ?", en: "What is your main need?" }
     help:
-      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, planning, congés, recrutement, onboarding, entretiens annuels, formation ou notes de frais."
-      en: "Your main need determines the type of software: payroll, HRIS, time management, scheduling, leave, recruitment, onboarding, performance reviews, training or expense reports."
+      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, planning, congés, recrutement, onboarding, entretiens annuels, formation, notes de frais ou CSE."
+      en: "Your main need determines the type of software: payroll, HRIS, time management, scheduling, leave, recruitment, onboarding, performance reviews, training, expense reports or works council (CSE)."
     options:
       - { value: paie, label: { fr: "Produire la paie et la DSN", en: "Run payroll and the DSN" }, hint: { fr: "Bulletins, déclarations sociales, conventions collectives", en: "Payslips, social security returns, collective agreements" } }
       - { value: sirh, label: { fr: "Centraliser la gestion RH", en: "Centralise HR management" }, hint: { fr: "Dossiers du personnel, congés et absences, entretiens", en: "Employee records, leave and absence, reviews" } }
@@ -29,6 +29,7 @@ steps:
       - { value: entretiens, label: { fr: "Mener les entretiens annuels", en: "Run performance reviews" }, hint: { fr: "Campagnes, objectifs, entretien de parcours professionnel", en: "Campaigns, objectives, career path reviews" } }
       - { value: formation, label: { fr: "Former les salariés", en: "Train employees" }, hint: { fr: "E-learning, parcours, plan de formation", en: "E-learning, learning paths, training plan" } }
       - { value: frais, label: { fr: "Gérer les notes de frais", en: "Manage expense reports" }, hint: { fr: "Justificatifs, frais kilométriques, remboursements", en: "Receipts, mileage, reimbursements" } }
+      - { value: cse, label: { fr: "Gérer un CSE", en: "Run a works council (CSE)" }, hint: { fr: "Comptabilité, budgets, billetterie et avantages", en: "Accounting, budgets, ticketing and benefits" } }
   - key: size
     label: { fr: "Taille", en: "Size" }
     question: { fr: "Combien de salariés compte l'entreprise ?", en: "How many employees does the company have?" }
@@ -64,6 +65,7 @@ articles:
   conges: { fr: meilleur-logiciel-gestion-conges.md, en: best-leave-management-software-france.md }
   onboarding: { fr: meilleur-logiciel-onboarding.md, en: best-employee-onboarding-software-france.md }
   entretiens: { fr: meilleur-logiciel-entretien-annuel.md, en: best-performance-review-software-france.md }
+  cse: { fr: meilleur-logiciel-cse.md, en: best-works-council-software-france.md }
 
 # needs : besoin -> ordre dans le comparatif correspondant (sert à départager deux scores égaux)
 # sizes : tranches pour lesquelles l'éditeur publie une offre (liste vide = non relevé, sans effet)
@@ -402,6 +404,60 @@ vendors:
       fr: "Entretiens annuels, semestriels, trimestriels ou professionnels, objectifs, People Review et feedback 360, trames personnalisables en français et en anglais. Aucun prix publié, accès sur démonstration."
       en: "Annual, half-yearly, quarterly or career reviews, objectives, People Review and 360 feedback, customisable templates in French and English. No published price, access through a demo."
     checked: { fr: "Relevé du 11 décembre 2026", en: "Checked on 11 December 2026" }
+  - name: Happy-Compta
+    needs: { cse: 1 }
+    sizes: []
+    flags: { price: true, flex: true }
+    target: { fr: "CSE qui veulent surtout tenir leurs comptes", en: "Works councils mainly looking to keep their accounts" }
+    fact:
+      fr: "Comptabilité et gestion du CSE, avec budgets de fonctionnement et d'activités sociales et culturelles séparés. Formule gratuite limitée à 20 opérations par an, puis 449 € par an pour Starter en abonnement annuel (299 € par an avec un engagement de 4 ans). Essai gratuit de 30 jours, pas de billetterie à prix réduits mentionnée sur la page des tarifs."
+      en: "Works council accounting and management, with separate operating and social and cultural activities budgets. Free plan limited to 20 transactions per year, then €449 per year for Starter on an annual subscription (€299 per year with a 4-year commitment). 30-day free trial, no discounted ticketing mentioned on the pricing page."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: Kalidea
+    needs: { cse: 2 }
+    sizes: []
+    flags: { secure: true, service: true }
+    target: { fr: "Offres jusqu'à 500, de 501 à 1 000 et au-delà de 1 000 bénéficiaires", en: "Offers for up to 500, 501 to 1,000 and over 1,000 beneficiaries" }
+    fact:
+      fr: "Billetterie, application mobile, site internet du CSE, comptabilité générale et analytique et formation à distance dans les trois offres complètes. Données hébergées en France, aucun prix publié."
+      en: "Ticketing, mobile app, works council website, general and analytical accounting and remote training in all three full offers. Data hosted in France, no published price."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: Leeto
+    needs: { cse: 3 }
+    sizes: []
+    flags: { service: true }
+    target: { fr: "CSE qui ouvrent ou changent de compte", en: "Works councils opening or changing accounts" }
+    fact:
+      fr: "Comptes de paiement réservés au CSE, reliés à la comptabilité, avantages et billetterie. Remboursement des salariés sur facture traité par ses équipes et assistance juridique. Aucun prix publié, accès sur démonstration."
+      en: "Payment accounts reserved for the works council, linked to accounting, plus benefits and ticketing. Invoice-based reimbursement of employees handled by its teams and legal assistance. No published price, access through a demo."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: Edenred Solutions CSE
+    needs: { cse: 4 }
+    sizes: []
+    flags: {}
+    target: { fr: "Socle commun complété par des modules", en: "Common base completed by modules" }
+    fact:
+      fr: "Billetterie, logiciel de gestion, site internet et application mobile. Remboursement sur facture et comptabilité avancée en modules complémentaires. Aucun prix publié, accès sur devis."
+      en: "Ticketing, management software, website and mobile app. Invoice-based reimbursement and advanced accounting as additional modules. No published price, access on quote."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: HappyPal
+    needs: { cse: 5 }
+    sizes: []
+    flags: { service: true }
+    target: { fr: "CSE qui réunissent avantages et comptabilité", en: "Works councils combining benefits and accounting" }
+    fact:
+      fr: "Billetterie, chèques-cadeaux, subventions, communication et comptabilité avec rapprochements bancaires et états de clôture. Interlocuteur dédié et support utilisateur annoncé 7 jours sur 7. Aucun prix publié, accès sur devis."
+      en: "Ticketing, gift vouchers, subsidies, communication and accounting with bank reconciliation and year-end statements. Dedicated contact and user support announced 7 days a week. No published price, access on quote."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: Swile
+    needs: { cse: 6 }
+    sizes: []
+    flags: {}
+    target: { fr: "Entreprises qui utilisent déjà l'application Swile", en: "Companies already using the Swile app" }
+    fact:
+      fr: "Billetterie, cartes cadeaux, portail personnalisé, enquêtes et notifications dans la même application que les titres-restaurant Swile. Comptabilité citée sans détail, aucun prix publié, accès sur démonstration."
+      en: "Ticketing, gift cards, customised portal, surveys and notifications in the same app as Swile meal vouchers. Accounting mentioned without details, no published price, access through a demo."
+    checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
 
 # Les cinq critères affichés sous le questionnaire (repris des comparatifs SIRH et paie)
 criteria:
