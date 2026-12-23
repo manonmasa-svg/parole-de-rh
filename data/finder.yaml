@@ -356,9 +356,9 @@ vendors:
     flags: { price: true, flex: true }
     target: { fr: "Équipes de terrain, jusqu'à 10 000 employés (offre Entreprise)", en: "Frontline teams, up to 10,000 employees (Enterprise plan)" }
     fact:
-      fr: "Planning dès 79 € par mois (Planning Standard) ou 109 € (Planning Max, avec planification automatique), badgeuse sur tablette et mobile dès 59 € par mois, alertes selon la convention collective, 10 % de remise en engagement annuel. Essai de 14 jours converti automatiquement en abonnement sans démarche contraire, prix hors TVA selon les conditions générales."
-      en: "Scheduling from €79 per month (Planning Standard) or €109 (Planning Max, with automatic scheduling), time clock on tablet and mobile from €59 per month, alerts based on the collective agreement, 10% off with an annual commitment. 14-day trial automatically converted into a subscription unless the customer acts, prices excluding VAT according to the terms and conditions."
-    checked: { fr: "Relevé des 3, 16 et 23 novembre 2026", en: "Checked on 3, 16 and 23 November 2026" }
+      fr: "Planning dès 79 € par mois (Planning Standard) ou 109 € (Planning Max, avec planification automatique), badgeuse sur tablette et mobile dès 59 € par mois, alertes selon la convention collective, 10 % de remise en engagement annuel. Essai de 14 jours converti automatiquement en abonnement sans démarche contraire, prix hors TVA selon les conditions générales, facturés par tranche d'utilisateurs actifs et par établissement."
+      en: "Scheduling from €79 per month (Planning Standard) or €109 (Planning Max, with automatic scheduling), time clock on tablet and mobile from €59 per month, alerts based on the collective agreement, 10% off with an annual commitment. 14-day trial automatically converted into a subscription unless the customer acts, prices excluding VAT according to the terms and conditions, billed per active user tier and per site."
+    checked: { fr: "Relevé des 3, 16 et 23 novembre et du 23 décembre 2026", en: "Checked on 3, 16 and 23 November and 23 December 2026" }
   - name: Planday
     needs: { planning: 3 }
     sizes: []

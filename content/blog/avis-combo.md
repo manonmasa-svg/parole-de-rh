@@ -2,7 +2,7 @@
 title: "Avis Combo : que vaut ce logiciel de planning et RH ?"
 translationKey: "article-avis-combo"
 date: 2026-12-03T08:00:00+01:00
-lastmod: 2026-12-03T08:00:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Avis Combo (ex Snapshift) : prix par établissement, engagement, planning, pointeuse, congés, paie Combo Pay et limites du logiciel."
 categories: ["Avis"]
 tags: ["Combo", "avis Combo", "Snapshift", "logiciel de planning", "tarifs Combo"]
@@ -124,7 +124,7 @@ Combo arrive en tête des comparatifs du [meilleur logiciel de planning]({{< rel
 | Éditeur | Prix d'entrée | Unité | Essai ou engagement |
 |---|---|---|---|
 | Combo | 68 € par mois (Time, relevé du 2 décembre 2026) | Par établissement, selon les employés actifs | Sans engagement, préavis de 15 jours |
-| Skello | 79 € par mois (Planning Standard, relevé du 28 novembre 2026) | Non précisée | 14 jours d'essai, puis abonnement automatique |
+| Skello | 79 € par mois (Planning Standard, relevé du 28 novembre 2026) | Tranche d'utilisateurs actifs, par établissement | 14 jours d'essai, puis abonnement automatique |
 | Planday | 2,99 € par mois (relevé du 16 novembre 2026) | Par utilisateur, 5 minimum | 30 jours gratuits |
 | Kelio | 3,05 € HT par mois (50 salariés, relevé du 28 novembre 2026) | Par salarié | Engagement initial de 3 ans |
 

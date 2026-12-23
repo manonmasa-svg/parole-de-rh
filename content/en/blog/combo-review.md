@@ -2,7 +2,7 @@
 title: "Combo review: is this scheduling and HR software worth it?"
 translationKey: "article-avis-combo"
 date: 2026-12-03T08:00:00+01:00
-lastmod: 2026-12-03T08:00:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Combo review (formerly Snapshift): price per site, commitment, scheduling, time clock, leave, Combo Pay payroll and limits."
 categories: ["Reviews"]
 tags: ["Combo", "Combo review", "Snapshift", "staff scheduling software", "Combo pricing"]
@@ -124,7 +124,7 @@ Combo ranks first in the comparisons of the [best staff scheduling software in F
 | Vendor | Entry price | Unit | Trial or commitment |
 |---|---|---|---|
 | Combo | €68 per month (Time, checked on 2 December 2026) | Per site, depending on active employees | No commitment, 15 days' notice |
-| Skello | €79 per month (Planning Standard, checked on 28 November 2026) | Not stated | 14-day trial, then automatic subscription |
+| Skello | €79 per month (Planning Standard, checked on 28 November 2026) | Active user tier, per site | 14-day trial, then automatic subscription |
 | Planday | €2.99 per month (checked on 16 November 2026) | Per user, 5 minimum | 30 days free |
 | Kelio | €3.05 excl. VAT per month (50 employees, checked on 28 November 2026) | Per employee | 3-year initial commitment |
 

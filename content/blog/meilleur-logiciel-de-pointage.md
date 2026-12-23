@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de pointage ?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Meilleur logiciel de pointage : Combo, Lucca, Kelio, Eurécia, Skello et Factorial comparés sur leurs prix, badgeuses et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de pointage", "badgeuse", "gestion des temps", "comparatif", "Combo", "Kelio", "Skello"]
@@ -14,7 +14,7 @@ faq:
   - question: "Quel est le meilleur logiciel de pointage ?"
     answer: "Il n'existe pas de meilleur logiciel de pointage dans l'absolu : tout dépend du nombre d'établissements, de salariés et du besoin de badgeuse physique. Sur les critères vérifiables retenus ici, Combo arrive en tête, seul éditeur à publier le prix de sa pointeuse (2 euros par salarié et par mois en option). Suivent Lucca (feuilles de temps à 3,00 euros hors taxes par collaborateur et par mois, sans durée d'engagement), Kelio (à partir de 3,05 euros hors taxes pour 50 salariés, engagement de 3 ans), Eurécia, Skello et Factorial."
   - question: "Combien coûte un logiciel de pointage ?"
-    answer: "Les prix relevés le 3 novembre 2026 ne se comparent pas directement, car chaque éditeur facture différemment : par établissement chez Combo (68 euros par mois, plus 2 euros par salarié pour la pointeuse), par salarié chez Kelio (3,05 euros hors taxes pour 50 salariés) et Lucca (3,00 euros hors taxes pour les feuilles de temps), par mois sans unité précisée chez Skello (badgeuse dès 59 euros). Factorial affiche un prix d'entrée de 2,9 euros par utilisateur dans le texte de sa page et 6,5 euros dans son titre."
+    answer: "Les prix relevés le 3 novembre 2026 ne se comparent pas directement, car chaque éditeur facture différemment : par établissement chez Combo (68 euros par mois, plus 2 euros par salarié pour la pointeuse), par salarié chez Kelio (3,05 euros hors taxes pour 50 salariés) et Lucca (3,00 euros hors taxes pour les feuilles de temps), par tranche d'utilisateurs actifs et par établissement chez Skello (badgeuse dès 59 euros par mois). Factorial affiche un prix d'entrée de 2,9 euros par utilisateur dans le texte de sa page et 6,5 euros dans son titre."
   - question: "Un logiciel de pointage permet-il de badger sur mobile ?"
     answer: "Oui, chez les six éditeurs comparés. Combo, Skello et Factorial annoncent un pointage sur smartphone ou tablette avec géolocalisation. Kelio et Lucca proposent une badgeuse virtuelle et, en option, une badgeuse physique. Eurécia annonce un pointage en ligne, en un clic sur son application."
   - question: "L'employeur doit-il contrôler le temps de travail ?"
@@ -33,7 +33,7 @@ Les informations ci-dessous ont été relevées le 3 novembre 2026 sur les pages
 
 | Critère | Combo | Lucca | Kelio | Eurécia | Skello | Factorial |
 |---|---|---|---|---|---|---|
-| Prix publié | 68 € ou 89 € par établissement et par mois, pointeuse en option à 2 € par salarié et par mois | Feuilles de temps : 3,00 € HT par collaborateur et par mois (plus de 100 collaborateurs) | À partir de 3,05 € HT par salarié et par mois (50 salariés) | À partir de 4,20 € HT par collaborateur et par mois, par pack de 10 | Badgeuse dès 59 € par mois, unité non précisée | À partir de 2,9 € par utilisateur et par mois (texte), 6,5 € (titre de la page) |
+| Prix publié | 68 € ou 89 € par établissement et par mois, pointeuse en option à 2 € par salarié et par mois | Feuilles de temps : 3,00 € HT par collaborateur et par mois (plus de 100 collaborateurs) | À partir de 3,05 € HT par salarié et par mois (50 salariés) | À partir de 4,20 € HT par collaborateur et par mois, par pack de 10 | Badgeuse dès 59 € par mois, selon une tranche d'utilisateurs actifs par établissement | À partir de 2,9 € par utilisateur et par mois (texte), 6,5 € (titre de la page) |
 | Modes de pointage annoncés | Tablette, smartphone, géolocalisation, photo aléatoire | Déclaratif, badgeuse virtuelle ou physique | Badgeage virtuel, pointeuse physique en option | Pointage en ligne, en un clic sur l'application | Tablette et mobile, géolocalisation | Ordinateur, mobile, QR code, géolocalisation |
 | Essai et engagement | Essai gratuit proposé, engagement non relevé | Sans durée d'engagement | Engagement initial de 3 ans | Essai de 30 jours sans engagement, engagement de l'abonnement fixé au contrat | Essai de 14 jours, converti en abonnement sans démarche contraire | Essai gratuit |
 | Hébergement et sécurité affichés | Union européenne, Google Cloud, aucune certification mentionnée (relevé du 2 décembre 2026) | OVH en France et en Allemagne, ISO 27001 (relevé du 25 octobre 2026) | France, ISO 27001, HDS | Hébergé en France (relevé du 21 octobre 2026) | Non relevé | Union européenne, ISO 27001, SOC 2 (relevé du 25 octobre 2026) |
@@ -55,7 +55,7 @@ Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé
 | 2 | Lucca | Prix publié pour les feuilles de temps, sans durée d'engagement, badgeuse virtuelle ou physique |
 | 3 | Kelio | Grille détaillée par formule et par taille, hébergement en France, mais engagement initial de 3 ans |
 | 4 | Eurécia | Prix d'entrée et essai de 30 jours, pointage intégré à un SIRH large |
-| 5 | Skello | Prix d'entrée affichés et pause saisonnière, mais unité de prix non précisée et essai converti automatiquement |
+| 5 | Skello | Prix d'entrée affichés et pause saisonnière, mais unité de prix expliquée seulement dans le centre d'aide et essai converti automatiquement |
 | 6 | Factorial | Modes de pointage complets, mais deux prix d'entrée différents sur la même page |
 
 Le **logiciel de pointage** idéal dépend surtout de l'organisation de l'entreprise : nombre d'établissements, salariés sur le terrain ou au bureau, besoin d'une badgeuse murale.
@@ -125,7 +125,7 @@ Skello publie trois familles d'offres, avec 10 % de réduction pour un engagemen
 | Duo Standard (planning et badgeuse) | Dès 99 € par mois | Planning conforme et badgeuse |
 | Duo Max | Dès 129 € par mois | Prévision des besoins, création automatique de plannings |
 
-- **Unité de prix** : la page ne précise pas si ces montants s'entendent par établissement ou par entreprise.
+- **Unité de prix** : la page de tarifs ne la précise pas, mais le centre d'aide (consulté le 23 décembre 2026) indique une tranche d'utilisateurs actifs, par établissement.
 - **Taxes** : la page de tarifs ne dit pas si les prix sont hors taxes, mais les conditions générales de Skello (version du 1er décembre 2025, consultées le 23 novembre 2026) précisent que tous les prix sont exprimés hors TVA.
 - **Essai** : 14 jours gratuits. Selon la FAQ, l'essai se convertit automatiquement en abonnement en l'absence de démarche contraire à la fin de la période.
 - **Saisonnalité** : l'abonnement peut être mis en pause jusqu'à 9 mois sur 12 mois glissants, pour un client depuis au moins 3 mois.
@@ -164,7 +164,7 @@ Pour une entreprise qui cherche d'abord un SIRH dont le pointage n'est qu'un mod
 
 ## Logiciel de pointage : les critères pour bien choisir
 
-1. **Le mode de facturation** : par établissement (Combo), par salarié (Kelio, Lucca, Eurécia) ou par mois sans unité précisée (Skello). Le coût total dépend fortement de l'organisation de l'entreprise.
+1. **Le mode de facturation** : par établissement (Combo), par salarié (Kelio, Lucca, Eurécia) ou par tranche d'utilisateurs actifs et par établissement (Skello). Le coût total dépend fortement de l'organisation de l'entreprise.
 2. **Le mode de pointage** : badgeuse murale, tablette partagée, smartphone ou saisie déclarative. Les salariés sur le terrain ont besoin d'une solution mobile.
 3. **L'engagement** : de l'absence de durée d'engagement (Lucca) à 3 ans (Kelio). Les conditions d'essai comptent aussi : chez Skello, l'essai devient un abonnement sans démarche contraire.
 4. **Les données personnelles** : la géolocalisation et la photo au moment du pointage portent sur des données personnelles des salariés.
@@ -189,7 +189,7 @@ Il n'existe pas de meilleur logiciel de pointage dans l'absolu : tout dépend du
 <details>
 <summary>Combien coûte un logiciel de pointage ?</summary>
 
-Les prix relevés le 3 novembre 2026 ne se comparent pas directement, car chaque éditeur facture différemment : par établissement chez Combo (68 euros par mois, plus 2 euros par salarié pour la pointeuse), par salarié chez Kelio (3,05 euros hors taxes pour 50 salariés) et Lucca (3,00 euros hors taxes pour les feuilles de temps), par mois sans unité précisée chez Skello (badgeuse dès 59 euros). Factorial affiche un prix d'entrée de 2,9 euros par utilisateur dans le texte de sa page et 6,5 euros dans son titre.
+Les prix relevés le 3 novembre 2026 ne se comparent pas directement, car chaque éditeur facture différemment : par établissement chez Combo (68 euros par mois, plus 2 euros par salarié pour la pointeuse), par salarié chez Kelio (3,05 euros hors taxes pour 50 salariés) et Lucca (3,00 euros hors taxes pour les feuilles de temps), par tranche d'utilisateurs actifs et par établissement chez Skello (badgeuse dès 59 euros par mois). Factorial affiche un prix d'entrée de 2,9 euros par utilisateur dans le texte de sa page et 6,5 euros dans son titre.
 
 </details>
 
@@ -215,6 +215,7 @@ L'employeur doit respecter les durées maximales de travail : 10 heures par jour
 - Kelio, [Tarifs](https://www.kelio.com/fr/tarifs.html), page consultée le 3 novembre 2026.
 - Eurécia, [Tarifs](https://www.eurecia.com/tarifs) et [Logiciel de pointage](https://www.eurecia.com/logiciel-pointage), pages consultées le 3 novembre 2026.
 - Skello, [Tarifs](https://www.skello.io/pricing), page consultée le 3 novembre 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello), page du centre d'aide datée du 6 juin 2025, consultée le 23 décembre 2026.
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales), version du 1er décembre 2025, consultées le 23 novembre 2026.
 - Factorial, [Tarifs](https://factorial.fr/tarifs) et [Logiciel de pointage](https://factorial.fr/logiciel-pointage), pages consultées le 3 novembre 2026.
 - Service-Public, [Durée du travail d'un salarié du secteur privé à temps plein âgé d'au moins 18 ans](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), fiche vérifiée le 25 septembre 2025, consultée le 3 novembre 2026.

@@ -2,7 +2,7 @@
 title: "Skello review: is this scheduling software worth it?"
 translationKey: "article-avis-skello"
 date: 2026-11-24T08:00:00+01:00
-lastmod: 2026-11-24T08:00:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Skello review: published prices, trial, commitment, scheduling, time clock, payroll preparation, security and limits."
 categories: ["Reviews"]
 tags: ["Skello", "Skello review", "staff scheduling software", "time clock", "Skello pricing"]
@@ -12,9 +12,9 @@ imageAlt: "Four colleagues around a workstation, one checking his watch while an
 imageCredit: "Photo: Campaign Creators on Unsplash"
 faq:
   - question: "Is Skello a good software?"
-    answer: "Skello is a staff scheduling and time management software designed for frontline teams (restaurants, retail, healthcare, services). On 23 November 2026, its published plans started at 59 euros per month for the time clock and 79 euros per month for scheduling, with a 14-day trial. Its strengths: scheduling alerts based on the collective agreement, calculation of payroll variables, many payroll integrations and a seasonal pause of the subscription. Its limits: the trial turns into a subscription unless the customer takes action, the pricing page does not state the price unit, the termination notice reaches 3 months on an annual commitment and no security certification is mentioned."
+    answer: "Skello is a staff scheduling and time management software designed for frontline teams (restaurants, retail, healthcare, services). On 23 November 2026, its published plans started at 59 euros per month for the time clock and 79 euros per month for scheduling, with a 14-day trial. Its strengths: scheduling alerts based on the collective agreement, calculation of payroll variables, many payroll integrations and a seasonal pause of the subscription. Its limits: the trial turns into a subscription unless the customer takes action, the price unit is only explained in the help centre (active user tier, per site), the termination notice reaches 3 months on an annual commitment and no security certification is mentioned."
   - question: "How much does Skello cost?"
-    answer: "On 23 November 2026, Skello's pricing page listed Planning Standard from 79 euros per month, Planning Max from 109 euros, Badgeuse (time clock) Standard from 59 euros, Badgeuse Max from 89 euros, Duo Standard from 99 euros and Duo Max from 129 euros, with a 10% discount for an annual commitment. The Enterprise plan, for 200 to 10,000 employees, is custom-priced. The page does not say whether these prices apply per site or to the whole account. The terms and conditions state that prices exclude VAT."
+    answer: "On 23 November 2026, Skello's pricing page listed Planning Standard from 79 euros per month, Planning Max from 109 euros, Badgeuse (time clock) Standard from 59 euros, Badgeuse Max from 89 euros, Duo Standard from 99 euros and Duo Max from 129 euros, with a 10% discount for an annual commitment. The Enterprise plan, for 200 to 10,000 employees, is custom-priced. The page does not state the unit, but Skello's help centre describes active user tiers, per site. The terms and conditions state that prices exclude VAT."
   - question: "Does Skello require a commitment?"
     answer: "The 14-day trial does not, but according to the FAQ on the pricing page it automatically turns into a subscription if the customer takes no action. The terms and conditions (version of 1 December 2025) then provide for automatic renewal for periods of one month or 12 months, with a termination notice of one month for a monthly subscription and 3 months for an annual or multi-year subscription."
   - question: "Does Skello handle payroll?"
@@ -23,7 +23,7 @@ faq:
 
 > **In brief:**
 > 1. **Skello** is a French staff scheduling, time clock and payroll preparation software for frontline teams. The vendor claims 30,000 teams and 700,000 employees as users (checked on 23 November 2026).
-> 2. Published plans start at €59 per month (Badgeuse Standard, time clock) and €79 per month (Planning Standard), with a 14-day trial and a 10% discount for an annual commitment. The price unit is not stated.
+> 2. Published plans start at €59 per month (Badgeuse Standard, time clock) and €79 per month (Planning Standard), with a 14-day trial and a 10% discount for an annual commitment. According to the help centre, the price depends on the plan and on an active user tier, per site.
 > 3. Scheduling alerts follow the collective agreement. The software calculates payroll variables and exports them to Silae, Sage, ADP, Cegid Quadra, PayFit and other payroll tools.
 > 4. Points to watch: the trial becomes a subscription unless the customer acts, the termination notice reaches 3 months on an annual commitment and data is hosted by Amazon Web Services in Ireland, with no security certification mentioned.
 
@@ -59,7 +59,11 @@ The pricing page presents three families of plans, each in a Standard and a Max 
 
 Three options can be added: Recruitment from €40 per month, Payroll service from €20 per month per employee, and RH Expert from €20 per month. A 10% discount applies with an annual commitment.
 
-The pricing page does not say whether these prices apply per site, per team or to the whole account. The terms and conditions state that all prices exclude VAT and that the contractual price is set in the order form. The detailed feature table on the same page uses different plan names (Basic, Success, Premium), which makes it harder to read.
+The pricing page does not state the unit for these prices. Skello's help centre, consulted on 23 December 2026, explains it: the price depends on the plan and on a user tier, which allows a maximum number of users to be activated per site.
+
+Each month, Skello compares this tier with the average number of active users over the last 30 days. If the tier is exceeded, the customer moves to the next one or pays a supplement. An employee working at several sites counts as a single user. The size of the tier included in the entry prices is not stated.
+
+The terms and conditions state that all prices exclude VAT and that the contractual price is set in the order form. The detailed feature table on the same page uses different plan names (Basic, Success, Premium), which makes it harder to read.
 
 ## Trial, commitment and termination
 
@@ -124,7 +128,7 @@ No security certification (ISO 27001 or other) is mentioned on that page. The em
 
 | Strengths | Limits |
 |---|---|
-| Entry prices published for each plan | Price unit not stated on the pricing page |
+| Entry prices published for each plan | Price unit explained in the help centre, not on the pricing page |
 | Scheduling alerts based on the collective agreement | Trial automatically converted into a subscription |
 | Payroll variable calculation and many payroll integrations | 3-month termination notice on an annual commitment |
 | Subscription pause for seasonal businesses | Price increase possible every calendar year |
@@ -137,7 +141,7 @@ The comparison of the [best staff scheduling software in France]({{< relref "bes
 
 | Vendor | Entry price checked on 16 November 2026 | Unit | Trial or commitment |
 |---|---|---|---|
-| Skello | €79 per month (Planning Standard) | Not stated | 14-day trial, then automatic subscription |
+| Skello | €79 per month (Planning Standard) | Active user tier, per site | 14-day trial, then automatic subscription |
 | Combo | €68 per month (Time plan) | Per site | Advertised with no commitment |
 | Planday | €2.99 per month | Per user, 5 minimum | 30 days free |
 | Kelio | €5.75 excl. VAT per month (advanced scheduling, 50 employees) | Per employee | 3-year commitment |
@@ -149,14 +153,14 @@ The comparison of the [best staff scheduling software in France]({{< relref "bes
 <details>
 <summary>Is Skello a good software?</summary>
 
-Skello is a staff scheduling and time management software designed for frontline teams (restaurants, retail, healthcare, services). On 23 November 2026, its published plans started at 59 euros per month for the time clock and 79 euros per month for scheduling, with a 14-day trial. Its strengths: scheduling alerts based on the collective agreement, calculation of payroll variables, many payroll integrations and a seasonal pause of the subscription. Its limits: the trial turns into a subscription unless the customer takes action, the pricing page does not state the price unit, the termination notice reaches 3 months on an annual commitment and no security certification is mentioned.
+Skello is a staff scheduling and time management software designed for frontline teams (restaurants, retail, healthcare, services). On 23 November 2026, its published plans started at 59 euros per month for the time clock and 79 euros per month for scheduling, with a 14-day trial. Its strengths: scheduling alerts based on the collective agreement, calculation of payroll variables, many payroll integrations and a seasonal pause of the subscription. Its limits: the trial turns into a subscription unless the customer takes action, the price unit is only explained in the help centre (active user tier, per site), the termination notice reaches 3 months on an annual commitment and no security certification is mentioned.
 
 </details>
 
 <details>
 <summary>How much does Skello cost?</summary>
 
-On 23 November 2026, Skello's pricing page listed Planning Standard from 79 euros per month, Planning Max from 109 euros, Badgeuse (time clock) Standard from 59 euros, Badgeuse Max from 89 euros, Duo Standard from 99 euros and Duo Max from 129 euros, with a 10% discount for an annual commitment. The Enterprise plan, for 200 to 10,000 employees, is custom-priced. The page does not say whether these prices apply per site or to the whole account. The terms and conditions state that prices exclude VAT.
+On 23 November 2026, Skello's pricing page listed Planning Standard from 79 euros per month, Planning Max from 109 euros, Badgeuse (time clock) Standard from 59 euros, Badgeuse Max from 89 euros, Duo Standard from 99 euros and Duo Max from 129 euros, with a 10% discount for an annual commitment. The Enterprise plan, for 200 to 10,000 employees, is custom-priced. The page does not state the unit, but Skello's help centre describes active user tiers, per site. The terms and conditions state that prices exclude VAT.
 
 </details>
 
@@ -178,6 +182,7 @@ The software prepares payroll: it calculates variable pay items (overtime, absen
 
 - Skello, [Skello : Logiciel RH IA pour Équipes de Terrain](https://www.skello.io/) (in French), page consulted on 23 November 2026.
 - Skello, [Tarifs Skello : Planning, Badgeuse & Paie | Essai Gratuit](https://www.skello.io/pricing) (in French), page consulted on 23 November 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello) (pricing explained, in French), help centre page dated 6 June 2025, consulted on 23 December 2026.
 - Skello, [Logiciel de gestion de la paie : préparez une paie juste](https://www.skello.io/fonctionnalites/gestion-de-la-paie/gestion-paie) (in French), page consulted on 23 November 2026.
 - Skello, [Préparation de la Paie et Rapport Comptable](https://www.skello.io/fonctionnalites/gestion-de-la-paie/preparation-de-la-paie-et-rapport-comptable) (in French), page consulted on 23 November 2026.
 - Skello, [Intégrations et partenaires Skello | Paie, caisse, RH](https://www.skello.io/fonctionnalites/integrations-et-partenaires) (in French), page consulted on 23 November 2026.

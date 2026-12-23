@@ -2,7 +2,7 @@
 title: "What is the best time clock software in France?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Best time clock software in France: Combo, Lucca, Kelio, Eurécia, Skello and Factorial compared on prices, clock-in options and terms."
 categories: ["Comparisons"]
 tags: ["time clock software", "time tracking", "clock-in", "comparison", "Combo", "Kelio", "Skello"]
@@ -14,7 +14,7 @@ faq:
   - question: "What is the best time clock software in France?"
     answer: "There is no single best time clock software: it depends on the number of sites, employees and whether a physical clock is needed. On the verifiable criteria used here, Combo comes first, the only vendor to publish the price of its time clock (€2 per employee per month as an option). It is followed by Lucca (timesheets at €3.00 excluding VAT per employee per month, no minimum term), Kelio (from €3.05 excluding VAT for 50 employees, 3-year commitment), Eurécia, Skello and Factorial."
   - question: "How much does time clock software cost?"
-    answer: "Prices checked on 3 November 2026 cannot be compared directly, because each vendor bills differently: per site at Combo (€68 per month, plus €2 per employee for the time clock), per employee at Kelio (€3.05 excluding VAT for 50 employees) and Lucca (€3.00 excluding VAT for timesheets), and per month with no unit stated at Skello (clock-in from €59). Factorial shows an entry price of €2.9 per user in the text of its page and €6.5 in its title."
+    answer: "Prices checked on 3 November 2026 cannot be compared directly, because each vendor bills differently: per site at Combo (€68 per month, plus €2 per employee for the time clock), per employee at Kelio (€3.05 excluding VAT for 50 employees) and Lucca (€3.00 excluding VAT for timesheets), and per active user tier and per site at Skello (clock-in from €59 per month). Factorial shows an entry price of €2.9 per user in the text of its page and €6.5 in its title."
   - question: "Can employees clock in on a smartphone?"
     answer: "Yes, with all six vendors compared. Combo, Skello and Factorial announce clocking in on a smartphone or tablet with geolocation. Kelio and Lucca offer a virtual time clock and, as an option, a physical one. Eurécia announces online, one-click clocking in on its app."
   - question: "Must employers monitor working time in France?"
@@ -33,7 +33,7 @@ The information below was taken on 3 November 2026 from the vendors' public page
 
 | Criterion | Combo | Lucca | Kelio | Eurécia | Skello | Factorial |
 |---|---|---|---|---|---|---|
-| Published price | €68 or €89 per site per month, time clock option at €2 per employee per month | Timesheets: €3.00 excl. VAT per employee per month (over 100 employees) | From €3.05 excl. VAT per employee per month (50 employees) | From €4.20 excl. VAT per employee per month, in packs of 10 | Clock-in from €59 per month, unit not stated | From €2.9 per user per month (text), €6.5 (page title) |
+| Published price | €68 or €89 per site per month, time clock option at €2 per employee per month | Timesheets: €3.00 excl. VAT per employee per month (over 100 employees) | From €3.05 excl. VAT per employee per month (50 employees) | From €4.20 excl. VAT per employee per month, in packs of 10 | Clock-in from €59 per month, based on an active user tier per site | From €2.9 per user per month (text), €6.5 (page title) |
 | Clock-in options announced | Tablet, smartphone, geolocation, random photo | Self-declared, virtual or physical clock | Virtual clock-in, physical clock as an option | Online, one-click clocking in on the app | Tablet and mobile, geolocation | Computer, mobile, QR code, geolocation |
 | Trial and commitment | Free trial offered, commitment not found | No minimum term | 3-year initial commitment | 30-day trial with no commitment, subscription terms set in the contract | 14-day trial, converted into a subscription unless cancelled | Free trial |
 | Hosting and security stated | European Union, Google Cloud, no certification mentioned (checked on 2 December 2026) | OVH in France and Germany, ISO 27001 (checked on 25 October 2026) | France, ISO 27001, HDS | Hosted in France (checked on 21 October 2026) | Not found | European Union, ISO 27001, SOC 2 (checked on 25 October 2026) |
@@ -55,7 +55,7 @@ This comparison is not based on testing the software. Parole de RH has not used 
 | 2 | Lucca | Published price for timesheets, no minimum term, virtual or physical clock |
 | 3 | Kelio | Detailed grid by plan and size, hosting in France, but 3-year initial commitment |
 | 4 | Eurécia | Entry price and 30-day trial, time tracking built into a broad HRIS |
-| 5 | Skello | Entry prices shown and seasonal pause, but price unit not stated and trial converted automatically |
+| 5 | Skello | Entry prices shown and seasonal pause, but price unit only explained in the help centre and trial converted automatically |
 | 6 | Factorial | Full range of clock-in options, but two different entry prices on the same page |
 
 The ideal **time clock software** depends mostly on the company's organisation: number of sites, field or office staff, need for a wall-mounted clock.
@@ -125,7 +125,7 @@ Skello publishes three families of plans, with a 10% discount for an annual comm
 | Duo Standard (scheduling and clock-in) | From €99 per month | Compliant scheduling and clock-in |
 | Duo Max | From €129 per month | Staffing forecasts, automatic scheduling |
 
-- **Price unit**: the page does not state whether these amounts are per site or per company.
+- **Price unit**: the pricing page does not state it, but the help centre (consulted on 23 December 2026) refers to an active user tier, per site.
 - **Taxes**: the pricing page does not say whether prices exclude VAT, but Skello's terms and conditions (version of 1 December 2025, consulted on 23 November 2026) state that all prices exclude VAT.
 - **Trial**: 14 days free. According to the FAQ, the trial automatically converts into a subscription unless cancelled at the end of the period.
 - **Seasonality**: the subscription can be paused for up to 9 months over a rolling 12 months, for customers of at least 3 months.
@@ -164,7 +164,7 @@ For a company looking first for an HRIS in which time tracking is just one modul
 
 ## Time clock software: criteria for choosing well
 
-1. **Billing method**: per site (Combo), per employee (Kelio, Lucca, Eurécia) or per month with no unit stated (Skello). The total cost depends heavily on the company's organisation.
+1. **Billing method**: per site (Combo), per employee (Kelio, Lucca, Eurécia) or per active user tier and per site (Skello). The total cost depends heavily on the company's organisation.
 2. **Clock-in method**: wall-mounted clock, shared tablet, smartphone or self-declared entry. Field staff need a mobile solution.
 3. **Commitment**: from no minimum term (Lucca) to 3 years (Kelio). Trial terms matter too: at Skello, the trial becomes a subscription unless cancelled.
 4. **Personal data**: geolocation and photos at clock-in involve employees' personal data.
@@ -189,7 +189,7 @@ There is no single best time clock software: it depends on the number of sites, 
 <details>
 <summary>How much does time clock software cost?</summary>
 
-Prices checked on 3 November 2026 cannot be compared directly, because each vendor bills differently: per site at Combo (€68 per month, plus €2 per employee for the time clock), per employee at Kelio (€3.05 excluding VAT for 50 employees) and Lucca (€3.00 excluding VAT for timesheets), and per month with no unit stated at Skello (clock-in from €59). Factorial shows an entry price of €2.9 per user in the text of its page and €6.5 in its title.
+Prices checked on 3 November 2026 cannot be compared directly, because each vendor bills differently: per site at Combo (€68 per month, plus €2 per employee for the time clock), per employee at Kelio (€3.05 excluding VAT for 50 employees) and Lucca (€3.00 excluding VAT for timesheets), and per active user tier and per site at Skello (clock-in from €59 per month). Factorial shows an entry price of €2.9 per user in the text of its page and €6.5 in its title.
 
 </details>
 
@@ -215,6 +215,7 @@ Employers must comply with maximum working hours: 10 hours a day and 48 hours in
 - Kelio, [Tarifs](https://www.kelio.com/fr/tarifs.html) (pricing), page consulted on 3 November 2026.
 - Eurécia, [Tarifs](https://www.eurecia.com/tarifs) (pricing) and [Logiciel de pointage](https://www.eurecia.com/logiciel-pointage) (time clock software), pages consulted on 3 November 2026.
 - Skello, [Tarifs](https://www.skello.io/pricing) (pricing), page consulted on 3 November 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello) (pricing explained, in French), help centre page dated 6 June 2025, consulted on 23 December 2026.
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales) (terms and conditions, in French), version of 1 December 2025, consulted on 23 November 2026.
 - Factorial, [Tarifs](https://factorial.fr/tarifs) (pricing) and [Logiciel de pointage](https://factorial.fr/logiciel-pointage) (time clock software), pages consulted on 3 November 2026.
 - Service-Public, [Durée du travail d'un salarié du secteur privé à temps plein âgé d'au moins 18 ans](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911) (working time for full-time employees), guide checked on 25 September 2025, consulted on 3 November 2026.

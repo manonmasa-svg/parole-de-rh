@@ -2,7 +2,7 @@
 title: "What is the best leave management software?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Best leave management software in France: Lucca, Eurécia, PayFit, Kelio, Combo, Skello and Factorial compared on prices and terms."
 categories: ["Comparisons"]
 tags: ["leave management software", "paid leave", "absences", "comparison", "Lucca", "Eurécia"]
@@ -38,7 +38,7 @@ The information below was checked on 28 November 2026 on the vendors' public pag
 | 3 | PayFit | Payroll €20 excl. VAT, Advanced Payroll €27 excl. VAT per employee, plus a €49 monthly subscription (1 to 3 employees) | No commitment | Payroll, social returns and leave | Employee requests from Advanced Payroll |
 | 4 | Kelio | From €3.05 excl. VAT per employee per month (50 employees), €1.10 (1,000 employees) | 3-year initial commitment | Time management and leave ("simple GTA" scenario) | Price grid by company size |
 | 5 | Combo | €68 (Time) or €89 (People) per site per month | Free trial offered | Scheduling, time and leave | Advanced leave management in the People plan |
-| 6 | Skello | From €79 per month (Planning Standard), unit not stated | 14-day trial, converted into a subscription unless the customer acts | Scheduling, time and absences | Year N-1 and N leave counters, RTT |
+| 6 | Skello | From €79 per month (Planning Standard), based on an active user tier per site | 14-day trial, converted into a subscription unless the customer acts | Scheduling, time and absences | Year N-1 and N leave counters, RTT |
 | 7 | Factorial | €2.9 per user per month in the text, €6.5 in the page title | Free trial with no credit card, cancellable at any time | Depends on the plan | Inconsistent entry price on its page |
 
 This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking is based on what each vendor publishes.
@@ -120,7 +120,7 @@ The module page advertises approval of different absence types (paid leave, RTT,
 
 Skello includes working time and absence tracking in its Planning Standard plan, shown from €79 per month. The detailed plans table lists a year N-1 and N leave counter and an RTT counter for employees on fixed-days contracts. Sick leave can be recorded, and employees request leave from a mobile app.
 
-The 14-day trial automatically converts into a subscription unless the customer acts. The pricing page does not say whether the price is per site, but the terms and conditions state that prices exclude VAT. The full offer is detailed in the [Skello review]({{< relref "skello-review.md" >}}).
+The 14-day trial automatically converts into a subscription unless the customer acts. According to Skello's help centre (consulted on 23 December 2026), the price depends on an active user tier, per site. The terms and conditions state that prices exclude VAT. The full offer is detailed in the [Skello review]({{< relref "skello-review.md" >}}).
 
 ## Factorial: configurable leave, a price to check
 
@@ -158,7 +158,7 @@ For team scheduling alone, the comparison of the [best staff scheduling software
 
 ## Limits of this comparison
 
-- Prices cannot be compared directly: per employee (Lucca, Eurécia, PayFit), per employee by scenario (Kelio), per site (Combo), per month with no unit stated (Skello) or per user (Factorial).
+- Prices cannot be compared directly: per employee (Lucca, Eurécia, PayFit), per employee by scenario (Kelio), per site (Combo), per active user tier and per site (Skello) or per user (Factorial).
 - Only Lucca sells leave management as a separate module. For the other vendors, the price covers a broader offer.
 - Combo and Factorial prices do not say whether they exclude VAT on the pages consulted.
 - No software was tested. The features and certifications mentioned are those announced by the vendors.
@@ -204,6 +204,7 @@ Yes, with most of the vendors compared. Lucca, Eurécia, Combo and Skello advert
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres) (in French), page consulted on 28 November 2026.
 - Combo, [Gestion des Absences et Congés](https://combohr.com/fr/fonctionnalites/gestion-absences-conges) (in French), page consulted on 28 November 2026.
 - Skello, [Tarifs Skello : Planning, Badgeuse & Paie | Essai Gratuit](https://www.skello.io/pricing) (in French), page consulted on 28 November 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello) (pricing explained, in French), help centre page dated 6 June 2025, consulted on 23 December 2026.
 - Skello, [Logiciel de gestion des congés et absences pour vos équipes](https://www.skello.io/fonctionnalites/gestion-des-temps-absences/gestion-des-conges-et-des-absences) (in French), page consulted on 28 November 2026.
 - Factorial, [Tarifs Factorial : logiciel RH dès 6,5 €/utilisateur/mois](https://factorial.fr/tarifs) (in French), page consulted on 28 November 2026.
 - Service-Public, [Congés payés du salarié dans le secteur privé](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258) (in French), page checked on 30 April 2026, consulted on 28 November 2026.

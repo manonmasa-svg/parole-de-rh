@@ -2,7 +2,7 @@
 title: "Avis Skello : que vaut ce logiciel de planning ?"
 translationKey: "article-avis-skello"
 date: 2026-11-24T08:00:00+01:00
-lastmod: 2026-11-24T08:00:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Avis Skello : prix publiés, essai, engagement, planning, badgeuse, préparation de la paie, sécurité et limites de ce logiciel."
 categories: ["Avis"]
 tags: ["Skello", "avis Skello", "logiciel de planning", "badgeuse", "tarifs Skello"]
@@ -12,9 +12,9 @@ imageAlt: "Quatre collègues autour d'un poste de travail, l'un regarde sa montr
 imageCredit: "Photo : Campaign Creators sur Unsplash"
 faq:
   - question: "Quel avis sur le logiciel Skello ?"
-    answer: "Skello est un logiciel de planning et de gestion des temps pensé pour les équipes de terrain (restauration, commerce, santé, services). Le 23 novembre 2026, ses offres publiées commençaient à 59 euros par mois pour la badgeuse et à 79 euros par mois pour le planning, avec 14 jours d'essai. Ses points forts : alertes de planning selon la convention collective, calcul des variables de paie, nombreuses intégrations paie et pause saisonnière de l'abonnement. Ses limites : l'essai devient un abonnement sans démarche contraire, l'unité des prix n'est pas précisée sur la page de tarifs, le préavis de résiliation atteint 3 mois en engagement annuel et aucune certification de sécurité n'est mentionnée."
+    answer: "Skello est un logiciel de planning et de gestion des temps pensé pour les équipes de terrain (restauration, commerce, santé, services). Le 23 novembre 2026, ses offres publiées commençaient à 59 euros par mois pour la badgeuse et à 79 euros par mois pour le planning, avec 14 jours d'essai. Ses points forts : alertes de planning selon la convention collective, calcul des variables de paie, nombreuses intégrations paie et pause saisonnière de l'abonnement. Ses limites : l'essai devient un abonnement sans démarche contraire, l'unité des prix n'est précisée que dans le centre d'aide (tranche d'utilisateurs actifs, par établissement), le préavis de résiliation atteint 3 mois en engagement annuel et aucune certification de sécurité n'est mentionnée."
   - question: "Combien coûte Skello ?"
-    answer: "Le 23 novembre 2026, la page de tarifs de Skello affichait Planning Standard dès 79 euros par mois, Planning Max dès 109 euros, Badgeuse Standard dès 59 euros, Badgeuse Max dès 89 euros, Duo Standard dès 99 euros et Duo Max dès 129 euros, avec 10 % de réduction pour un engagement annuel. L'offre Entreprise, de 200 à 10 000 employés, est sur mesure. La page ne précise pas si ces prix s'entendent par établissement ou pour tout le compte. Les conditions générales indiquent que les prix sont exprimés hors TVA."
+    answer: "Le 23 novembre 2026, la page de tarifs de Skello affichait Planning Standard dès 79 euros par mois, Planning Max dès 109 euros, Badgeuse Standard dès 59 euros, Badgeuse Max dès 89 euros, Duo Standard dès 99 euros et Duo Max dès 129 euros, avec 10 % de réduction pour un engagement annuel. L'offre Entreprise, de 200 à 10 000 employés, est sur mesure. La page ne précise pas l'unité, mais le centre d'aide de Skello décrit des tranches d'utilisateurs actifs, par établissement. Les conditions générales indiquent que les prix sont exprimés hors TVA."
   - question: "Skello est-il sans engagement ?"
     answer: "L'essai de 14 jours l'est, mais selon la FAQ de la page de tarifs il se convertit automatiquement en abonnement si le client ne fait aucune démarche contraire. Les conditions générales (version du 1er décembre 2025) prévoient ensuite un renouvellement automatique par périodes d'un mois ou de 12 mois, avec un préavis de résiliation d'un mois pour un abonnement mensuel et de 3 mois pour un abonnement annuel ou pluriannuel."
   - question: "Skello fait-il la paie ?"
@@ -23,7 +23,7 @@ faq:
 
 > **En bref :**
 > 1. **Skello** est un logiciel de planning, de badgeuse et de préparation de la paie destiné aux équipes de terrain. L'éditeur déclare 30 000 équipes et 700 000 salariés utilisateurs (relevé du 23 novembre 2026).
-> 2. Les offres publiées commencent à 59 € par mois (Badgeuse Standard) et 79 € par mois (Planning Standard), avec 14 jours d'essai et 10 % de réduction en engagement annuel. L'unité de prix n'est pas précisée.
+> 2. Les offres publiées commencent à 59 € par mois (Badgeuse Standard) et 79 € par mois (Planning Standard), avec 14 jours d'essai et 10 % de réduction en engagement annuel. Selon le centre d'aide, le tarif dépend de l'offre et d'une tranche d'utilisateurs actifs, par établissement.
 > 3. Les alertes de planning suivent la convention collective. Le logiciel calcule les variables de paie et les exporte vers Silae, Sage, ADP, Cegid Quadra, PayFit et d'autres outils de paie.
 > 4. Points de vigilance : l'essai devient un abonnement sans démarche contraire, le préavis de résiliation atteint 3 mois en engagement annuel et les données sont hébergées chez Amazon Web Services en Irlande, sans certification de sécurité mentionnée.
 
@@ -59,7 +59,11 @@ La page de tarifs présente trois familles d'offres, chacune en version Standard
 
 Trois options s'ajoutent : Recrutement dès 40 € par mois, Service de paie dès 20 € par mois et par employé, et RH Expert dès 20 € par mois. Une réduction de 10 % s'applique en cas d'engagement annuel.
 
-La page de tarifs ne précise pas si ces prix s'entendent par établissement, par équipe ou pour tout le compte. Les conditions générales indiquent que tous les prix sont exprimés hors TVA et que le prix contractuel figure dans le bon de commande. Le tableau détaillé des fonctionnalités, sur la même page, utilise d'autres noms d'offres (Basic, Success, Premium), ce qui complique la lecture.
+La page de tarifs ne précise pas l'unité de ces prix. Le centre d'aide de Skello, consulté le 23 décembre 2026, l'explique : le tarif dépend de l'offre et d'une tranche d'utilisateurs, qui permet d'activer un nombre maximal d'utilisateurs par établissement.
+
+Skello compare chaque mois cette tranche au nombre moyen d'utilisateurs actifs des 30 derniers jours. En cas de dépassement, le client passe à la tranche supérieure ou paie un supplément. Un salarié présent sur plusieurs établissements ne compte que pour un utilisateur. La taille de la tranche incluse dans les prix d'entrée n'est pas indiquée.
+
+Les conditions générales indiquent que tous les prix sont exprimés hors TVA et que le prix contractuel figure dans le bon de commande. Le tableau détaillé des fonctionnalités, sur la même page, utilise d'autres noms d'offres (Basic, Success, Premium), ce qui complique la lecture.
 
 ## Essai, engagement et résiliation
 
@@ -124,7 +128,7 @@ Aucune certification de sécurité (ISO 27001 ou autre) n'est mentionnée sur ce
 
 | Points forts | Limites |
 |---|---|
-| Prix d'entrée publiés pour chaque offre | Unité de prix non précisée sur la page de tarifs |
+| Prix d'entrée publiés pour chaque offre | Unité de prix expliquée dans le centre d'aide, pas sur la page de tarifs |
 | Alertes de planning selon la convention collective | Essai converti automatiquement en abonnement |
 | Calcul des variables de paie et nombreuses intégrations paie | Préavis de résiliation de 3 mois en engagement annuel |
 | Pause de l'abonnement pour les activités saisonnières | Hausse de prix possible chaque année civile |
@@ -137,7 +141,7 @@ Le comparatif du [meilleur logiciel de planning]({{< relref "meilleur-logiciel-p
 
 | Éditeur | Prix d'entrée relevé le 16 novembre 2026 | Unité | Essai ou engagement |
 |---|---|---|---|
-| Skello | 79 € par mois (Planning Standard) | Non précisée | 14 jours d'essai, puis abonnement automatique |
+| Skello | 79 € par mois (Planning Standard) | Tranche d'utilisateurs actifs, par établissement | 14 jours d'essai, puis abonnement automatique |
 | Combo | 68 € par mois (offre Time) | Par établissement | Annoncé sans engagement |
 | Planday | 2,99 € par mois | Par utilisateur, 5 minimum | 30 jours gratuits |
 | Kelio | 5,75 € HT par mois (planification avancée, 50 salariés) | Par salarié | Engagement de 3 ans |
@@ -149,14 +153,14 @@ Le comparatif du [meilleur logiciel de planning]({{< relref "meilleur-logiciel-p
 <details>
 <summary>Quel avis sur le logiciel Skello ?</summary>
 
-Skello est un logiciel de planning et de gestion des temps pensé pour les équipes de terrain (restauration, commerce, santé, services). Le 23 novembre 2026, ses offres publiées commençaient à 59 euros par mois pour la badgeuse et à 79 euros par mois pour le planning, avec 14 jours d'essai. Ses points forts : alertes de planning selon la convention collective, calcul des variables de paie, nombreuses intégrations paie et pause saisonnière de l'abonnement. Ses limites : l'essai devient un abonnement sans démarche contraire, l'unité des prix n'est pas précisée sur la page de tarifs, le préavis de résiliation atteint 3 mois en engagement annuel et aucune certification de sécurité n'est mentionnée.
+Skello est un logiciel de planning et de gestion des temps pensé pour les équipes de terrain (restauration, commerce, santé, services). Le 23 novembre 2026, ses offres publiées commençaient à 59 euros par mois pour la badgeuse et à 79 euros par mois pour le planning, avec 14 jours d'essai. Ses points forts : alertes de planning selon la convention collective, calcul des variables de paie, nombreuses intégrations paie et pause saisonnière de l'abonnement. Ses limites : l'essai devient un abonnement sans démarche contraire, l'unité des prix n'est précisée que dans le centre d'aide (tranche d'utilisateurs actifs, par établissement), le préavis de résiliation atteint 3 mois en engagement annuel et aucune certification de sécurité n'est mentionnée.
 
 </details>
 
 <details>
 <summary>Combien coûte Skello ?</summary>
 
-Le 23 novembre 2026, la page de tarifs de Skello affichait Planning Standard dès 79 euros par mois, Planning Max dès 109 euros, Badgeuse Standard dès 59 euros, Badgeuse Max dès 89 euros, Duo Standard dès 99 euros et Duo Max dès 129 euros, avec 10 % de réduction pour un engagement annuel. L'offre Entreprise, de 200 à 10 000 employés, est sur mesure. La page ne précise pas si ces prix s'entendent par établissement ou pour tout le compte. Les conditions générales indiquent que les prix sont exprimés hors TVA.
+Le 23 novembre 2026, la page de tarifs de Skello affichait Planning Standard dès 79 euros par mois, Planning Max dès 109 euros, Badgeuse Standard dès 59 euros, Badgeuse Max dès 89 euros, Duo Standard dès 99 euros et Duo Max dès 129 euros, avec 10 % de réduction pour un engagement annuel. L'offre Entreprise, de 200 à 10 000 employés, est sur mesure. La page ne précise pas l'unité, mais le centre d'aide de Skello décrit des tranches d'utilisateurs actifs, par établissement. Les conditions générales indiquent que les prix sont exprimés hors TVA.
 
 </details>
 
@@ -178,6 +182,7 @@ Le logiciel prépare la paie : il calcule les éléments variables (heures suppl
 
 - Skello, [Skello : Logiciel RH IA pour Équipes de Terrain](https://www.skello.io/), page consultée le 23 novembre 2026.
 - Skello, [Tarifs Skello : Planning, Badgeuse & Paie | Essai Gratuit](https://www.skello.io/pricing), page consultée le 23 novembre 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello), page du centre d'aide datée du 6 juin 2025, consultée le 23 décembre 2026.
 - Skello, [Logiciel de gestion de la paie : préparez une paie juste](https://www.skello.io/fonctionnalites/gestion-de-la-paie/gestion-paie), page consultée le 23 novembre 2026.
 - Skello, [Préparation de la Paie et Rapport Comptable](https://www.skello.io/fonctionnalites/gestion-de-la-paie/preparation-de-la-paie-et-rapport-comptable), page consultée le 23 novembre 2026.
 - Skello, [Intégrations et partenaires Skello | Paie, caisse, RH](https://www.skello.io/fonctionnalites/integrations-et-partenaires), page consultée le 23 novembre 2026.

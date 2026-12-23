@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de gestion des congés ?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-23T23:02:00+01:00
 description: "Meilleur logiciel de gestion des congés : Lucca, Eurécia, PayFit, Kelio, Combo, Skello et Factorial comparés sur prix et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de gestion des congés", "congés payés", "absences", "comparatif", "Lucca", "Eurécia"]
@@ -38,7 +38,7 @@ Les informations ci-dessous ont été relevées le 28 novembre 2026 sur les page
 | 3 | PayFit | Paie 20 € HT, Paie avancée 27 € HT par collaborateur, plus 49 € d'abonnement mensuel (1 à 3 collaborateurs) | Sans engagement | Paie, déclarations et congés | Demandes des salariés à partir de Paie avancée |
 | 4 | Kelio | Dès 3,05 € HT par salarié et par mois (50 salariés), 1,10 € (1 000 salariés) | Engagement initial de 3 ans | Gestion des temps et congés (scénario « GTA simple ») | Grille publiée par taille d'entreprise |
 | 5 | Combo | 68 € (Time) ou 89 € (People) par établissement et par mois | Essai gratuit proposé | Planning, temps et congés | Gestion avancée des congés dans l'offre People |
-| 6 | Skello | Dès 79 € par mois (Planning Standard), unité non précisée | Essai de 14 jours, converti en abonnement sans démarche contraire | Planning, temps et absences | Compteurs de congés N-1 et N, RTT |
+| 6 | Skello | Dès 79 € par mois (Planning Standard), selon une tranche d'utilisateurs actifs par établissement | Essai de 14 jours, converti en abonnement sans démarche contraire | Planning, temps et absences | Compteurs de congés N-1 et N, RTT |
 | 7 | Factorial | 2,9 € par utilisateur et par mois dans le texte, 6,5 € dans le titre de la page | Essai gratuit sans carte bancaire, annulable à tout moment | Selon l'offre | Prix d'entrée incohérent sur sa page |
 
 Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
@@ -120,7 +120,7 @@ La page du module annonce la validation des différents types d'absence (congés
 
 Skello inclut le suivi des temps de travail et des absences dans son offre Planning Standard, affichée dès 79 € par mois. Le tableau détaillé de ses offres cite un compteur de congés N-1 et N et un compteur de RTT pour les salariés au forfait jours. Les arrêts maladie peuvent être enregistrés, et les salariés posent leurs congés depuis une application mobile.
 
-L'essai de 14 jours se convertit automatiquement en abonnement en l'absence de démarche contraire. La page de tarifs ne précise pas si le prix s'entend par établissement, mais les conditions générales indiquent des prix hors TVA. L'ensemble de l'offre est détaillé dans l'[avis sur Skello]({{< relref "avis-skello.md" >}}).
+L'essai de 14 jours se convertit automatiquement en abonnement en l'absence de démarche contraire. Selon le centre d'aide de Skello (consulté le 23 décembre 2026), le prix dépend d'une tranche d'utilisateurs actifs, par établissement. Les conditions générales indiquent des prix hors TVA. L'ensemble de l'offre est détaillé dans l'[avis sur Skello]({{< relref "avis-skello.md" >}}).
 
 ## Factorial : des congés paramétrables, un prix à vérifier
 
@@ -158,7 +158,7 @@ Pour le seul planning des équipes, le comparatif du [meilleur logiciel de plann
 
 ## Les limites de ce comparatif
 
-- Les prix ne se comparent pas directement : par collaborateur (Lucca, Eurécia, PayFit), par salarié selon un scénario (Kelio), par établissement (Combo), par mois sans unité précisée (Skello) ou par utilisateur (Factorial).
+- Les prix ne se comparent pas directement : par collaborateur (Lucca, Eurécia, PayFit), par salarié selon un scénario (Kelio), par établissement (Combo), par tranche d'utilisateurs actifs et par établissement (Skello) ou par utilisateur (Factorial).
 - Seul Lucca vend la gestion des congés comme un module à part. Chez les autres éditeurs, le prix couvre une offre plus large.
 - Les prix de Combo et Factorial ne précisent pas s'ils sont hors taxes sur les pages consultées.
 - Aucun logiciel n'a été testé. Les fonctions et les certifications citées sont celles annoncées par les éditeurs.
@@ -204,6 +204,7 @@ Oui chez la plupart des éditeurs comparés. Lucca, Eurécia, Combo et Skello an
 - Combo, [Nos offres](https://combohr.com/fr/nos-offres), page consultée le 28 novembre 2026.
 - Combo, [Gestion des Absences et Congés](https://combohr.com/fr/fonctionnalites/gestion-absences-conges), page consultée le 28 novembre 2026.
 - Skello, [Tarifs Skello : Planning, Badgeuse & Paie | Essai Gratuit](https://www.skello.io/pricing), page consultée le 28 novembre 2026.
+- Skello, [Comment fonctionne la tarification Skello ?](https://help.skello.io/fr/articles/11524729-comment-fonctionne-la-tarification-skello), page du centre d'aide datée du 6 juin 2025, consultée le 23 décembre 2026.
 - Skello, [Logiciel de gestion des congés et absences pour vos équipes](https://www.skello.io/fonctionnalites/gestion-des-temps-absences/gestion-des-conges-et-des-absences), page consultée le 28 novembre 2026.
 - Factorial, [Tarifs Factorial : logiciel RH dès 6,5 €/utilisateur/mois](https://factorial.fr/tarifs), page consultée le 28 novembre 2026.
 - Service-Public, [Congés payés du salarié dans le secteur privé](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258), fiche vérifiée le 30 avril 2026, consultée le 28 novembre 2026.
