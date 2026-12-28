@@ -26,18 +26,6 @@ recurring:
 events:
   - date: "2026-12-31"
     title:
-      fr: "Titres-restaurant : fin de la dérogation sur les produits alimentaires"
-      en: "Meal vouchers: end of the exemption for food products"
-    text:
-      fr: "Jusqu'à cette date, les titres-restaurant permettent d'acheter tout produit alimentaire, qu'il soit ou non directement consommable."
-      en: "Until this date, meal vouchers can be used to buy any food product, whether or not it is ready to eat."
-    source: "Service-Public"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21059"
-    checked: "2026-10-07"
-    page: "titres-restaurant"
-
-  - date: "2026-12-31"
-    title:
       fr: "Rachat de jours de RTT : fin de la période couverte"
       en: "Buy-back of RTT days: end of the period covered"
     text:
@@ -180,3 +168,15 @@ events:
     url: "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai"
     checked: "2026-10-04"
     page: "ia"
+
+  - date: "2028-01-01"
+    title:
+      fr: "Titres-restaurant : fin de l'émission des titres papier"
+      en: "Meal vouchers: paper vouchers no longer issued"
+    text:
+      fr: "À partir de cette date, les nouveaux titres sont uniquement dématérialisés et utilisables tous les jours, dimanches et jours fériés compris. L'achat de tout produit alimentaire, prolongé jusqu'au 31 décembre 2027, devient permanent, sauf catégories exclues par décret."
+      en: "From this date, new vouchers are digital only and can be used every day, including Sundays and public holidays. The right to buy any food product, extended until 31 December 2027, becomes permanent, except for categories excluded by decree."
+    source: "Vie publique"
+    url: "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026"
+    checked: "2026-12-28"
+    page: "titres-restaurant"
