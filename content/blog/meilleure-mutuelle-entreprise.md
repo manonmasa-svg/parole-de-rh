@@ -2,7 +2,7 @@
 title: "Quelle est la meilleure mutuelle d'entreprise ?"
 translationKey: "article-meilleure-mutuelle-entreprise"
 date: 2026-12-24T08:00:00+01:00
-lastmod: 2026-12-24T08:00:00+01:00
+lastmod: 2026-12-28T14:00:00+01:00
 description: "Meilleure mutuelle d'entreprise : AG2R, Alan, Malakoff Humanis, APRIL, Harmonie et AÉSIO comparés sur les prix et les formules."
 categories: ["Comparatifs"]
 tags: ["mutuelle d'entreprise", "complémentaire santé collective", "TPE", "PME", "comparatif"]
@@ -87,6 +87,8 @@ Alan annonce un devis en ligne en deux minutes, des remboursements en moins de 2
 **Pour qui ?** Une entreprise qui veut un prix rapide et une gestion en ligne.
 
 **Point faible :** l'exemple ne vaut que pour une convention. Les autres prix s'obtiennent dans le devis.
+
+L'[avis sur Alan]({{< relref "avis-alan.md" >}}) détaille la résiliation, la solidité financière et le traitement des données de santé.
 
 ### 3. Malakoff Humanis, un prix d'appel sans mode d'emploi
 

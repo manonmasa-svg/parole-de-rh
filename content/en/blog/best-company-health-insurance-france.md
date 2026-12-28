@@ -2,7 +2,7 @@
 title: "What is the best company health insurance in France?"
 translationKey: "article-meilleure-mutuelle-entreprise"
 date: 2026-12-24T08:00:00+01:00
-lastmod: 2026-12-24T08:00:00+01:00
+lastmod: 2026-12-28T14:00:00+01:00
 description: "Best company health insurance in France: AG2R, Alan, Malakoff Humanis, APRIL, Harmonie and AÉSIO compared on price and plans."
 categories: ["Comparisons"]
 tags: ["company health insurance", "mutuelle", "small business", "employee benefits", "comparison"]
@@ -87,6 +87,8 @@ Alan announces an online quote in two minutes, reimbursements in under 24 hours 
 **Who is it for?** A company that wants a quick price and online management.
 
 **Weak point:** the example applies to one agreement only. Other prices are obtained through the quote.
+
+The [Alan review]({{< relref "alan-review.md" >}}) covers cancellation, financial strength and the processing of health data.
 
 ### 3. Malakoff Humanis, an entry price without instructions
 
