@@ -2,7 +2,7 @@
 title: "Quelle carte titre-restaurant choisir ?"
 translationKey: "article-carte-titre-restaurant"
 date: 2026-10-17T14:00:00+02:00
-lastmod: 2026-10-17T14:00:00+02:00
+lastmod: 2026-12-28T14:17:00+01:00
 description: "Carte titre-restaurant : Edenred, Pluxee, Up et Swile comparés sur leur réseau, leurs formats et leurs services, et les règles à connaître."
 categories: ["Comparatifs"]
 tags: ["carte titre-restaurant", "titres-restaurant", "comparatif", "avantages sociaux", "Edenred", "Pluxee", "Up", "Swile"]
@@ -109,25 +109,27 @@ La page de Swile met en avant une « offre gratuite » sans en détailler les co
 
 ## Carte titre-restaurant : les règles communes à tous les émetteurs
 
-Quel que soit l'émetteur, les règles viennent de la réglementation, détaillée dans l'article sur les [titres-restaurant]({{< relref "titres-restaurant-regles.md" >}}). Les points ci-dessous sont repris de la fiche de Service-Public vérifiée le 8 juillet 2026.
+Quel que soit l'émetteur, les règles viennent de la réglementation, détaillée dans l'article sur les [titres-restaurant]({{< relref "titres-restaurant-regles.md" >}}). Les points ci-dessous sont repris de la fiche de Service-Public vérifiée le 8 juillet 2026, complétée par la loi du 23 décembre 2026 pour les produits alimentaires.
 
-| Règle | Ce que prévoit la fiche officielle |
+| Règle | Ce que prévoient les textes officiels |
 |---|---|
 | Part de l'employeur | Entre 50 % et 60 % de la valeur du titre |
 | Exonération de cotisations | Part employeur dans la limite de 7,32 € par titre pour les titres 2026 |
 | Utilisation par jour | 25 € maximum |
 | Nombre de titres | Un titre par repas compris dans l'horaire de travail journalier |
 | Lieu d'utilisation | Département de travail et départements limitrophes, sauf déplacements professionnels |
-| Jours d'utilisation | Jours ouvrables, sauf travail le dimanche ou les jours fériés |
+| Jours d'utilisation | Jours ouvrables, sauf travail le dimanche ou les jours fériés. Tous les jours à partir du 1er janvier 2028 |
 | Validité | Année civile d'émission, plus janvier et février de l'année suivante |
-| Produits | Aliments immédiatement consommables ou servant à la préparation du repas. Tout produit alimentaire jusqu'au 31 décembre 2026 |
+| Produits | Aliments immédiatement consommables ou servant à la préparation du repas. Tout produit alimentaire jusqu'au 31 décembre 2027, puis de façon permanente, sauf catégories exclues par décret |
 | Solde | Consultable gratuitement par le salarié qui a une carte ou une application |
 
-La fiche précise aussi que l'émetteur rembourse les commerçants dans un délai maximal de 21 jours. De son côté, l'employeur règle sa commande de titres au plus tard à leur livraison, et pour la totalité de leur valeur. L'entreprise qui met en place des titres-restaurant doit se les procurer auprès d'une des sociétés privées spécialisées dans leur émission, comme les quatre comparées ici. La fiche rappelle enfin que les restaurants et commerçants ne sont pas obligés d'accepter les titres-restaurant.
+La fiche de Service-Public précise aussi que l'émetteur rembourse les commerçants dans un délai maximal de 21 jours. De son côté, l'employeur règle sa commande de titres au plus tard à leur livraison, et pour la totalité de leur valeur. L'entreprise qui met en place des titres-restaurant doit se les procurer auprès d'une des sociétés privées spécialisées dans leur émission, comme les quatre comparées ici. La fiche rappelle enfin que les restaurants et commerçants ne sont pas obligés d'accepter les titres-restaurant.
 
 ## Carte ou chèques papier : ce qui change
 
 La fiche de Service-Public prévoit trois formats de titres-restaurant. L'employeur choisit celui qu'il remet à ses salariés, et trois des quatre émetteurs comparés proposent encore les chèques papier.
+
+Ce choix est toutefois limité dans le temps : la loi du 23 décembre 2026 prévoit que les titres papier ne seront plus émis à partir du 1er janvier 2028.
 
 | Format | Fonctionnement selon la fiche officielle |
 |---|---|
@@ -187,6 +189,7 @@ Oui, chez les quatre émetteurs comparés. Edenred, Pluxee, Up et Swile indiquen
 ## Sources
 
 - Service-Public, [Titres-restaurant](https://www.service-public.gouv.fr/particuliers/vosdroits/F21059), fiche vérifiée le 8 juillet 2026, consultée le 17 octobre 2026.
+- Vie publique, [Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant](https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026), page modifiée le 24 décembre 2026, consultée le 28 décembre 2026.
 - Edenred, [Ticket Restaurant](https://www.edenred.fr/ticket-restaurant), [Ticket Restaurant salarié ou agent](https://www.edenred.fr/ticket-restaurant/salarie-agent), [Le paiement mobile](https://www.edenred.fr/ticket-restaurant/le-paiement-mobile) et [Durée de validité des cartes](https://www.edenred.fr/ticket-restaurant/duree-de-validite-des-cartes), pages consultées le 17 octobre 2026.
 - Pluxee, [Titres Restaurant Pluxee](https://www.pluxee.fr/produits/titres-restaurant/pluxee-titres-restaurant/) et pages d'aide sur la [validité](https://www.pluxee.fr/helpcenter/consommateur/quelle-est-periode-validite-carte-pluxee-restaurant/), la [perte ou le vol](https://www.pluxee.fr/helpcenter/consommateur/que-se-passe-t-il-si-ma-carte-pluxee-restaurant-est-perdue-volee/) et [Apple Pay ou Google Pay](https://www.pluxee.fr/helpcenter/consommateur/puis-je-utiliser-apple-pay-ou-google-pay-payer-avec-ma-carte-pluxee-restaurant/), pages consultées le 17 octobre 2026.
 - Up, [Titre restaurant Upcoop](https://up.coop/updejeuner/), page consultée le 17 octobre 2026.

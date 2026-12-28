@@ -2,7 +2,7 @@
 title: "Which meal voucher card to choose in France?"
 translationKey: "article-carte-titre-restaurant"
 date: 2026-10-17T14:00:00+02:00
-lastmod: 2026-10-17T14:00:00+02:00
+lastmod: 2026-12-28T14:17:00+01:00
 description: "Meal voucher card in France: Edenred, Pluxee, Up and Swile compared on network, formats and services, plus the rules to know."
 categories: ["Comparisons"]
 tags: ["meal voucher card", "meal vouchers", "comparison", "employee benefits", "Edenred", "Pluxee", "Up", "Swile"]
@@ -109,25 +109,27 @@ Swile's page promotes a "free offer" without detailing its conditions on the pag
 
 ## Meal voucher card: the rules shared by all issuers
 
-Whatever the issuer, the rules come from French regulations, detailed in the article on [meal vouchers]({{< relref "meal-vouchers-rules-france.md" >}}). The points below come from the Service-Public guide checked on 8 July 2026.
+Whatever the issuer, the rules come from French regulations, detailed in the article on [meal vouchers]({{< relref "meal-vouchers-rules-france.md" >}}). The points below come from the Service-Public guide checked on 8 July 2026, supplemented by the law of 23 December 2026 for food products.
 
-| Rule | What the official guide provides |
+| Rule | What the official texts provide |
 |---|---|
 | Employer's share | Between 50% and 60% of the voucher's value |
 | Exemption from contributions | Employer's share up to €7.32 per voucher for 2026 vouchers |
 | Daily use | €25 maximum |
 | Number of vouchers | One voucher per meal included in the daily working hours |
 | Place of use | Department of work and neighbouring departments, except for business travel |
-| Days of use | Working days, unless working on Sundays or public holidays |
+| Days of use | Working days, unless working on Sundays or public holidays. Every day from 1 January 2028 |
 | Validity | Calendar year of issue, plus January and February of the following year |
-| Products | Food ready to eat or used to prepare the meal. Any food product until 31 December 2026 |
+| Products | Food ready to eat or used to prepare the meal. Any food product until 31 December 2027, then permanently, except for categories excluded by decree |
 | Balance | Free access for employees with a card or an app |
 
-The guide also states that the issuer reimburses shops within a maximum of 21 days. For its part, the employer pays for its voucher order no later than delivery, and for their full face value. An employer that offers meal vouchers must buy them from one of the specialised private issuers, such as the four compared here. The guide also points out that restaurants and shops are not required to accept meal vouchers.
+The Service-Public guide also states that the issuer reimburses shops within a maximum of 21 days. For its part, the employer pays for its voucher order no later than delivery, and for their full face value. An employer that offers meal vouchers must buy them from one of the specialised private issuers, such as the four compared here. The guide also points out that restaurants and shops are not required to accept meal vouchers.
 
 ## Card or paper vouchers: what changes
 
 The Service-Public guide provides for three formats of meal vouchers. The employer chooses the one it gives to employees, and three of the four issuers compared still offer paper vouchers.
+
+This choice is limited in time, however: under the law of 23 December 2026, paper vouchers will no longer be issued from 1 January 2028.
 
 | Format | How it works according to the official guide |
 |---|---|
@@ -187,6 +189,7 @@ Yes, with all four issuers compared. Edenred, Pluxee, Up and Swile state that th
 ## Sources
 
 - Service-Public, [Titres-restaurant](https://www.service-public.gouv.fr/particuliers/vosdroits/F21059), guide checked on 8 July 2026, consulted on 17 October 2026.
+- Vie publique, [Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant](https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026) (in French), page updated on 24 December 2026, consulted on 28 December 2026.
 - Edenred, [Ticket Restaurant](https://www.edenred.fr/ticket-restaurant), [Ticket Restaurant salarié ou agent](https://www.edenred.fr/ticket-restaurant/salarie-agent), [Le paiement mobile](https://www.edenred.fr/ticket-restaurant/le-paiement-mobile) and [Durée de validité des cartes](https://www.edenred.fr/ticket-restaurant/duree-de-validite-des-cartes), pages consulted on 17 October 2026.
 - Pluxee, [Titres Restaurant Pluxee](https://www.pluxee.fr/produits/titres-restaurant/pluxee-titres-restaurant/) and help pages on [validity](https://www.pluxee.fr/helpcenter/consommateur/quelle-est-periode-validite-carte-pluxee-restaurant/), [loss or theft](https://www.pluxee.fr/helpcenter/consommateur/que-se-passe-t-il-si-ma-carte-pluxee-restaurant-est-perdue-volee/) and [Apple Pay or Google Pay](https://www.pluxee.fr/helpcenter/consommateur/puis-je-utiliser-apple-pay-ou-google-pay-payer-avec-ma-carte-pluxee-restaurant/), pages consulted on 17 October 2026.
 - Up, [Titre restaurant Upcoop](https://up.coop/updejeuner/), page consulted on 17 October 2026.
