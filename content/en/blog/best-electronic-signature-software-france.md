@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T18:59:00+01:00
+lastmod: 2026-12-29T19:04:00+01:00
 description: "Best electronic signature software for HR in France: Youtrust (Yousign), Universign, Goodflag, Docusign and Adobe compared."
 categories: ["Comparisons"]
 tags: ["electronic signature software", "e-signature", "employment contract", "comparison", "Youtrust", "Docusign"]
@@ -151,7 +151,7 @@ Certyneo is a French electronic signature vendor. Its pricing page, consulted on
 
 An HR department can therefore choose the level document by document, for example to [sign an employment contract online](https://certyneo.com/en/signer-contrat-travail-en-ligne). Data is hosted in the European Union.
 
-Three limits: the vendor is newer and less well known than the others (company created in May 2026 according to the official French business register), bulk sending starts with the Business plan, and qualified signatures require a passport or identity card from an accepted country, not a residence permit.
+Three limits: the vendor is newer and less well known than the others, bulk sending starts with the Business plan, and qualified signatures require a passport or identity card from an accepted country, not a residence permit.
 
 ## What the law says about signing an employment contract electronically
 

@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de signature électronique ?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T18:59:00+01:00
+lastmod: 2026-12-29T19:04:00+01:00
 description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign et Adobe comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel signature électronique", "signature électronique", "contrat de travail", "comparatif", "Youtrust", "Docusign"]
@@ -151,7 +151,7 @@ Certyneo est un éditeur français de signature électronique. Sa page de tarifs
 
 Un service RH peut donc choisir le niveau document par document, par exemple pour [signer un contrat de travail en ligne](https://certyneo.com/fr/signer-contrat-travail-en-ligne). Les données sont hébergées dans l'Union européenne.
 
-Trois limites : l'éditeur est plus récent et moins connu que les autres (société créée en mai 2026 selon le répertoire officiel des entreprises), l'envoi groupé commence à l'offre Business, et la signature qualifiée demande un passeport ou une carte d'identité d'un pays accepté, pas un titre de séjour.
+Trois limites : l'éditeur est plus récent et moins connu que les autres, l'envoi groupé commence à l'offre Business, et la signature qualifiée demande un passeport ou une carte d'identité d'un pays accepté, pas un titre de séjour.
 
 ## Ce que dit la loi sur la signature électronique d'un contrat de travail
 
