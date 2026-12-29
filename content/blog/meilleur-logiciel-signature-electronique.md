@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de signature électronique ?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T19:08:00+01:00
+lastmod: 2026-12-29T19:09:00+01:00
 description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign, Adobe et Certyneo comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel signature électronique", "signature électronique", "contrat de travail", "comparatif", "Youtrust", "Docusign"]
@@ -22,7 +22,7 @@ faq:
 ---
 
 > **En bref :**
-> 1. Ce comparatif présente 6 **logiciels de signature électronique**. Cinq sont classés sur des critères vérifiables relevés le 17 décembre 2026 : Youtrust (nouveau nom de Yousign), Universign, Goodflag, Docusign et Adobe Acrobat. Le sixième, Certyneo, a été ajouté le 29 décembre 2026 dans le cadre d'un partenariat payant.
+> 1. Ce comparatif présente 6 **logiciels de signature électronique**. Cinq sont classés sur des critères vérifiables relevés le 17 décembre 2026 : Youtrust (nouveau nom de Yousign), Universign, Goodflag, Docusign et Adobe Acrobat. La fiche Certyneo a été ajoutée dans le cadre d'un partenariat payant ; Parole de RH n'a de lien commercial avec aucun des autres éditeurs comparés.
 > 2. Youtrust arrive en tête : offre gratuite, offres payantes dès 9 € HT par mois, engagement d'un ou de 12 mois au choix, signature qualifiée en option dès 10 € HT et hébergement en Europe.
 > 3. Universign (9 € HT par mois, infrastructure en France) et Goodflag (768 € par an, utilisateurs illimités, hébergement en France) suivent. Docusign et Adobe ferment le classement : signature avancée sur demande commerciale chez Docusign, engagement annuel avec frais de résiliation chez Adobe.
 > 4. Pour un CDD, le contrat doit être écrit, signé par les deux parties et transmis au salarié dans les deux jours ouvrables suivant l'embauche. La signature qualifiée est la seule dont l'effet est équivalent à celui d'une signature manuscrite selon le règlement eIDAS.

@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T19:08:00+01:00
+lastmod: 2026-12-29T19:09:00+01:00
 description: "Best electronic signature software for HR in France: Youtrust (Yousign), Universign, Goodflag, Docusign, Adobe and Certyneo compared."
 categories: ["Comparisons"]
 tags: ["electronic signature software", "e-signature", "employment contract", "comparison", "Youtrust", "Docusign"]
@@ -22,7 +22,7 @@ faq:
 ---
 
 > **In brief:**
-> 1. This comparison presents 6 **electronic signature software** tools. Five are ranked on verifiable criteria checked on 17 December 2026: Youtrust (the new name of Yousign), Universign, Goodflag, Docusign and Adobe Acrobat. The sixth, Certyneo, was added on 29 December 2026 as part of a paid partnership.
+> 1. This comparison presents 6 **electronic signature software** tools. Five are ranked on verifiable criteria checked on 17 December 2026: Youtrust (the new name of Yousign), Universign, Goodflag, Docusign and Adobe Acrobat. The Certyneo entry was added as part of a paid partnership; Parole de RH has no commercial relationship with any of the other vendors compared.
 > 2. Youtrust comes first: a free plan, paid plans from €9 excluding VAT per month, a choice of one-month or 12-month commitment, qualified signatures as an add-on from €10 excluding VAT, and hosting in Europe.
 > 3. Universign (€9 excluding VAT per month, infrastructure in France) and Goodflag (€768 per year, unlimited users, hosting in France) follow. Docusign and Adobe close the ranking: advanced signatures through sales at Docusign, an annual commitment with cancellation fees at Adobe.
 > 4. In France, a fixed-term contract must be in writing, signed by both parties and given to the employee within two working days of hiring. Under the eIDAS regulation, only the qualified signature has an effect equivalent to a handwritten signature.
