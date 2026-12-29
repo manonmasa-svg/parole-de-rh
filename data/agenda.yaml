@@ -48,14 +48,15 @@ events:
 
   - date: "2027-01-01"
     title:
-      fr: "Smic : revalorisation annuelle"
-      en: "Minimum wage (Smic): annual increase"
+      fr: "Smic : hausse à Mayotte, montant inchangé ailleurs"
+      en: "Minimum wage (Smic): increase in Mayotte, unchanged elsewhere"
     text:
-      fr: "Le Smic est revalorisé chaque année au 1er janvier. Les bulletins de paie de janvier doivent tenir compte du nouveau montant."
-      en: "The Smic is revised every year on 1 January. January payslips must take the new amount into account."
-    source: "Service-Public"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
-    checked: "2026-10-07"
+      fr: "Le Smic horaire brut passe à 10,03 € à Mayotte. Ailleurs, il reste à 12,51 €, montant en vigueur depuis le 1er décembre 2026."
+      en: "The gross hourly Smic rises to €10.03 in Mayotte. Elsewhere, it stays at €12.51, the amount in force since 1 December 2026."
+    source: "Bulletin officiel de la Sécurité sociale"
+    url: "https://boss.gouv.fr/portail/accueil.html"
+    checked: "2026-12-29"
+    page: "paie-2027"
 
   - date: "2027-01-15"
     title:

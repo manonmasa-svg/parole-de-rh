@@ -2,7 +2,7 @@
 title: "Bulletin de paie : mentions obligatoires et interdites"
 translationKey: "article-bulletin-de-paie"
 date: 2026-10-04T15:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-29T18:40:00+01:00
 description: "Bulletin de paie : mentions obligatoires, mentions interdites, remise, conservation et sanctions prévues pour l'employeur."
 categories: ["Paie"]
 tags: ["bulletin de paie", "fiche de paie", "paie", "obligations employeur"]
@@ -46,6 +46,8 @@ L'employeur peut remettre le bulletin sous forme électronique. Le salarié peut
 | Mentions finales | Date de paiement, renvoi vers la rubrique dédiée de Service-Public, mention incitant à conserver le bulletin sans limitation de durée |
 
 Les données du bulletin alimentent chaque mois la [DSN (déclaration sociale nominative)]({{< relref "dsn-definition.md" >}}).
+
+Le calcul du montant net social et le code APE changent en janvier : l'article sur la [paie en 2027]({{< relref "paie-nouveautes-2027.md" >}}) détaille ces nouveautés.
 
 ## Les mentions interdites
 

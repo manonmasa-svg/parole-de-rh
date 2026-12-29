@@ -2,7 +2,7 @@
 title: "French payslip: mandatory and prohibited information"
 translationKey: "article-bulletin-de-paie"
 date: 2026-10-04T15:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-29T18:40:00+01:00
 description: "French payslip: mandatory information, prohibited information, delivery, retention and penalties for the employer."
 categories: ["Payroll"]
 tags: ["payslip", "bulletin de paie", "payroll", "employer duties"]
@@ -46,6 +46,8 @@ The employer can issue the payslip electronically. The employee can object and a
 | Final statements | Payment date, reference to the dedicated Service-Public section, statement encouraging the employee to keep the payslip indefinitely |
 
 Payslip data feeds the monthly [DSN (nominative social declaration)]({{< relref "dsn-definition-french-payroll-declaration.md" >}}).
+
+The calculation of the net social amount and the APE code change in January: the article on [French payroll changes in 2027]({{< relref "french-payroll-changes-2027.md" >}}) explains these updates.
 
 ## Prohibited information
 

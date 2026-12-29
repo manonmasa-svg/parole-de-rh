@@ -12,6 +12,7 @@
 pages:
   dsn: { fr: "dsn-definition", en: "dsn-definition-french-payroll-declaration" }
   titres-restaurant: { fr: "titres-restaurant-regles", en: "meal-vouchers-rules-france" }
+  paie-2027: { fr: "paie-nouveautes-2027", en: "french-payroll-changes-2027" }
   transparence: { fr: "transparence-des-salaires-directive-europeenne", en: "pay-transparency-eu-directive-france" }
   ia: { fr: "ia-recrutement-reglement-europeen", en: "ai-recruitment-eu-ai-act" }
   conges: { fr: "conges-payes-calcul-prise", en: "paid-leave-france-calculation-rules" }
