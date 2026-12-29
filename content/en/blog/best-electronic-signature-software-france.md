@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T19:04:00+01:00
+lastmod: 2026-12-29T19:05:00+01:00
 description: "Best electronic signature software for HR in France: Youtrust (Yousign), Universign, Goodflag, Docusign and Adobe compared."
 categories: ["Comparisons"]
 tags: ["electronic signature software", "e-signature", "employment contract", "comparison", "Youtrust", "Docusign"]
@@ -38,7 +38,7 @@ The information below was checked on 17 December 2026 on the vendors' public pri
 | 3 | Goodflag | €768 per year (Pro: access and 100 credits) | 14-day trial, then annual commitment and payment | Included, 0.5 credit via France Identité | France |
 | 4 | Docusign | €9 per month (Personal, 5 envelopes per month) | Monthly or annual, 30-day refund on annual plans | Add-on, €10 per recipient | Not stated (data residency on custom plans) |
 | 5 | Adobe Acrobat | €16.80 excl. VAT per month per licence (Acrobat Standard for teams) | Annual commitment, fees for cancellation after 14 days | Not stated on the pricing page | Not stated on the pricing page |
-| 6 | Certyneo (paid partnership) | €7 excl. VAT per month billed annually (Personal, 25 envelopes per month), free plan with 2 envelopes per month | No commitment, cancellable at any time | Pay per signature: €14.90 excl. VAT, or €9.90 excl. VAT from the Standard plan | European Union |
+| 6 | Certyneo | €7 excl. VAT per month billed annually (Personal, 25 envelopes per month), free plan with 2 envelopes per month | No commitment, cancellable at any time | Pay per signature: €14.90 excl. VAT, or €9.90 excl. VAT from the Standard plan | European Union |
 
 This comparison is not based on testing the software. Parole de RH has used none of these tools. The Certyneo entry was added as part of a paid partnership; Parole de RH has no commercial relationship with any of the other vendors compared. The ranking of the first five tools relies on what each vendor publishes. Certyneo is placed after them, without having been ranked on these criteria.
 

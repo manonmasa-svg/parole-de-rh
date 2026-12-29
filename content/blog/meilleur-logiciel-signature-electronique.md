@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de signature électronique ?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T19:04:00+01:00
+lastmod: 2026-12-29T19:05:00+01:00
 description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign et Adobe comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel signature électronique", "signature électronique", "contrat de travail", "comparatif", "Youtrust", "Docusign"]
@@ -38,7 +38,7 @@ Les informations ci-dessous ont été relevées le 17 décembre 2026 sur les pag
 | 3 | Goodflag | 768 € par an (Pro : accès et 100 crédits) | Essai de 14 jours, puis engagement et paiement annuels | Incluse, 0,5 crédit via France Identité | France |
 | 4 | Docusign | 9 € par mois (Personal, 5 enveloppes par mois) | Mensuel ou annuel, remboursement sous 30 jours sur l'annuel | En option, 10 € par destinataire | Non précisé (résidence des données sur offre sur mesure) |
 | 5 | Adobe Acrobat | 16,80 € HT par mois et par licence (Acrobat Standard pour les équipes) | Engagement annuel, frais en cas de résiliation après 14 jours | Non précisé sur la page de tarifs | Non précisé sur la page de tarifs |
-| 6 | Certyneo (partenariat payant) | 7 € HT par mois en paiement annuel (Personnel, 25 enveloppes par mois), offre gratuite à 2 enveloppes par mois | Sans engagement, résiliable à tout moment | À l'acte : 14,90 € HT, ou 9,90 € HT dès l'offre Standard | Union européenne |
+| 6 | Certyneo | 7 € HT par mois en paiement annuel (Personnel, 25 enveloppes par mois), offre gratuite à 2 enveloppes par mois | Sans engagement, résiliable à tout moment | À l'acte : 14,90 € HT, ou 9,90 € HT dès l'offre Standard | Union européenne |
 
 Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils. La fiche Certyneo a été ajoutée dans le cadre d'un partenariat payant ; Parole de RH n'a de lien commercial avec aucun des autres éditeurs comparés. Le classement des cinq premiers logiciels s'appuie sur ce que chaque éditeur publie. Certyneo est placé à la suite, sans avoir été classé selon ces critères.
 
