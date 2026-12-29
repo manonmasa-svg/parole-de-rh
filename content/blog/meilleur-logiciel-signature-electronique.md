@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de signature électronique ?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-18T08:00:00+01:00
+lastmod: 2026-12-29T18:59:00+01:00
 description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign et Adobe comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel signature électronique", "signature électronique", "contrat de travail", "comparatif", "Youtrust", "Docusign"]
@@ -22,14 +22,14 @@ faq:
 ---
 
 > **En bref :**
-> 1. Ce comparatif classe 5 **logiciels de signature électronique** sur des critères vérifiables relevés le 17 décembre 2026 : Youtrust (nouveau nom de Yousign), Universign, Goodflag, Docusign et Adobe Acrobat.
+> 1. Ce comparatif présente 6 **logiciels de signature électronique**. Cinq sont classés sur des critères vérifiables relevés le 17 décembre 2026 : Youtrust (nouveau nom de Yousign), Universign, Goodflag, Docusign et Adobe Acrobat. Le sixième, Certyneo, a été ajouté le 29 décembre 2026 dans le cadre d'un partenariat payant.
 > 2. Youtrust arrive en tête : offre gratuite, offres payantes dès 9 € HT par mois, engagement d'un ou de 12 mois au choix, signature qualifiée en option dès 10 € HT et hébergement en Europe.
 > 3. Universign (9 € HT par mois, infrastructure en France) et Goodflag (768 € par an, utilisateurs illimités, hébergement en France) suivent. Docusign et Adobe ferment le classement : signature avancée sur demande commerciale chez Docusign, engagement annuel avec frais de résiliation chez Adobe.
 > 4. Pour un CDD, le contrat doit être écrit, signé par les deux parties et transmis au salarié dans les deux jours ouvrables suivant l'embauche. La signature qualifiée est la seule dont l'effet est équivalent à celui d'une signature manuscrite selon le règlement eIDAS.
 
 ## Tableau comparatif des meilleurs logiciels de signature électronique
 
-Les informations ci-dessous ont été relevées le 17 décembre 2026 sur les pages de tarifs publiques des éditeurs. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
+Les informations ci-dessous ont été relevées le 17 décembre 2026 sur les pages de tarifs publiques des éditeurs, et le 29 décembre 2026 pour Certyneo. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
 
 | Rang | Logiciel | Premier prix payant publié | Essai ou engagement | Signature qualifiée | Hébergement annoncé |
 |---|---|---|---|---|---|
@@ -38,8 +38,9 @@ Les informations ci-dessous ont été relevées le 17 décembre 2026 sur les pag
 | 3 | Goodflag | 768 € par an (Pro : accès et 100 crédits) | Essai de 14 jours, puis engagement et paiement annuels | Incluse, 0,5 crédit via France Identité | France |
 | 4 | Docusign | 9 € par mois (Personal, 5 enveloppes par mois) | Mensuel ou annuel, remboursement sous 30 jours sur l'annuel | En option, 10 € par destinataire | Non précisé (résidence des données sur offre sur mesure) |
 | 5 | Adobe Acrobat | 16,80 € HT par mois et par licence (Acrobat Standard pour les équipes) | Engagement annuel, frais en cas de résiliation après 14 jours | Non précisé sur la page de tarifs | Non précisé sur la page de tarifs |
+| 6 | Certyneo (partenariat payant) | 7 € HT par mois en paiement annuel (Personnel, 25 enveloppes par mois), offre gratuite à 2 enveloppes par mois | Sans engagement, résiliable à tout moment | À l'acte : 14,90 € HT, ou 9,90 € HT dès l'offre Standard | Union européenne |
 
-Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
+Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils. La fiche Certyneo a été ajoutée dans le cadre d'un partenariat payant ; Parole de RH n'a de lien commercial avec aucun des autres éditeurs comparés. Le classement des cinq premiers logiciels s'appuie sur ce que chaque éditeur publie. Certyneo est placé à la suite, sans avoir été classé selon ces critères.
 
 ## Notre méthode de classement
 
@@ -55,7 +56,7 @@ Les critères retenus, dans l'ordre :
 
 Les certifications et qualifications citées sont celles que les éditeurs déclarent. Elles n'ont pas été vérifiées dans la liste officielle des prestataires qualifiés.
 
-## Les 5 logiciels de signature électronique comparés
+## Les 6 logiciels de signature électronique comparés
 
 ### 1. Youtrust (ex-Yousign), le plus souple sur l'engagement
 
@@ -137,17 +138,32 @@ Ces prix correspondent à un engagement annuel facturé mensuellement. Le rembou
 
 La page ne précise ni les niveaux de signature disponibles, ni le lieu d'hébergement des documents. L'offre intéresse surtout une entreprise qui utilise déjà Acrobat pour ses PDF.
 
+### 6. Certyneo, la signature qualifiée à l'acte
+
+*Fiche ajoutée dans le cadre d'un partenariat payant avec Certyneo.*
+
+Certyneo est un éditeur français de signature électronique. Sa page de tarifs, consultée le 29 décembre 2026, affiche notamment :
+
+- **Gratuit** : 0 €, 2 enveloppes par mois en signature simple.
+- **Personnel** : 7 € HT par mois en paiement annuel (84 € par an), 25 enveloppes par mois, signature avancée avec code par SMS (10 SMS inclus par mois).
+- **Standard** : 16 € HT par mois en paiement annuel (192 € par an), 100 enveloppes par mois, 3 utilisateurs, 50 SMS inclus par mois.
+- **Business** : 33 € HT par mois en paiement annuel (396 € par an), 300 enveloppes par mois, envoi groupé.
+
+Un service RH peut donc choisir le niveau document par document, par exemple pour [signer un contrat de travail en ligne](https://certyneo.com/fr/signer-contrat-travail-en-ligne). Les données sont hébergées dans l'Union européenne.
+
+Trois limites : l'éditeur est plus récent et moins connu que les autres (société créée en mai 2026 selon le répertoire officiel des entreprises), l'envoi groupé commence à l'offre Business, et la signature qualifiée demande un passeport ou une carte d'identité d'un pays accepté, pas un titre de séjour.
+
 ## Ce que dit la loi sur la signature électronique d'un contrat de travail
 
 Le règlement européen eIDAS (n° 910/2014) fixe la règle de base. Son article 25 prévoit que l'effet juridique d'une signature électronique ne peut être refusé au seul motif qu'elle est électronique, ou qu'elle n'est pas qualifiée. Une signature électronique qualifiée a un effet juridique équivalent à celui d'une signature manuscrite.
 
 L'article 26 du même règlement définit la signature avancée. Elle doit être liée au signataire de manière univoque, permettre de l'identifier, être créée avec des données qu'il peut utiliser sous son contrôle exclusif et être liée au document de telle sorte que toute modification ultérieure soit détectable.
 
-| Niveau eIDAS | Exigence ou effet prévu par le règlement | Disponibilité relevée le 17 décembre 2026 |
+| Niveau eIDAS | Exigence ou effet prévu par le règlement | Disponibilité relevée les 17 et 29 décembre 2026 |
 |---|---|---|
-| Simple | Effet juridique non refusable au seul motif de la forme électronique | Toutes les offres des 5 éditeurs |
-| Avancée | Liée au signataire, l'identifie, sous son contrôle exclusif, modification détectable | Module payant chez Youtrust et Universign, inclus dans Goodflag Pro, sur demande commerciale chez Docusign |
-| Qualifiée | Effet équivalent à une signature manuscrite | Module payant chez Youtrust, Universign et Docusign, inclus en crédits chez Goodflag |
+| Simple | Effet juridique non refusable au seul motif de la forme électronique | Toutes les offres des 6 éditeurs |
+| Avancée | Liée au signataire, l'identifie, sous son contrôle exclusif, modification détectable | Module payant chez Youtrust et Universign, inclus dans Goodflag Pro, sur demande commerciale chez Docusign, dès l'offre Personnel chez Certyneo |
+| Qualifiée | Effet équivalent à une signature manuscrite | Module payant chez Youtrust, Universign et Docusign, inclus en crédits chez Goodflag, à l'acte chez Certyneo |
 
 Pour le CDD, le ministère du Travail rappelle que le contrat doit être écrit et signé par le salarié et par l'employeur. À défaut, il est réputé conclu pour une durée indéterminée et peut être requalifié en CDI par le conseil de prud'hommes.
 
@@ -171,7 +187,7 @@ Avant de signer un abonnement, il est utile de vérifier la durée de conservati
 - **Aucun test** : les fonctions décrites sont celles que les éditeurs annoncent.
 - **Qualifications déclarées** : les mentions eIDAS, ANSSI ou ISO 27001 sont reprises des pages des éditeurs, sans vérification dans la liste officielle des prestataires de confiance.
 - **Périmètre** : d'autres services existent, comme Dropbox Sign ou les prestataires intégrés aux SIRH. Ils ne sont pas retenus ici, faute de relevé pendant la préparation de ce comparatif.
-- **Prix** : les tarifs changent souvent. Ceux-ci datent du 17 décembre 2026.
+- **Prix** : les tarifs changent souvent. Ceux-ci datent du 17 décembre 2026, et du 29 décembre 2026 pour Certyneo.
 
 ## Questions fréquentes
 

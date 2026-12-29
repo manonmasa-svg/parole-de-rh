@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-18T08:00:00+01:00
+lastmod: 2026-12-29T18:59:00+01:00
 description: "Best electronic signature software for HR in France: Youtrust (Yousign), Universign, Goodflag, Docusign and Adobe compared."
 categories: ["Comparisons"]
 tags: ["electronic signature software", "e-signature", "employment contract", "comparison", "Youtrust", "Docusign"]
@@ -22,14 +22,14 @@ faq:
 ---
 
 > **In brief:**
-> 1. This comparison ranks 5 **electronic signature software** tools on verifiable criteria checked on 17 December 2026: Youtrust (the new name of Yousign), Universign, Goodflag, Docusign and Adobe Acrobat.
+> 1. This comparison presents 6 **electronic signature software** tools. Five are ranked on verifiable criteria checked on 17 December 2026: Youtrust (the new name of Yousign), Universign, Goodflag, Docusign and Adobe Acrobat. The sixth, Certyneo, was added on 29 December 2026 as part of a paid partnership.
 > 2. Youtrust comes first: a free plan, paid plans from €9 excluding VAT per month, a choice of one-month or 12-month commitment, qualified signatures as an add-on from €10 excluding VAT, and hosting in Europe.
 > 3. Universign (€9 excluding VAT per month, infrastructure in France) and Goodflag (€768 per year, unlimited users, hosting in France) follow. Docusign and Adobe close the ranking: advanced signatures through sales at Docusign, an annual commitment with cancellation fees at Adobe.
 > 4. In France, a fixed-term contract must be in writing, signed by both parties and given to the employee within two working days of hiring. Under the eIDAS regulation, only the qualified signature has an effect equivalent to a handwritten signature.
 
 ## Comparison table of the best electronic signature software
 
-The information below was checked on 17 December 2026 on the vendors' public pricing pages. When a page does not state whether a price excludes VAT, it is reproduced as shown.
+The information below was checked on 17 December 2026 on the vendors' public pricing pages, and on 29 December 2026 for Certyneo. When a page does not state whether a price excludes VAT, it is reproduced as shown.
 
 | Rank | Software | First published paid price | Trial or commitment | Qualified signature | Stated hosting |
 |---|---|---|---|---|---|
@@ -38,8 +38,9 @@ The information below was checked on 17 December 2026 on the vendors' public pri
 | 3 | Goodflag | €768 per year (Pro: access and 100 credits) | 14-day trial, then annual commitment and payment | Included, 0.5 credit via France Identité | France |
 | 4 | Docusign | €9 per month (Personal, 5 envelopes per month) | Monthly or annual, 30-day refund on annual plans | Add-on, €10 per recipient | Not stated (data residency on custom plans) |
 | 5 | Adobe Acrobat | €16.80 excl. VAT per month per licence (Acrobat Standard for teams) | Annual commitment, fees for cancellation after 14 days | Not stated on the pricing page | Not stated on the pricing page |
+| 6 | Certyneo (paid partnership) | €7 excl. VAT per month billed annually (Personal, 25 envelopes per month), free plan with 2 envelopes per month | No commitment, cancellable at any time | Pay per signature: €14.90 excl. VAT, or €9.90 excl. VAT from the Standard plan | European Union |
 
-This comparison is not based on testing the software. Parole de RH has used none of these tools and has no commercial relationship with any of the vendors compared. The ranking relies on what each vendor publishes.
+This comparison is not based on testing the software. Parole de RH has used none of these tools. The Certyneo entry was added as part of a paid partnership; Parole de RH has no commercial relationship with any of the other vendors compared. The ranking of the first five tools relies on what each vendor publishes. Certyneo is placed after them, without having been ranked on these criteria.
 
 ## Our ranking method
 
@@ -55,7 +56,7 @@ The criteria used, in order:
 
 The certifications and qualifications mentioned are those declared by the vendors. They have not been checked against the official list of qualified trust service providers.
 
-## The 5 electronic signature tools compared
+## The 6 electronic signature tools compared
 
 ### 1. Youtrust (formerly Yousign), the most flexible on commitment
 
@@ -137,17 +138,32 @@ These prices correspond to an annual commitment billed monthly. A full refund ap
 
 The page states neither the signature levels available nor where documents are hosted. The offer mainly suits a company that already uses Acrobat for its PDFs.
 
+### 6. Certyneo, pay-per-use qualified signatures
+
+*Entry added as part of a paid partnership with Certyneo.*
+
+Certyneo is a French electronic signature vendor. Its pricing page, consulted on 29 December 2026, shows in particular:
+
+- **Free**: €0, 2 envelopes per month with simple signatures.
+- **Personal**: €7 excluding VAT per month billed annually (€84 per year), 25 envelopes per month, advanced signatures with an SMS code (10 text messages included per month).
+- **Standard**: €16 excluding VAT per month billed annually (€192 per year), 100 envelopes per month, 3 users, 50 text messages included per month.
+- **Business**: €33 excluding VAT per month billed annually (€396 per year), 300 envelopes per month, bulk sending.
+
+An HR department can therefore choose the level document by document, for example to [sign an employment contract online](https://certyneo.com/en/signer-contrat-travail-en-ligne). Data is hosted in the European Union.
+
+Three limits: the vendor is newer and less well known than the others (company created in May 2026 according to the official French business register), bulk sending starts with the Business plan, and qualified signatures require a passport or identity card from an accepted country, not a residence permit.
+
 ## What the law says about signing an employment contract electronically
 
 The European eIDAS regulation (No 910/2014) sets the basic rule. Its Article 25 provides that an electronic signature cannot be denied legal effect solely because it is electronic or not qualified. A qualified electronic signature has a legal effect equivalent to a handwritten signature.
 
 Article 26 of the same regulation defines the advanced signature. It must be uniquely linked to the signatory, identify them, be created with data they can use under their sole control and be linked to the document so that any later change is detectable.
 
-| eIDAS level | Requirement or effect under the regulation | Availability checked on 17 December 2026 |
+| eIDAS level | Requirement or effect under the regulation | Availability checked on 17 and 29 December 2026 |
 |---|---|---|
-| Simple | Legal effect cannot be denied solely because of its electronic form | All plans of the 5 vendors |
-| Advanced | Linked to the signatory, identifies them, under their sole control, changes detectable | Paid add-on at Youtrust and Universign, included in Goodflag Pro, through sales at Docusign |
-| Qualified | Effect equivalent to a handwritten signature | Paid add-on at Youtrust, Universign and Docusign, included in credits at Goodflag |
+| Simple | Legal effect cannot be denied solely because of its electronic form | All plans of the 6 vendors |
+| Advanced | Linked to the signatory, identifies them, under their sole control, changes detectable | Paid add-on at Youtrust and Universign, included in Goodflag Pro, through sales at Docusign, from the Personal plan at Certyneo |
+| Qualified | Effect equivalent to a handwritten signature | Paid add-on at Youtrust, Universign and Docusign, included in credits at Goodflag, pay per signature at Certyneo |
 
 For fixed-term contracts (CDD), the French Ministry of Labour states that the contract must be in writing and signed by both the employee and the employer. Otherwise, it is deemed to be open-ended and can be reclassified as a permanent contract by the employment tribunal.
 
@@ -171,7 +187,7 @@ Before subscribing, it is worth checking how long signed documents are kept, whe
 - **No testing**: the features described are those announced by the vendors.
 - **Declared qualifications**: eIDAS, ANSSI or ISO 27001 mentions are taken from the vendors' pages, without checking the official list of trust service providers.
 - **Scope**: other services exist, such as Dropbox Sign or providers built into HRIS tools. They are not included here, as they were not checked while preparing this comparison.
-- **Prices**: pricing changes often. These prices date from 17 December 2026.
+- **Prices**: pricing changes often. These prices date from 17 December 2026, and from 29 December 2026 for Certyneo.
 
 ## Frequently asked questions
 
