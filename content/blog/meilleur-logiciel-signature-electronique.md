@@ -2,8 +2,8 @@
 title: "Quel est le meilleur logiciel de signature électronique ?"
 translationKey: "article-meilleur-logiciel-signature-electronique"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-29T19:05:00+01:00
-description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign et Adobe comparés."
+lastmod: 2026-12-29T19:08:00+01:00
+description: "Meilleur logiciel de signature électronique pour les RH : Youtrust (Yousign), Universign, Goodflag, Docusign, Adobe et Certyneo comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel signature électronique", "signature électronique", "contrat de travail", "comparatif", "Youtrust", "Docusign"]
 author: "julien-carrel"
