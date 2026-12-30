@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de pointage ?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:24:00+01:00
 description: "Meilleur logiciel de pointage : Combo, Lucca, Kelio, Eurécia, Skello et Factorial comparés sur leurs prix, badgeuses et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de pointage", "badgeuse", "gestion des temps", "comparatif", "Combo", "Kelio", "Skello"]
@@ -160,7 +160,7 @@ En cas de litige sur des heures supplémentaires non payées, le salarié peut a
 | Éviter un engagement long | Lucca | Abonnement sans durée d'engagement |
 | Pointage intégré à un SIRH complet | Eurécia, Lucca, Factorial | Temps, congés, entretiens dans un même outil |
 
-Pour une entreprise qui cherche d'abord un SIRH dont le pointage n'est qu'un module, le comparatif du [meilleur logiciel SIRH]({{< relref "meilleur-logiciel-sirh.md" >}}) étudie aussi Sesame HR, Cegid HR et Nibelis.
+Pour une entreprise qui cherche d'abord un SIRH dont le pointage n'est qu'un module, le comparatif du [meilleur logiciel SIRH]({{< relref "meilleur-logiciel-sirh.md" >}}) étudie aussi Sesame HR, Cegid HR et Nibelis. Pour des horaires postés, annualisés ou répartis par projet, le comparatif du [meilleur logiciel GTA]({{< relref "meilleur-logiciel-gta.md" >}}) est plus adapté.
 
 ## Logiciel de pointage : les critères pour bien choisir
 

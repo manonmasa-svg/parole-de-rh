@@ -2,7 +2,7 @@
 title: "What is the best time clock software in France?"
 translationKey: "article-meilleur-logiciel-pointage"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:24:00+01:00
 description: "Best time clock software in France: Combo, Lucca, Kelio, Eurécia, Skello and Factorial compared on prices, clock-in options and terms."
 categories: ["Comparisons"]
 tags: ["time clock software", "time tracking", "clock-in", "comparison", "Combo", "Kelio", "Skello"]
@@ -160,7 +160,7 @@ In a dispute over unpaid overtime, the employee may provide any evidence, includ
 | Avoiding a long commitment | Lucca | Subscription with no minimum term |
 | Time tracking within a full HRIS | Eurécia, Lucca, Factorial | Time, leave and reviews in one tool |
 
-For a company looking first for an HRIS in which time tracking is just one module, the comparison of the [best HRIS software]({{< relref "best-hris-software-france.md" >}}) also covers Sesame HR, Cegid HR and Nibelis.
+For a company looking first for an HRIS in which time tracking is just one module, the comparison of the [best HRIS software]({{< relref "best-hris-software-france.md" >}}) also covers Sesame HR, Cegid HR and Nibelis. For shift work, annualised hours or time split by project, the comparison of the [best time and attendance software]({{< relref "best-time-and-attendance-software-france.md" >}}) is a better fit.
 
 ## Time clock software: criteria for choosing well
 
