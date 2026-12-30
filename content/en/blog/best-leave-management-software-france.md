@@ -2,7 +2,7 @@
 title: "What is the best leave management software?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Best leave management software in France: Lucca, Eurécia, PayFit, Kelio, Combo, Skello and Factorial compared on prices and terms."
 categories: ["Comparisons"]
 tags: ["leave management software", "paid leave", "absences", "comparison", "Lucca", "Eurécia"]
@@ -12,9 +12,9 @@ imageAlt: "A manager points to a notebook for a colleague sitting at her laptop,
 imageCredit: "Photo: Tima Miroshnichenko on Pexels"
 faq:
   - question: "What is the best leave management software?"
-    answer: "There is no single best leave management software. On the verifiable criteria checked on 28 November 2026, Lucca comes first (Absences module at 3.11 euros excl. VAT per employee per month for companies with over 100 employees, no minimum term). It is followed by Eurécia (Business plan from 4.20 euros excl. VAT, all modules, 30-day trial), PayFit (leave built into payroll, employee requests from the Advanced Payroll plan at 27 euros excl. VAT per employee plus a 49-euro subscription), Kelio (from 3.05 euros excl. VAT for 50 employees, 3-year commitment), Combo (68 or 89 euros per site per month), Skello (from 79 euros per month) and Factorial (two different entry prices on its page)."
+    answer: "There is no single best leave management software. On the verifiable criteria checked on 28 November 2026, Lucca comes first (Absences module at 3.11 euros excl. VAT per employee per month for companies with over 100 employees, no minimum term). It is followed by Eurécia (Leave and absences module at 3.50 euros excl. VAT per user per month in its simulator, 30-day trial), PayFit (leave built into payroll, employee requests from the Advanced Payroll plan at 27 euros excl. VAT per employee plus a 49-euro subscription), Kelio (from 3.05 euros excl. VAT for 50 employees, 3-year commitment), Combo (68 or 89 euros per site per month), Skello (from 79 euros per month) and Factorial (two different entry prices on its page)."
   - question: "How much does leave management software cost?"
-    answer: "On 28 November 2026, published prices ranged from 1.10 euros excl. VAT per employee per month at Kelio (1,000 employees) to 89 euros per site per month at Combo (People plan). Lucca charges 3.11 euros excl. VAT per employee per month for its Absences module for companies with over 100 employees. The other vendors include leave in a broader offer: PayFit with payroll, Eurécia with its HRIS, Combo and Skello with scheduling."
+    answer: "On 28 November 2026, published prices ranged from 1.10 euros excl. VAT per employee per month at Kelio (1,000 employees) to 89 euros per site per month at Combo (People plan). Lucca charges 3.11 euros excl. VAT per employee per month for its Absences module for companies with over 100 employees. Eurécia shows its own at 3.50 euros excl. VAT per user per month in its simulator, for 10 users (checked on 30 December 2026). Other vendors include leave in a broader offer: PayFit with payroll, Combo and Skello with scheduling."
   - question: "Does leave software calculate paid leave automatically?"
     answer: "The vendors compared advertise automatic calculation or tracking of balances: paid leave and RTT counters at Lucca, Eurécia, Skello and Combo, automatic leave adjustment at PayFit, and a leave policy configurable by collective agreement at Factorial. The basic rules remain those of the French Labour Code: 2.5 working days per month of actual work, i.e. 30 working days per year, and 2 days per month during non-work-related sick leave."
   - question: "Can employees request leave from their phone?"
@@ -24,17 +24,17 @@ faq:
 > **In brief:**
 > 1. This comparison ranks 7 **leave management software** tools on verifiable criteria checked on 28 November 2026: Lucca, Eurécia, PayFit, Kelio, Combo, Skello and Factorial.
 > 2. Lucca comes first: Absences module at €3.11 excl. VAT per employee per month for companies with over 100 employees, no minimum term, with Google and Outlook calendar sync.
-> 3. Eurécia (from €4.20 excl. VAT, all modules, 30-day trial) and PayFit (leave built into payroll, employee requests from €27 excl. VAT plus a €49 monthly subscription) follow. Kelio publishes a price grid from €3.05 excl. VAT for 50 employees, with a 3-year commitment.
+> 3. Eurécia (Leave and absences module at €3.50 excl. VAT per user, 30-day trial) and PayFit (leave built into payroll, employee requests from €27 excl. VAT plus a €49 monthly subscription) follow. Kelio publishes a price grid from €3.05 excl. VAT for 50 employees, with a 3-year commitment.
 > 4. Combo (€68 or €89 per site) and Skello (from €79 per month) link leave to scheduling. Factorial shows two different entry prices on its page.
 
 ## Comparison table of the best leave management software
 
-The information below was checked on 28 November 2026 on the vendors' public pages, unless stated otherwise. "Not found" means the information was not on the pages consulted. When a page does not say whether a price excludes VAT, it is shown as published.
+The information below was checked on 28 November 2026 on the vendors' public pages, unless stated otherwise. "Not found" means the information was not on the pages consulted. When a page does not say whether a price excludes VAT, it is shown as published. The Eurécia price was checked on 30 December 2026.
 
 | Rank | Software | Published price | Trial or commitment | What the price covers | Key point |
 |---|---|---|---|---|---|
 | 1 | Lucca | €3.11 excl. VAT per employee per month (Absences module, over 100 employees) | No minimum term | Leave and sick leave | Standalone module, Google and Outlook sync |
-| 2 | Eurécia | From €4.20 excl. VAT per employee per month (Business plan, 11 to 500 employees) | 30-day free trial, no commitment | All HRIS modules | Paid leave, RTT and CET counters, automatic split-leave days |
+| 2 | Eurécia | €3.50 excl. VAT per user per month (Leave and absences module, simulator for 10 users) | 30-day free trial, no commitment | Leave and absences | Paid leave, RTT and CET counters, automatic split-leave days |
 | 3 | PayFit | Payroll €20 excl. VAT, Advanced Payroll €27 excl. VAT per employee, plus a €49 monthly subscription (1 to 3 employees) | No commitment | Payroll, social returns and leave | Employee requests from Advanced Payroll |
 | 4 | Kelio | From €3.05 excl. VAT per employee per month (50 employees), €1.10 (1,000 employees) | 3-year initial commitment | Time management and leave ("simple GTA" scenario) | Price grid by company size |
 | 5 | Combo | €68 (Time) or €89 (People) per site per month | Free trial offered | Scheduling, time and leave | Advanced leave management in the People plan |
@@ -71,7 +71,7 @@ Lucca states that data is hosted by OVH in France and Germany and holds ISO 2700
 
 ### Eurécia: the Leave and absences module of the HRIS
 
-Eurécia builds leave into its HR platform. Its Business plan, for 11 to 500 employees, is shown from €4.20 excl. VAT per employee per month for all modules, with a sliding scale. The 30-day free trial is presented as "100% commitment-free".
+Eurécia builds leave into its HR platform. Its Business plan, for 11 to 500 employees, is shown from €4.20 excl. VAT per employee per month, with a sliding scale. This amount corresponds to the HR portal alone: in the pricing page simulator, each module has its own price. The Leave and absences module costs €3.50 excl. VAT per user per month for 10 users, and can be selected without the HR portal (checked on 30 December 2026). The 30-day free trial is presented as "100% commitment-free".
 
 The Leave module page is the most detailed of the vendors compared:
 
@@ -159,7 +159,7 @@ For team scheduling alone, the comparison of the [best staff scheduling software
 ## Limits of this comparison
 
 - Prices cannot be compared directly: per employee (Lucca, Eurécia, PayFit), per employee by scenario (Kelio), per site (Combo), per active user tier and per site (Skello) or per user (Factorial).
-- Only Lucca sells leave management as a separate module. For the other vendors, the price covers a broader offer.
+- Only Lucca and Eurécia show a price for a separate leave module. For the other vendors, the price covers a broader offer.
 - Combo and Factorial prices do not say whether they exclude VAT on the pages consulted.
 - No software was tested. The features and certifications mentioned are those announced by the vendors.
 
@@ -168,14 +168,14 @@ For team scheduling alone, the comparison of the [best staff scheduling software
 <details>
 <summary>What is the best leave management software?</summary>
 
-There is no single best leave management software. On the verifiable criteria checked on 28 November 2026, Lucca comes first (Absences module at 3.11 euros excl. VAT per employee per month for companies with over 100 employees, no minimum term). It is followed by Eurécia (Business plan from 4.20 euros excl. VAT, all modules, 30-day trial), PayFit (leave built into payroll, employee requests from the Advanced Payroll plan at 27 euros excl. VAT per employee plus a 49-euro subscription), Kelio (from 3.05 euros excl. VAT for 50 employees, 3-year commitment), Combo (68 or 89 euros per site per month), Skello (from 79 euros per month) and Factorial (two different entry prices on its page).
+There is no single best leave management software. On the verifiable criteria checked on 28 November 2026, Lucca comes first (Absences module at 3.11 euros excl. VAT per employee per month for companies with over 100 employees, no minimum term). It is followed by Eurécia (Leave and absences module at 3.50 euros excl. VAT per user per month in its simulator, 30-day trial), PayFit (leave built into payroll, employee requests from the Advanced Payroll plan at 27 euros excl. VAT per employee plus a 49-euro subscription), Kelio (from 3.05 euros excl. VAT for 50 employees, 3-year commitment), Combo (68 or 89 euros per site per month), Skello (from 79 euros per month) and Factorial (two different entry prices on its page).
 
 </details>
 
 <details>
 <summary>How much does leave management software cost?</summary>
 
-On 28 November 2026, published prices ranged from 1.10 euros excl. VAT per employee per month at Kelio (1,000 employees) to 89 euros per site per month at Combo (People plan). Lucca charges 3.11 euros excl. VAT per employee per month for its Absences module for companies with over 100 employees. The other vendors include leave in a broader offer: PayFit with payroll, Eurécia with its HRIS, Combo and Skello with scheduling.
+On 28 November 2026, published prices ranged from 1.10 euros excl. VAT per employee per month at Kelio (1,000 employees) to 89 euros per site per month at Combo (People plan). Lucca charges 3.11 euros excl. VAT per employee per month for its Absences module for companies with over 100 employees. Eurécia shows its own at 3.50 euros excl. VAT per user per month in its simulator, for 10 users (checked on 30 December 2026). Other vendors include leave in a broader offer: PayFit with payroll, Combo and Skello with scheduling.
 
 </details>
 
@@ -197,7 +197,7 @@ Yes, with most of the vendors compared. Lucca, Eurécia, Combo and Skello advert
 
 - Lucca, [Combien coûte un SIRH ? Tarifs des solutions et logiciels rh Lucca](https://www.lucca.fr/tarifs) (in French), page consulted on 28 November 2026.
 - Lucca, [Logiciel de gestion des congés et absences](https://www.lucca.fr/conges-et-absences/) (in French), page consulted on 28 November 2026.
-- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs) (in French), page consulted on 28 November 2026.
+- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs) (in French), page consulted on 28 November and 30 December 2026 (module price).
 - Eurécia, [Logiciel Congés : Simplifiez la gestion des congés payés & absences](https://www.eurecia.com/logiciel-conges-et-absences) (in French), page consulted on 28 November 2026.
 - PayFit, [Une offre adaptée à vos besoins](https://payfit.com/fr/nos-offres/) (in French), page consulted on 28 November 2026.
 - Kelio, [Tarifs Kelio : logiciel RH et GTA dès 2,60 €/salarié/mois](https://www.kelio.com/fr/tarifs.html) (in French), page consulted on 28 November 2026.

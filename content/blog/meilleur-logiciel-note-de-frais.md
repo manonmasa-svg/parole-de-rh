@@ -2,7 +2,7 @@
 title: "Quels sont les 10 meilleurs logiciels de note de frais ?"
 translationKey: "article-meilleur-logiciel-note-de-frais"
 date: 2026-11-17T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Meilleur logiciel de note de frais : N2F, Rydoo, Pleo, Lucca, PayFit, Eurécia, Spendesk, Mooncard, Expensya et Jenji comparés."
 categories: ["Comparatifs"]
 tags: ["logiciel note de frais", "notes de frais", "frais professionnels", "N2F", "Rydoo", "Pleo"]
@@ -14,7 +14,7 @@ faq:
   - question: "Quel est le meilleur logiciel de note de frais ?"
     answer: "Il n'existe pas de meilleur logiciel de note de frais dans l'absolu : tout dépend de la taille de l'entreprise et du besoin de cartes de paiement. Sur les critères vérifiables retenus ici, N2F arrive en tête, avec des prix publiés dès 1 utilisateur (5,1 euros hors taxes par mois en annuel), un essai gratuit et une certification ISO 27001. Suivent Rydoo (8 euros par utilisateur et par mois en annuel), Pleo (8 à 18 euros), Lucca (5,81 euros hors taxes par déclarant, plus de 100 collaborateurs), PayFit (option à 3 euros par collaborateur), Eurécia, Spendesk, Mooncard, Expensya et Jenji. Relevé du 16 novembre 2026."
   - question: "Combien coûte un logiciel de note de frais ?"
-    answer: "Le 16 novembre 2026, les prix publiés allaient de 5,1 euros hors taxes par mois pour un utilisateur chez N2F (offre annuelle) à 18 euros par utilisateur et par mois chez Pleo (offre Optimise). Rydoo affichait 8 euros, Lucca 5,81 euros hors taxes par déclarant pour les plus de 100 collaborateurs et PayFit une option à 3 euros par collaborateur pour ses clients. Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis."
+    answer: "Le 16 novembre 2026, les prix publiés allaient de 5,1 euros hors taxes par mois pour un utilisateur chez N2F (offre annuelle) à 18 euros par utilisateur et par mois chez Pleo (offre Optimise). Rydoo affichait 8 euros, Lucca 5,81 euros hors taxes par déclarant pour les plus de 100 collaborateurs et PayFit une option à 3 euros par collaborateur pour ses clients. Le module d'Eurécia coûte 5,50 euros hors taxes par utilisateur et par mois dans son simulateur (relevé du 30 décembre 2026). Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis."
   - question: "Quels frais professionnels sont exonérés de cotisations ?"
     answer: "Selon l'Urssaf, les frais remboursés au réel sont exclus de l'assiette des cotisations si l'employeur prouve que le salarié est contraint de les engager et produit les justificatifs. Les allocations forfaitaires sont exonérées dans des limites fixées chaque année : en 2026, 21,40 euros par repas pour un salarié en déplacement contraint de manger au restaurant, ou 2,70 euros par jour de télétravail dans la limite de 59,40 euros par mois."
   - question: "Un logiciel de note de frais est-il compatible avec la paie ?"
@@ -25,11 +25,11 @@ faq:
 > 1. Ce comparatif classe 10 **logiciels de note de frais** sur des critères vérifiables relevés le 16 novembre 2026 : N2F, Rydoo, Pleo, Lucca, PayFit, Eurécia, Spendesk, Mooncard, Expensya et Jenji.
 > 2. N2F arrive en tête : prix publiés dès 1 utilisateur (5,1 € HT par mois en annuel, 6,9 € HT par utilisateur de 2 à 5 utilisateurs), essai gratuit et certification ISO 27001.
 > 3. Rydoo (8 € par utilisateur et par mois en annuel, dès 5 utilisateurs), Pleo (8, 14 ou 18 €) et Lucca (5,81 € HT par déclarant, plus de 100 collaborateurs) publient aussi leurs prix. PayFit propose les notes de frais en option à 3 € par collaborateur.
-> 4. Eurécia intègre les notes de frais à son SIRH. Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis.
+> 4. Eurécia intègre les notes de frais à son SIRH, avec un module à 5,50 € HT par utilisateur et par mois dans son simulateur. Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis.
 
 ## Tableau comparatif des meilleurs logiciels de note de frais
 
-Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les pages publiques des éditeurs. La mention « non relevé » signale une information absente des pages consultées. Quand la page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
+Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les pages publiques des éditeurs. La mention « non relevé » signale une information absente des pages consultées. Quand la page ne précise pas si un prix est hors taxes, il est reproduit tel quel. Le prix d'Eurécia a été relevé le 30 décembre 2026.
 
 | Rang | Logiciel | Prix publié | Essai ou engagement | À retenir |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les page
 | 3 | Pleo | 8 €, 14 € ou 18 € par utilisateur et par mois | Essai gratuit | Cartes de paiement, remboursements dès l'offre Build |
 | 4 | Lucca | 5,81 € HT par déclarant et par mois (plus de 100 collaborateurs) | Sans durée d'engagement | Module d'un SIRH, moyens de paiement sans surcoût |
 | 5 | PayFit | Option à 3 € par collaborateur et par mois | Offres sans engagement | Réservé aux clients de la paie PayFit |
-| 6 | Eurécia | Module du SIRH, offre Business dès 4,20 € HT par collaborateur (tous modules) | Essai gratuit de 30 jours | Décompte des titres-restaurant, barème kilométrique |
+| 6 | Eurécia | 5,50 € HT par utilisateur et par mois (module Notes de frais, simulateur pour 10 utilisateurs) | Essai gratuit de 30 jours | Décompte des titres-restaurant, barème kilométrique |
 | 7 | Spendesk | Sur devis (abonnement fixe et frais par transaction) | Non relevé | Utilisateurs illimités, cartes gratuites |
 | 8 | Mooncard | Sur devis, 10 € de frais d'émission par carte | Non relevé | Cartes paramétrables, notes de frais en option |
 | 9 | Expensya | Sur devis (offre Premium) | Non relevé | Indemnités journalières, archivage légal |
@@ -105,7 +105,7 @@ PayFit propose les notes de frais en option, à 3 € par collaborateur et par m
 
 ### Eurécia : le module Notes de frais du SIRH
 
-Eurécia intègre les notes de frais à son SIRH. Sa page dédiée annonce la lecture automatique des justificatifs, des barèmes kilométriques basés sur le barème de l'Urssaf ou personnalisés, des plafonds par type de dépense, le décompte automatique des titres-restaurant et des exports vers les principaux logiciels de comptabilité. Le prix du module seul n'est pas affiché en dehors du simulateur : l'offre Business démarre à 4,20 € HT par collaborateur et par mois, tous modules confondus. Le détail figure dans l'[avis sur Eurécia]({{< relref "avis-eurecia.md" >}}).
+Eurécia intègre les notes de frais à son SIRH. Sa page dédiée annonce la lecture automatique des justificatifs, des barèmes kilométriques basés sur le barème de l'Urssaf ou personnalisés, des plafonds par type de dépense, le décompte automatique des titres-restaurant et des exports vers les principaux logiciels de comptabilité. Dans le simulateur de la page de tarifs, le module Notes de frais coûte 5,50 € HT par utilisateur et par mois pour 10 utilisateurs, et peut être sélectionné seul. Le prix d'appel de l'offre Business, 4,20 € HT par collaborateur et par mois, correspond au portail RH, un autre module (relevé du 30 décembre 2026). Le détail figure dans l'[avis sur Eurécia]({{< relref "avis-eurecia.md" >}}).
 
 ## Spendesk, Mooncard, Expensya et Jenji : des offres sur devis
 
@@ -148,7 +148,7 @@ Pour une entreprise qui cherche d'abord une plateforme RH complète, le comparat
 
 ## Les limites de ce comparatif
 
-- Aucun logiciel n'a été testé : les informations sont celles publiées par les éditeurs le 16 novembre 2026.
+- Aucun logiciel n'a été testé : les informations sont celles publiées par les éditeurs le 16 novembre 2026, sauf le prix d'Eurécia, relevé le 30 décembre 2026.
 - Les prix ne se comparent pas directement : par utilisateur, par déclarant, par transaction ou au forfait selon l'éditeur.
 - Rydoo et Pleo ne précisent pas sur leur page si leurs prix sont hors taxes.
 - Les conditions contractuelles complètes des éditeurs n'ont pas été consultées.
@@ -165,7 +165,7 @@ Il n'existe pas de meilleur logiciel de note de frais dans l'absolu : tout dépe
 <details>
 <summary>Combien coûte un logiciel de note de frais ?</summary>
 
-Le 16 novembre 2026, les prix publiés allaient de 5,1 euros hors taxes par mois pour un utilisateur chez N2F (offre annuelle) à 18 euros par utilisateur et par mois chez Pleo (offre Optimise). Rydoo affichait 8 euros, Lucca 5,81 euros hors taxes par déclarant pour les plus de 100 collaborateurs et PayFit une option à 3 euros par collaborateur pour ses clients. Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis.
+Le 16 novembre 2026, les prix publiés allaient de 5,1 euros hors taxes par mois pour un utilisateur chez N2F (offre annuelle) à 18 euros par utilisateur et par mois chez Pleo (offre Optimise). Rydoo affichait 8 euros, Lucca 5,81 euros hors taxes par déclarant pour les plus de 100 collaborateurs et PayFit une option à 3 euros par collaborateur pour ses clients. Le module d'Eurécia coûte 5,50 euros hors taxes par utilisateur et par mois dans son simulateur (relevé du 30 décembre 2026). Spendesk, Mooncard, Expensya et Jenji fonctionnent sur devis.
 
 </details>
 
@@ -190,7 +190,7 @@ Plusieurs éditeurs le prévoient. PayFit intègre les notes de frais à ses bul
 - Pleo, [Tarifs](https://www.pleo.io/fr/pricing), page consultée le 16 novembre 2026.
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/), page consultée le 16 novembre 2026.
 - PayFit, [Nos offres](https://payfit.com/fr/nos-offres/), page consultée le 16 novembre 2026.
-- Eurécia, [Logiciel de notes de frais](https://www.eurecia.com/logiciel-notes-de-frais) et [Tarifs](https://www.eurecia.com/tarifs), pages consultées le 16 novembre 2026.
+- Eurécia, [Logiciel de notes de frais](https://www.eurecia.com/logiciel-notes-de-frais) et [Tarifs](https://www.eurecia.com/tarifs), pages consultées le 16 novembre 2026, prix du module relevé le 30 décembre 2026.
 - Spendesk, [Tarifs](https://www.spendesk.com/fr/pricing/), page consultée le 16 novembre 2026.
 - Mooncard, [Tarifs](https://www.mooncard.co/fr/tarifs), page consultée le 16 novembre 2026.
 - Expensya, [Tarifs](https://www.expensya.com/fr/tarifs/), page consultée le 16 novembre 2026.

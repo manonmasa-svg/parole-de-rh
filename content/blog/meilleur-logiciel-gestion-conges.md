@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de gestion des congés ?"
 translationKey: "article-meilleur-logiciel-gestion-conges"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Meilleur logiciel de gestion des congés : Lucca, Eurécia, PayFit, Kelio, Combo, Skello et Factorial comparés sur prix et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel de gestion des congés", "congés payés", "absences", "comparatif", "Lucca", "Eurécia"]
@@ -12,9 +12,9 @@ imageAlt: "Une manager montre un point sur un carnet à une collègue assise dev
 imageCredit: "Photo : Tima Miroshnichenko sur Pexels"
 faq:
   - question: "Quel est le meilleur logiciel de gestion des congés ?"
-    answer: "Il n'existe pas de meilleur logiciel de gestion des congés dans l'absolu. Sur les critères vérifiables relevés le 28 novembre 2026, Lucca arrive en tête (module Absences à 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement). Suivent Eurécia (offre Business dès 4,20 euros HT, tous modules, essai de 30 jours), PayFit (congés intégrés à la paie, demandes des salariés dès l'offre Paie avancée à 27 euros HT par collaborateur plus 49 euros d'abonnement), Kelio (dès 3,05 euros HT pour 50 salariés, engagement de 3 ans), Combo (68 ou 89 euros par établissement et par mois), Skello (dès 79 euros par mois) et Factorial (deux prix d'entrée différents sur sa page)."
+    answer: "Il n'existe pas de meilleur logiciel de gestion des congés dans l'absolu. Sur les critères vérifiables relevés le 28 novembre 2026, Lucca arrive en tête (module Absences à 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement). Suivent Eurécia (module Congés et absences à 3,50 euros HT par utilisateur et par mois dans son simulateur, essai de 30 jours), PayFit (congés intégrés à la paie, demandes des salariés dès l'offre Paie avancée à 27 euros HT par collaborateur plus 49 euros d'abonnement), Kelio (dès 3,05 euros HT pour 50 salariés, engagement de 3 ans), Combo (68 ou 89 euros par établissement et par mois), Skello (dès 79 euros par mois) et Factorial (deux prix d'entrée différents sur sa page)."
   - question: "Combien coûte un logiciel de gestion des congés ?"
-    answer: "Le 28 novembre 2026, les prix publiés allaient de 1,10 euro HT par salarié et par mois chez Kelio (1 000 salariés) à 89 euros par établissement et par mois chez Combo (offre People). Lucca facture son module Absences 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs. Les autres éditeurs intègrent les congés dans une offre plus large : PayFit avec la paie, Eurécia avec son SIRH, Combo et Skello avec le planning."
+    answer: "Le 28 novembre 2026, les prix publiés allaient de 1,10 euro HT par salarié et par mois chez Kelio (1 000 salariés) à 89 euros par établissement et par mois chez Combo (offre People). Lucca facture son module Absences 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs. Eurécia affiche le sien à 3,50 euros HT par utilisateur et par mois dans son simulateur, pour 10 utilisateurs (relevé du 30 décembre 2026). D'autres éditeurs intègrent les congés dans une offre plus large : PayFit avec la paie, Combo et Skello avec le planning."
   - question: "Un logiciel de congés calcule-t-il les congés payés automatiquement ?"
     answer: "Les éditeurs comparés annoncent le calcul ou le suivi automatique des soldes : compteurs de congés payés et de RTT chez Lucca, Eurécia, Skello et Combo, régularisation automatique des congés chez PayFit, politique de congés paramétrable selon la convention collective chez Factorial. Les règles de base restent celles du Code du travail : 2,5 jours ouvrables par mois de travail effectif, soit 30 jours ouvrables par an, et 2 jours par mois pendant un arrêt maladie d'origine non professionnelle."
   - question: "Les salariés peuvent-ils poser leurs congés depuis leur téléphone ?"
@@ -24,17 +24,17 @@ faq:
 > **En bref :**
 > 1. Ce comparatif classe 7 **logiciels de gestion des congés** sur des critères vérifiables relevés le 28 novembre 2026 : Lucca, Eurécia, PayFit, Kelio, Combo, Skello et Factorial.
 > 2. Lucca arrive en tête : module Absences à 3,11 € HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, avec synchronisation des calendriers Google et Outlook.
-> 3. Eurécia (dès 4,20 € HT, tous modules, essai de 30 jours) et PayFit (congés intégrés à la paie, demandes des salariés dès 27 € HT plus 49 € d'abonnement mensuel) suivent. Kelio publie une grille dès 3,05 € HT pour 50 salariés, avec un engagement de 3 ans.
+> 3. Eurécia (module Congés et absences à 3,50 € HT par utilisateur, essai de 30 jours) et PayFit (congés intégrés à la paie, demandes des salariés dès 27 € HT plus 49 € d'abonnement mensuel) suivent. Kelio publie une grille dès 3,05 € HT pour 50 salariés, avec un engagement de 3 ans.
 > 4. Combo (68 ou 89 € par établissement) et Skello (dès 79 € par mois) relient les congés au planning. Factorial affiche deux prix d'entrée différents sur sa page.
 
 ## Tableau comparatif des meilleurs logiciels de gestion des congés
 
-Les informations ci-dessous ont été relevées le 28 novembre 2026 sur les pages publiques des éditeurs, sauf mention contraire. La mention « non relevé » signale une information absente des pages consultées. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
+Les informations ci-dessous ont été relevées le 28 novembre 2026 sur les pages publiques des éditeurs, sauf mention contraire. La mention « non relevé » signale une information absente des pages consultées. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel. Le prix d'Eurécia a été relevé le 30 décembre 2026.
 
 | Rang | Logiciel | Prix publié | Essai ou engagement | Ce que couvre le prix | À retenir |
 |---|---|---|---|---|---|
 | 1 | Lucca | 3,11 € HT par collaborateur et par mois (module Absences, plus de 100 collaborateurs) | Sans durée d'engagement | Congés et arrêts | Module seul, synchronisation Google et Outlook |
-| 2 | Eurécia | Dès 4,20 € HT par collaborateur et par mois (offre Business, 11 à 500 collaborateurs) | Essai gratuit de 30 jours sans engagement | Tous les modules du SIRH | Compteurs CP, RTT et CET, fractionnement automatique |
+| 2 | Eurécia | 3,50 € HT par utilisateur et par mois (module Congés et absences, simulateur pour 10 utilisateurs) | Essai gratuit de 30 jours sans engagement | Congés et absences | Compteurs CP, RTT et CET, fractionnement automatique |
 | 3 | PayFit | Paie 20 € HT, Paie avancée 27 € HT par collaborateur, plus 49 € d'abonnement mensuel (1 à 3 collaborateurs) | Sans engagement | Paie, déclarations et congés | Demandes des salariés à partir de Paie avancée |
 | 4 | Kelio | Dès 3,05 € HT par salarié et par mois (50 salariés), 1,10 € (1 000 salariés) | Engagement initial de 3 ans | Gestion des temps et congés (scénario « GTA simple ») | Grille publiée par taille d'entreprise |
 | 5 | Combo | 68 € (Time) ou 89 € (People) par établissement et par mois | Essai gratuit proposé | Planning, temps et congés | Gestion avancée des congés dans l'offre People |
@@ -71,7 +71,7 @@ Lucca annonce un hébergement chez OVH en France et en Allemagne et la certifica
 
 ### Eurécia : le module Congés et absences du SIRH
 
-Eurécia intègre les congés à sa plateforme RH. Son offre Business, pour 11 à 500 collaborateurs, est affichée à partir de 4,20 € HT par collaborateur et par mois pour l'ensemble des modules, avec un tarif dégressif. L'essai gratuit de 30 jours est présenté comme « 100 % sans engagement ».
+Eurécia intègre les congés à sa plateforme RH. Son offre Business, pour 11 à 500 collaborateurs, est affichée à partir de 4,20 € HT par collaborateur et par mois, avec un tarif dégressif. Ce montant correspond au portail RH seul : dans le simulateur de la page de tarifs, chaque module a son prix. Le module Congés et absences y coûte 3,50 € HT par utilisateur et par mois pour 10 utilisateurs, et peut être sélectionné sans le portail RH (relevé du 30 décembre 2026). L'essai gratuit de 30 jours est présenté comme « 100 % sans engagement ».
 
 La page du module Congés est la plus détaillée des éditeurs comparés :
 
@@ -159,7 +159,7 @@ Pour le seul planning des équipes, le comparatif du [meilleur logiciel de plann
 ## Les limites de ce comparatif
 
 - Les prix ne se comparent pas directement : par collaborateur (Lucca, Eurécia, PayFit), par salarié selon un scénario (Kelio), par établissement (Combo), par tranche d'utilisateurs actifs et par établissement (Skello) ou par utilisateur (Factorial).
-- Seul Lucca vend la gestion des congés comme un module à part. Chez les autres éditeurs, le prix couvre une offre plus large.
+- Seuls Lucca et Eurécia affichent un prix pour un module de congés à part. Chez les autres éditeurs, le prix couvre une offre plus large.
 - Les prix de Combo et Factorial ne précisent pas s'ils sont hors taxes sur les pages consultées.
 - Aucun logiciel n'a été testé. Les fonctions et les certifications citées sont celles annoncées par les éditeurs.
 
@@ -168,14 +168,14 @@ Pour le seul planning des équipes, le comparatif du [meilleur logiciel de plann
 <details>
 <summary>Quel est le meilleur logiciel de gestion des congés ?</summary>
 
-Il n'existe pas de meilleur logiciel de gestion des congés dans l'absolu. Sur les critères vérifiables relevés le 28 novembre 2026, Lucca arrive en tête (module Absences à 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement). Suivent Eurécia (offre Business dès 4,20 euros HT, tous modules, essai de 30 jours), PayFit (congés intégrés à la paie, demandes des salariés dès l'offre Paie avancée à 27 euros HT par collaborateur plus 49 euros d'abonnement), Kelio (dès 3,05 euros HT pour 50 salariés, engagement de 3 ans), Combo (68 ou 89 euros par établissement et par mois), Skello (dès 79 euros par mois) et Factorial (deux prix d'entrée différents sur sa page).
+Il n'existe pas de meilleur logiciel de gestion des congés dans l'absolu. Sur les critères vérifiables relevés le 28 novembre 2026, Lucca arrive en tête (module Absences à 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement). Suivent Eurécia (module Congés et absences à 3,50 euros HT par utilisateur et par mois dans son simulateur, essai de 30 jours), PayFit (congés intégrés à la paie, demandes des salariés dès l'offre Paie avancée à 27 euros HT par collaborateur plus 49 euros d'abonnement), Kelio (dès 3,05 euros HT pour 50 salariés, engagement de 3 ans), Combo (68 ou 89 euros par établissement et par mois), Skello (dès 79 euros par mois) et Factorial (deux prix d'entrée différents sur sa page).
 
 </details>
 
 <details>
 <summary>Combien coûte un logiciel de gestion des congés ?</summary>
 
-Le 28 novembre 2026, les prix publiés allaient de 1,10 euro HT par salarié et par mois chez Kelio (1 000 salariés) à 89 euros par établissement et par mois chez Combo (offre People). Lucca facture son module Absences 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs. Les autres éditeurs intègrent les congés dans une offre plus large : PayFit avec la paie, Eurécia avec son SIRH, Combo et Skello avec le planning.
+Le 28 novembre 2026, les prix publiés allaient de 1,10 euro HT par salarié et par mois chez Kelio (1 000 salariés) à 89 euros par établissement et par mois chez Combo (offre People). Lucca facture son module Absences 3,11 euros HT par collaborateur et par mois au-delà de 100 collaborateurs. Eurécia affiche le sien à 3,50 euros HT par utilisateur et par mois dans son simulateur, pour 10 utilisateurs (relevé du 30 décembre 2026). D'autres éditeurs intègrent les congés dans une offre plus large : PayFit avec la paie, Combo et Skello avec le planning.
 
 </details>
 
@@ -197,7 +197,7 @@ Oui chez la plupart des éditeurs comparés. Lucca, Eurécia, Combo et Skello an
 
 - Lucca, [Combien coûte un SIRH ? Tarifs des solutions et logiciels rh Lucca](https://www.lucca.fr/tarifs), page consultée le 28 novembre 2026.
 - Lucca, [Logiciel de gestion des congés et absences](https://www.lucca.fr/conges-et-absences/), page consultée le 28 novembre 2026.
-- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs), page consultée le 28 novembre 2026.
+- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs), page consultée les 28 novembre et 30 décembre 2026 (prix du module).
 - Eurécia, [Logiciel Congés : Simplifiez la gestion des congés payés & absences](https://www.eurecia.com/logiciel-conges-et-absences), page consultée le 28 novembre 2026.
 - PayFit, [Une offre adaptée à vos besoins](https://payfit.com/fr/nos-offres/), page consultée le 28 novembre 2026.
 - Kelio, [Tarifs Kelio : logiciel RH et GTA dès 2,60 €/salarié/mois](https://www.kelio.com/fr/tarifs.html), page consultée le 28 novembre 2026.

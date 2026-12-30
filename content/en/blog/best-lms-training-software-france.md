@@ -2,7 +2,7 @@
 title: "What is the best training software (LMS)?"
 translationKey: "article-meilleur-logiciel-formation"
 date: 2026-11-27T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Best training software: 10 LMS and training management tools compared on published prices, trials, commitments and security."
 categories: ["Comparisons"]
 tags: ["training software", "LMS", "e-learning", "skills development plan", "comparison"]
@@ -12,7 +12,7 @@ imageAlt: "Attentive participants seated during a training session, with laptops
 imageCredit: "Photo: Mushvig Niftaliyev on Unsplash"
 faq:
   - question: "What is the best training software?"
-    answer: "There is no single best training software. On the verifiable criteria checked on 24 November 2026, 360Learning comes first (8 euros per user per month up to 100 users, no commitment, 30-day trial). It is followed by iSpring LMS (from 6.61 to 3.78 euros per active user per month, billed annually), TalentLMS (free up to 5 users, then from 119 dollars per month), Moodle (open source software), Lucca (Training module at 3.21 euros excl. VAT per employee) and Eurécia (module of its HRIS). Didask shows a price from 10,000 euros per year, while Rise Up, Docebo and Teach Up work on a quote basis."
+    answer: "There is no single best training software. On the verifiable criteria checked on 24 November 2026, 360Learning comes first (8 euros per user per month up to 100 users, no commitment, 30-day trial). It is followed by iSpring LMS (from 6.61 to 3.78 euros per active user per month, billed annually), TalentLMS (free up to 5 users, then from 119 dollars per month), Moodle (open source software), Lucca (Training module at 3.21 euros excl. VAT per employee) and Eurécia (Training module at 1.50 or 2.50 euros excl. VAT per user in its simulator). Didask shows a price from 10,000 euros per year, while Rise Up, Docebo and Teach Up work on a quote basis."
   - question: "What is the difference between an LMS and training management software?"
     answer: "An LMS (learning management system) is used to create, deliver and track online training: e-learning modules, learning paths, quizzes, virtual classrooms. Training management software is used to run the training plan: catalogue, employee requests, manager approval, sessions and budget. In this comparison, 360Learning, iSpring LMS, TalentLMS, Moodle, Didask, Rise Up, Docebo and Teach Up belong to the first family, and the Training modules of Lucca and Eurécia to the second."
   - question: "How much does an LMS cost?"
@@ -25,11 +25,11 @@ faq:
 > 1. This comparison ranks 10 **training software** tools on verifiable criteria checked on 24 November 2026: 360Learning, iSpring LMS, TalentLMS, Moodle, Lucca, Eurécia, Didask, Rise Up, Docebo and Teach Up.
 > 2. 360Learning comes first: €8 per user per month up to 100 users, a monthly plan with no annual commitment, a 30-day trial and declared ISO 27001 and SOC 2 certifications.
 > 3. iSpring LMS (€6.61 to €3.78 per active user per month, billed annually) and TalentLMS (free up to 5 users, then from $119 per month) also publish their prices. Moodle is open source software to install on your own server.
-> 4. Lucca (€3.21 excl. VAT per employee) and Eurécia manage the training plan rather than e-learning. Didask shows "from €10,000 per year", while Rise Up, Docebo and Teach Up work on a quote basis.
+> 4. Lucca (€3.21 excl. VAT per employee) and Eurécia (€1.50 or €2.50 excl. VAT per user) manage the training plan rather than e-learning. Didask shows "from €10,000 per year", while Rise Up, Docebo and Teach Up work on a quote basis.
 
 ## Comparison table of the best training software
 
-The information below was checked on 24 November 2026 on the vendors' public pages. "Not found" means the information was not on the pages consulted. When a page does not say whether a price excludes VAT, it is shown as published.
+The information below was checked on 24 November 2026 on the vendors' public pages. "Not found" means the information was not on the pages consulted. When a page does not say whether a price excludes VAT, it is shown as published. The Eurécia price was checked on 30 December 2026.
 
 | Rank | Software | Type | Published price | Trial or commitment | Key point |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ The information below was checked on 24 November 2026 on the vendors' public pag
 | 3 | TalentLMS | LMS | Free up to 5 users, then $119, $229 or $449 per month (annual) | Free plan, no credit card | Prices in dollars, 20% off annually |
 | 4 | Moodle | Open source LMS | Software to install on your server, MoodleCloud price not found | MoodleCloud: 28-day trial, no credit card | Open code, requires hosting |
 | 5 | Lucca | Training management | €3.21 excl. VAT per employee per month (over 100 employees) | Not found | Catalogue, requests, sessions, budget |
-| 6 | Eurécia | Training management | HRIS module, Business plan from €4.20 excl. VAT per employee (all modules) | 30-day free trial, no commitment | Training plan and catalogue |
+| 6 | Eurécia | Training management | €1.50 (Light) or €2.50 excl. VAT (Pro) per user per month, simulator for 10 users | 30-day free trial, no commitment | Training plan and catalogue |
 | 7 | Didask | LMS | From €10,000 per year | Not found | No set-up fees announced |
 | 8 | Rise Up | LMS | On quote | Not found | ISO 27001 and European hosting declared |
 | 9 | Docebo | LMS | On quote | One-year minimum contract | Most customers sign for 3 to 5 years |
@@ -131,7 +131,7 @@ The module works with Lucca Performance: training wishes expressed in reviews fe
 
 ### Eurécia: a module of the HR platform
 
-Eurécia offers a training management module in its HRIS: building the training plan, calculating costs, tracking the budget, catalogue and collecting certifications. Its Business plan, for 11 to 500 employees, is shown from €4.20 excl. VAT per employee per month for all modules, with a sliding scale. The 30-day free trial is presented as commitment-free.
+Eurécia offers a training management module in its HRIS: building the training plan, calculating costs, tracking the budget, catalogue and collecting certifications. Its Business plan, for 11 to 500 employees, is shown from €4.20 excl. VAT per employee per month, with a sliding scale. This amount corresponds to the HR portal alone: in the pricing page simulator, each module has its own price. The Training module costs €1.50 excl. VAT per user per month on the Light plan and €2.50 excl. VAT on the Pro plan, for 10 users, and can be selected without the HR portal (checked on 30 December 2026). The 30-day free trial is presented as commitment-free.
 
 ## Didask, Rise Up, Docebo and Teach Up: quote-based offers
 
@@ -180,7 +180,7 @@ For a company looking for a broader HR tool, the comparison of the [best HRIS so
 <details>
 <summary>What is the best training software?</summary>
 
-There is no single best training software. On the verifiable criteria checked on 24 November 2026, 360Learning comes first (8 euros per user per month up to 100 users, no commitment, 30-day trial). It is followed by iSpring LMS (from 6.61 to 3.78 euros per active user per month, billed annually), TalentLMS (free up to 5 users, then from 119 dollars per month), Moodle (open source software), Lucca (Training module at 3.21 euros excl. VAT per employee) and Eurécia (module of its HRIS). Didask shows a price from 10,000 euros per year, while Rise Up, Docebo and Teach Up work on a quote basis.
+There is no single best training software. On the verifiable criteria checked on 24 November 2026, 360Learning comes first (8 euros per user per month up to 100 users, no commitment, 30-day trial). It is followed by iSpring LMS (from 6.61 to 3.78 euros per active user per month, billed annually), TalentLMS (free up to 5 users, then from 119 dollars per month), Moodle (open source software), Lucca (Training module at 3.21 euros excl. VAT per employee) and Eurécia (Training module at 1.50 or 2.50 euros excl. VAT per user in its simulator). Didask shows a price from 10,000 euros per year, while Rise Up, Docebo and Teach Up work on a quote basis.
 
 </details>
 
@@ -213,7 +213,7 @@ According to Service-Public, only non-mandatory training in the skills developme
 - Moodle, [Moodle downloads](https://download.moodle.org/), page consulted on 24 November 2026.
 - Lucca, [Combien coûte un SIRH ? Tarifs des solutions et logiciels rh Lucca](https://www.lucca.fr/tarifs) (in French), page consulted on 24 November 2026.
 - Lucca, [Formation](https://www.lucca.fr/gestion-rh/formation) (in French), page consulted on 24 November 2026.
-- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs) (in French), page consulted on 24 November 2026.
+- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs) (in French), page consulted on 24 November and 30 December 2026 (module price).
 - Eurécia, [Logiciel de Gestion de Formation, Construisez un plan de formation efficace](https://www.eurecia.com/logiciel-formations) (in French), page consulted on 24 November 2026.
 - Didask, [Tarifs & Fonctionnalités Didask](https://www.didask.com/tarifs) (in French), page consulted on 24 November 2026.
 - Rise Up, [Des prix sur mesure pour vos besoins en formation digitale](https://www.riseup.ai/tarifs) (in French), page consulted on 24 November 2026.

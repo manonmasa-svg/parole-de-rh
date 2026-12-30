@@ -2,7 +2,7 @@
 title: "What are the 10 best expense report software tools?"
 translationKey: "article-meilleur-logiciel-note-de-frais"
 date: 2026-11-17T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Best expense report software in France: N2F, Rydoo, Pleo, Lucca, PayFit, Eurécia, Spendesk, Mooncard, Expensya and Jenji compared."
 categories: ["Comparisons"]
 tags: ["expense report software", "expense reports", "business expenses", "N2F", "Rydoo", "Pleo"]
@@ -14,7 +14,7 @@ faq:
   - question: "What is the best expense report software?"
     answer: "There is no single best expense report software: it depends on company size and on whether payment cards are needed. On the verifiable criteria used here, N2F comes first, with prices published from 1 user (5.1 euros excluding VAT per month, billed annually), a free trial and ISO 27001 certification. It is followed by Rydoo (8 euros per user per month, billed annually), Pleo (8 to 18 euros), Lucca (5.81 euros excluding VAT per claimant, more than 100 employees), PayFit (3 euro option per employee), Eurécia, Spendesk, Mooncard, Expensya and Jenji. Checked on 16 November 2026."
   - question: "How much does expense report software cost?"
-    answer: "On 16 November 2026, published prices ranged from 5.1 euros excluding VAT per month for one user at N2F (annual plan) to 18 euros per user per month at Pleo (Optimise plan). Rydoo showed 8 euros, Lucca 5.81 euros excluding VAT per claimant for companies with more than 100 employees, and PayFit a 3 euro option per employee for its clients. Spendesk, Mooncard, Expensya and Jenji work on a quote basis."
+    answer: "On 16 November 2026, published prices ranged from 5.1 euros excluding VAT per month for one user at N2F (annual plan) to 18 euros per user per month at Pleo (Optimise plan). Rydoo showed 8 euros, Lucca 5.81 euros excluding VAT per claimant for companies with more than 100 employees, and PayFit a 3 euro option per employee for its clients. Eurécia's module costs 5.50 euros excluding VAT per user per month in its simulator (checked on 30 December 2026). Spendesk, Mooncard, Expensya and Jenji work on a quote basis."
   - question: "Which business expenses are exempt from social security contributions in France?"
     answer: "According to Urssaf, expenses reimbursed at actual cost are excluded from the contribution base if the employer proves the employee had to incur them and produces the receipts. Flat-rate allowances are exempt within limits set each year: in 2026, 21.40 euros per meal for an employee on a business trip who has to eat in a restaurant, or 2.70 euros per day of remote work up to 59.40 euros per month."
   - question: "Does expense report software work with payroll?"
@@ -25,11 +25,11 @@ faq:
 > 1. This comparison ranks 10 **expense report software** tools on verifiable criteria checked on 16 November 2026: N2F, Rydoo, Pleo, Lucca, PayFit, Eurécia, Spendesk, Mooncard, Expensya and Jenji.
 > 2. N2F comes first: prices published from 1 user (€5.1 excl. VAT per month, billed annually; €6.9 excl. VAT per user for 2 to 5 users), a free trial and ISO 27001 certification.
 > 3. Rydoo (€8 per user per month billed annually, from 5 users), Pleo (€8, €14 or €18) and Lucca (€5.81 excl. VAT per claimant, more than 100 employees) also publish their prices. PayFit offers expense reports as a €3 option per employee.
-> 4. Eurécia includes expense reports in its HRIS. Spendesk, Mooncard, Expensya and Jenji work on a quote basis.
+> 4. Eurécia includes expense reports in its HRIS, with a module at €5.50 excl. VAT per user per month in its simulator. Spendesk, Mooncard, Expensya and Jenji work on a quote basis.
 
 ## Comparison table of the best expense report software
 
-The information below was taken on 16 November 2026 from the vendors' public pages. "Not found" means the information did not appear on the pages consulted. When a page does not say whether a price excludes VAT, it is reproduced as shown. Prices are those shown on the vendors' French websites.
+The information below was taken on 16 November 2026 from the vendors' public pages. "Not found" means the information did not appear on the pages consulted. When a page does not say whether a price excludes VAT, it is reproduced as shown. Prices are those shown on the vendors' French websites. The Eurécia price was checked on 30 December 2026.
 
 | Rank | Software | Published price | Trial or commitment | Key point |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ The information below was taken on 16 November 2026 from the vendors' public pag
 | 3 | Pleo | €8, €14 or €18 per user per month | Free trial | Payment cards, reimbursements from the Build plan |
 | 4 | Lucca | €5.81 excl. VAT per claimant per month (more than 100 employees) | No minimum term | Module of an HRIS, payment methods at no extra cost |
 | 5 | PayFit | €3 option per employee per month | Plans with no commitment | Reserved for PayFit payroll clients |
-| 6 | Eurécia | HRIS module, Business plan from €4.20 excl. VAT per employee (all modules) | 30-day free trial | Meal voucher count, mileage scale |
+| 6 | Eurécia | €5.50 excl. VAT per user per month (Expense reports module, simulator for 10 users) | 30-day free trial | Meal voucher count, mileage scale |
 | 7 | Spendesk | On quote (fixed subscription and per-transaction fees) | Not found | Unlimited users, free cards |
 | 8 | Mooncard | On quote, €10 issuing fee per card | Not found | Configurable cards, expense reports as an option |
 | 9 | Expensya | On quote (Premium plan) | Not found | Per diems, legal archiving |
@@ -105,7 +105,7 @@ PayFit offers expense reports as an option, at €3 per employee per month. Acco
 
 ### Eurécia: the expense reports module of its HRIS
 
-Eurécia includes expense reports in its HRIS. Its dedicated page announces automatic receipt reading, mileage scales based on the Urssaf scale or customised, caps by type of expense, automatic meal voucher counts and exports to the main accounting software. The price of the module alone is not shown outside the simulator: the Business plan starts at €4.20 excl. VAT per employee per month, all modules combined. Details are in the [Eurécia review]({{< relref "eurecia-review.md" >}}).
+Eurécia includes expense reports in its HRIS. Its dedicated page announces automatic receipt reading, mileage scales based on the Urssaf scale or customised, caps by type of expense, automatic meal voucher counts and exports to the main accounting software. In the pricing page simulator, the Expense reports module costs €5.50 excl. VAT per user per month for 10 users, and can be selected on its own. The Business plan's entry price, €4.20 excl. VAT per employee per month, corresponds to the HR portal, a different module (checked on 30 December 2026). Details are in the [Eurécia review]({{< relref "eurecia-review.md" >}}).
 
 ## Spendesk, Mooncard, Expensya and Jenji: quote-based offers
 
@@ -148,7 +148,7 @@ For a company looking first for a complete HR platform, the comparison of the [b
 
 ## Limits of this comparison
 
-- No software was tested: the information is what vendors published on 16 November 2026.
+- No software was tested: the information is what vendors published on 16 November 2026, except the Eurécia price, checked on 30 December 2026.
 - Prices cannot be compared directly: per user, per claimant, per transaction or flat rate depending on the vendor.
 - Rydoo and Pleo do not say on their page whether their prices exclude VAT.
 - The vendors' full contractual terms were not consulted.
@@ -165,7 +165,7 @@ There is no single best expense report software: it depends on company size and 
 <details>
 <summary>How much does expense report software cost?</summary>
 
-On 16 November 2026, published prices ranged from 5.1 euros excluding VAT per month for one user at N2F (annual plan) to 18 euros per user per month at Pleo (Optimise plan). Rydoo showed 8 euros, Lucca 5.81 euros excluding VAT per claimant for companies with more than 100 employees, and PayFit a 3 euro option per employee for its clients. Spendesk, Mooncard, Expensya and Jenji work on a quote basis.
+On 16 November 2026, published prices ranged from 5.1 euros excluding VAT per month for one user at N2F (annual plan) to 18 euros per user per month at Pleo (Optimise plan). Rydoo showed 8 euros, Lucca 5.81 euros excluding VAT per claimant for companies with more than 100 employees, and PayFit a 3 euro option per employee for its clients. Eurécia's module costs 5.50 euros excluding VAT per user per month in its simulator (checked on 30 December 2026). Spendesk, Mooncard, Expensya and Jenji work on a quote basis.
 
 </details>
 
@@ -190,7 +190,7 @@ Several vendors provide for it. PayFit links expense reports to its payslips, Je
 - Pleo, [Tarifs](https://www.pleo.io/fr/pricing) (pricing), page consulted on 16 November 2026.
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/) (pricing), page consulted on 16 November 2026.
 - PayFit, [Nos offres](https://payfit.com/fr/nos-offres/) (plans), page consulted on 16 November 2026.
-- Eurécia, [Logiciel de notes de frais](https://www.eurecia.com/logiciel-notes-de-frais) (expense reports) and [Tarifs](https://www.eurecia.com/tarifs) (pricing), pages consulted on 16 November 2026.
+- Eurécia, [Logiciel de notes de frais](https://www.eurecia.com/logiciel-notes-de-frais) (expense reports) and [Tarifs](https://www.eurecia.com/tarifs) (pricing), pages consulted on 16 November 2026, module price checked on 30 December 2026.
 - Spendesk, [Tarifs](https://www.spendesk.com/fr/pricing/) (pricing), page consulted on 16 November 2026.
 - Mooncard, [Tarifs](https://www.mooncard.co/fr/tarifs) (pricing), page consulted on 16 November 2026.
 - Expensya, [Tarifs](https://www.expensya.com/fr/tarifs/) (pricing), page consulted on 16 November 2026.

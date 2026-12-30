@@ -2,7 +2,7 @@
 title: "What is the best staff scheduling software?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Best staff scheduling software in France: Combo, Skello, Planday, Kelio, Eurécia and Factorial compared on prices, legal alerts and trials."
 categories: ["Comparisons"]
 tags: ["staff scheduling software", "employee scheduling", "Combo", "Skello", "Planday", "time management"]
@@ -14,7 +14,7 @@ faq:
   - question: "What is the best staff scheduling software?"
     answer: "There is no single best staff scheduling software: it depends on the number of sites, employees and rules to follow. On the verifiable criteria used here, Combo comes first, with a price published per site (68 euros per month for the Time plan), a plan announced with no commitment and alerts linked to the collective agreement. It is followed by Skello (scheduling from 79 euros per month), Planday (2.99 euros per user per month), Kelio, Eurécia and Factorial. Checked on 16 November 2026."
   - question: "How much does staff scheduling software cost?"
-    answer: "On 16 November 2026, Combo showed 68 euros per site per month (Time plan), Skello 79 or 109 euros per month for its scheduling plans, Planday 2.99 euros per user per month (5 users minimum) and Kelio 5.75 euros excluding VAT per employee per month for 50 employees with advanced scheduling. Eurécia and Factorial include scheduling in an HRIS billed per employee."
+    answer: "On 16 November 2026, Combo showed 68 euros per site per month (Time plan), Skello 79 or 109 euros per month for its scheduling plans, Planday 2.99 euros per user per month (5 users minimum) and Kelio 5.75 euros excluding VAT per employee per month for 50 employees with advanced scheduling. Eurécia shows 3.50 euros excluding VAT per user per month for its Scheduling module in its simulator (checked on 30 December 2026). Factorial includes scheduling in its HRIS."
   - question: "Does scheduling software check compliance with French labour law?"
     answer: "Several vendors say so. Combo and Skello show alerts linked to the collective agreement, Eurécia real-time alerts on legal rules, Planday compliance warnings on working time and Kelio takes legal constraints into account. These alerts help respect maximum working hours, such as 10 hours per day and 48 hours in a single week in the general case."
   - question: "Can scheduling software be tested for free?"
@@ -25,11 +25,11 @@ faq:
 > 1. This comparison ranks 6 **staff scheduling software** tools on verifiable criteria checked on 16 November 2026: Combo, Skello, Planday, Kelio, Eurécia and Factorial.
 > 2. Combo comes first: €68 per site per month for the Time plan, a plan announced with no commitment and alerts linked to the collective agreement.
 > 3. Skello (scheduling from €79 per month, 14-day trial) and Planday (€2.99 per user per month, 30-day trial) follow. Kelio offers advanced scheduling from €5.75 excl. VAT per employee for 50 employees, with a 3-year commitment.
-> 4. Eurécia and Factorial include scheduling in their HRIS. Factorial shows two different entry prices on its pricing page.
+> 4. Eurécia and Factorial include scheduling in their HRIS. Eurécia's module costs €3.50 excl. VAT per user per month in its simulator. Factorial shows two different entry prices on its pricing page.
 
 ## Comparison table of the best staff scheduling software
 
-The information below was taken on 16 November 2026 from the vendors' public pages, unless stated otherwise. "Not found" means the information did not appear on the pages consulted. When a page does not say whether a price excludes VAT, it is reproduced as shown. Prices are those shown on the vendors' French websites.
+The information below was taken on 16 November 2026 from the vendors' public pages, unless stated otherwise. "Not found" means the information did not appear on the pages consulted. When a page does not say whether a price excludes VAT, it is reproduced as shown. Prices are those shown on the vendors' French websites. The Eurécia price was checked on 30 December 2026.
 
 | Rank | Software | Published price | Trial or commitment | Rule checks | Key point |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ The information below was taken on 16 November 2026 from the vendors' public pag
 | 2 | Skello | €79 per month (Planning Standard), €109 (Planning Max) | 14-day trial, 10% off with an annual commitment | Alerts based on the collective agreement | Automatic scheduling in the Max plan |
 | 3 | Planday | €2.99 per user per month (5 minimum) | 30 free days, cancel at any time | Working time compliance warnings | Price per user, international vendor |
 | 4 | Kelio | €5.75 excl. VAT per employee per month (50 employees, advanced scheduling) | 3-year initial commitment (checked on 9 November 2026) | Legal constraints taken into account | Shift work, automatic schedules |
-| 5 | Eurécia | HRIS module, Business plan from €4.20 excl. VAT per employee (all modules) | 30-day free trial | Real-time alerts on legal rules | Synchronised with absences and training |
+| 5 | Eurécia | €3.50 excl. VAT per user per month (Scheduling module, simulator for 10 users) | 30-day free trial | Real-time alerts on legal rules | Synchronised with absences and training |
 | 6 | Factorial | €2.9 per user in the text, €6.5 in the page title | Free trial | Not found | Unlimited schedules, inconsistent entry price |
 
 This comparison is not based on testing the software. Parole de RH has not used any of these tools and has no commercial relationship with any of the vendors compared. The ranking is based on what each vendor publishes.
@@ -101,7 +101,7 @@ Kelio includes scheduling in its time management. According to its dedicated pag
 
 ### Eurécia: the scheduling module of its HRIS
 
-Eurécia offers a scheduling module in its HRIS. Its page announces real-time alerts when a legal rule is not respected, automatic synchronisation of absences, training, part-time work and public holidays, calculation of overtime and time off in lieu, and schedule access on mobile. The price of the module alone is not shown outside the simulator: the Business plan starts at €4.20 excl. VAT per employee per month, all modules combined. Details are in the [Eurécia review]({{< relref "eurecia-review.md" >}}).
+Eurécia offers a scheduling module in its HRIS. Its page announces real-time alerts when a legal rule is not respected, automatic synchronisation of absences, training, part-time work and public holidays, calculation of overtime and time off in lieu, and schedule access on mobile. In the pricing page simulator, the Scheduling module costs €3.50 excl. VAT per user per month for 10 users, and can be selected on its own. The Business plan's entry price, €4.20 excl. VAT per employee per month, corresponds to the HR portal, a different module (checked on 30 December 2026). Details are in the [Eurécia review]({{< relref "eurecia-review.md" >}}).
 
 ### Factorial: unlimited schedules, a price to check
 
@@ -133,7 +133,7 @@ Hours scheduled beyond the legal working week give rise to a pay increase, under
 ## Limits of this comparison
 
 - No software was tested: the information is what vendors published.
-- Prices cannot be compared directly: per site (Combo), per active user tier and per site (Skello), per user (Planday, Factorial) or per employee (Kelio).
+- Prices cannot be compared directly: per site (Combo), per active user tier and per site (Skello), per user (Planday, Eurécia, Factorial) or per employee (Kelio).
 - Skello and Planday do not say on their pricing page whether their prices exclude VAT. For Skello, the terms and conditions state that prices exclude VAT.
 - Shiftbase, another scheduling tool, had no pricing page available in French on 16 November 2026 and was not included.
 
@@ -149,7 +149,7 @@ There is no single best staff scheduling software: it depends on the number of s
 <details>
 <summary>How much does staff scheduling software cost?</summary>
 
-On 16 November 2026, Combo showed 68 euros per site per month (Time plan), Skello 79 or 109 euros per month for its scheduling plans, Planday 2.99 euros per user per month (5 users minimum) and Kelio 5.75 euros excluding VAT per employee per month for 50 employees with advanced scheduling. Eurécia and Factorial include scheduling in an HRIS billed per employee.
+On 16 November 2026, Combo showed 68 euros per site per month (Time plan), Skello 79 or 109 euros per month for its scheduling plans, Planday 2.99 euros per user per month (5 users minimum) and Kelio 5.75 euros excluding VAT per employee per month for 50 employees with advanced scheduling. Eurécia shows 3.50 euros excluding VAT per user per month for its Scheduling module in its simulator (checked on 30 December 2026). Factorial includes scheduling in its HRIS.
 
 </details>
 
@@ -176,6 +176,6 @@ Yes, with several vendors. On 16 November 2026, Planday offered 30 free days wit
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales) (terms and conditions, in French), version of 1 December 2025, consulted on 23 November 2026.
 - Planday, [Tarifs et formules](https://www.planday.com/fr/tarifs) (pricing), page consulted on 16 November 2026.
 - Kelio, [Planning](https://www.kelio.com/fr/fonctionnalites/gestion-des-temps-gta/planning.html) (scheduling, consulted on 16 November 2026) and [Tarifs](https://www.kelio.com/fr/tarifs.html) (pricing, consulted on 9 November 2026).
-- Eurécia, [Logiciel de planning](https://www.eurecia.com/logiciel-planning) (scheduling) and [Tarifs](https://www.eurecia.com/tarifs) (pricing), pages consulted on 16 November 2026.
+- Eurécia, [Logiciel de planning](https://www.eurecia.com/logiciel-planning) (scheduling) and [Tarifs](https://www.eurecia.com/tarifs) (pricing), pages consulted on 16 November 2026, module price checked on 30 December 2026.
 - Factorial, [Logiciel de planning](https://factorial.fr/logiciel-planning) (scheduling) and [Tarifs](https://factorial.fr/tarifs) (pricing), pages consulted on 16 November 2026.
 - Service-Public, [Durée du travail d'un salarié du secteur privé à temps plein âgé d'au moins 18 ans](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911) (working time), guide checked on 25 September 2025, consulted on 16 November 2026.

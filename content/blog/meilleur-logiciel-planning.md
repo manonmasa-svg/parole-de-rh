@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de planning du personnel ?"
 translationKey: "article-meilleur-logiciel-planning"
 date: 2026-11-19T10:00:00+01:00
-lastmod: 2026-12-23T23:02:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Meilleur logiciel de planning : Combo, Skello, Planday, Kelio, Eurécia et Factorial comparés sur leurs prix, alertes légales et essais."
 categories: ["Comparatifs"]
 tags: ["logiciel de planning", "planning du personnel", "Combo", "Skello", "Planday", "gestion des temps"]
@@ -14,7 +14,7 @@ faq:
   - question: "Quel est le meilleur logiciel de planning du personnel ?"
     answer: "Il n'existe pas de meilleur logiciel de planning dans l'absolu : tout dépend du nombre d'établissements, de salariés et des règles à respecter. Sur les critères vérifiables retenus ici, Combo arrive en tête, avec un prix publié par établissement (68 euros par mois pour l'offre Time), une offre annoncée sans engagement et des alertes liées à la convention collective. Suivent Skello (planning dès 79 euros par mois), Planday (2,99 euros par utilisateur et par mois), Kelio, Eurécia et Factorial. Relevé du 16 novembre 2026."
   - question: "Combien coûte un logiciel de planning ?"
-    answer: "Le 16 novembre 2026, Combo affichait 68 euros par établissement et par mois (offre Time), Skello 79 ou 109 euros par mois pour ses offres de planning, Planday 2,99 euros par utilisateur et par mois (5 utilisateurs minimum) et Kelio 5,75 euros hors taxes par salarié et par mois pour 50 salariés avec la planification avancée. Eurécia et Factorial intègrent le planning à un SIRH facturé par collaborateur."
+    answer: "Le 16 novembre 2026, Combo affichait 68 euros par établissement et par mois (offre Time), Skello 79 ou 109 euros par mois pour ses offres de planning, Planday 2,99 euros par utilisateur et par mois (5 utilisateurs minimum) et Kelio 5,75 euros hors taxes par salarié et par mois pour 50 salariés avec la planification avancée. Eurécia affiche 3,50 euros hors taxes par utilisateur et par mois pour son module Planning dans son simulateur (relevé du 30 décembre 2026). Factorial intègre le planning à son SIRH."
   - question: "Un logiciel de planning vérifie-t-il le respect du droit du travail ?"
     answer: "Plusieurs éditeurs l'annoncent. Combo et Skello affichent des alertes liées à la convention collective, Eurécia des alertes en temps réel sur les règles légales, Planday des avertissements de conformité sur le temps de travail et Kelio la prise en compte des contraintes légales. Ces alertes aident à respecter les durées maximales, comme 10 heures par jour et 48 heures sur une semaine dans le cas général."
   - question: "Peut-on tester un logiciel de planning gratuitement ?"
@@ -25,11 +25,11 @@ faq:
 > 1. Ce comparatif classe 6 **logiciels de planning** du personnel sur des critères vérifiables relevés le 16 novembre 2026 : Combo, Skello, Planday, Kelio, Eurécia et Factorial.
 > 2. Combo arrive en tête : 68 € par établissement et par mois pour l'offre Time, une offre annoncée sans engagement et des alertes liées à la convention collective.
 > 3. Skello (planning dès 79 € par mois, 14 jours d'essai) et Planday (2,99 € par utilisateur et par mois, 30 jours d'essai) suivent. Kelio propose la planification avancée dès 5,75 € HT par salarié pour 50 salariés, avec un engagement de 3 ans.
-> 4. Eurécia et Factorial intègrent le planning à leur SIRH. Factorial affiche deux prix d'entrée différents sur sa page de tarifs.
+> 4. Eurécia et Factorial intègrent le planning à leur SIRH. Le module d'Eurécia coûte 3,50 € HT par utilisateur et par mois dans son simulateur. Factorial affiche deux prix d'entrée différents sur sa page de tarifs.
 
 ## Tableau comparatif des meilleurs logiciels de planning
 
-Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les pages publiques des éditeurs, sauf mention contraire. La mention « non relevé » signale une information absente des pages consultées. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
+Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les pages publiques des éditeurs, sauf mention contraire. La mention « non relevé » signale une information absente des pages consultées. Quand une page ne précise pas si un prix est hors taxes, il est reproduit tel quel. Le prix d'Eurécia a été relevé le 30 décembre 2026.
 
 | Rang | Logiciel | Prix publié | Essai ou engagement | Contrôle des règles | À retenir |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Les informations ci-dessous ont été relevées le 16 novembre 2026 sur les page
 | 2 | Skello | 79 € par mois (Planning Standard), 109 € (Planning Max) | Essai de 14 jours, 10 % de remise en engagement annuel | Alertes selon la convention collective | Planification automatique dans l'offre Max |
 | 3 | Planday | 2,99 € par utilisateur et par mois (5 minimum) | 30 jours gratuits, annulable à tout moment | Avertissements de conformité sur le temps de travail | Prix par utilisateur, éditeur international |
 | 4 | Kelio | 5,75 € HT par salarié et par mois (50 salariés, planification avancée) | Engagement initial de 3 ans (relevé du 9 novembre 2026) | Contraintes légales prises en compte | Travail posté, plannings automatiques |
-| 5 | Eurécia | Module du SIRH, offre Business dès 4,20 € HT par collaborateur (tous modules) | Essai gratuit de 30 jours | Alertes en temps réel sur les règles légales | Synchronisation avec absences et formations |
+| 5 | Eurécia | 3,50 € HT par utilisateur et par mois (module Planning, simulateur pour 10 utilisateurs) | Essai gratuit de 30 jours | Alertes en temps réel sur les règles légales | Synchronisation avec absences et formations |
 | 6 | Factorial | 2,9 € par utilisateur dans le texte, 6,5 € dans le titre de la page | Essai gratuit | Non relevé | Plannings illimités, prix d'entrée incohérent |
 
 Ce comparatif ne repose pas sur un test des logiciels. Parole de RH n'a utilisé aucun de ces outils et n'a de lien commercial avec aucun des éditeurs comparés. Le classement s'appuie sur ce que chaque éditeur publie.
@@ -101,7 +101,7 @@ Kelio intègre le planning à sa gestion des temps. Selon sa page dédiée, l'ou
 
 ### Eurécia : le module Planning de son SIRH
 
-Eurécia propose un module Planning dans son SIRH. Sa page annonce des alertes en temps réel quand une règle légale n'est pas respectée, la synchronisation automatique des absences, formations, temps partiels et jours fériés, le calcul des heures supplémentaires et des récupérations, et la consultation du planning sur mobile. Le prix du module seul n'est pas affiché en dehors du simulateur : l'offre Business démarre à 4,20 € HT par collaborateur et par mois, tous modules confondus. Le détail figure dans l'[avis sur Eurécia]({{< relref "avis-eurecia.md" >}}).
+Eurécia propose un module Planning dans son SIRH. Sa page annonce des alertes en temps réel quand une règle légale n'est pas respectée, la synchronisation automatique des absences, formations, temps partiels et jours fériés, le calcul des heures supplémentaires et des récupérations, et la consultation du planning sur mobile. Dans le simulateur de la page de tarifs, le module Planning coûte 3,50 € HT par utilisateur et par mois pour 10 utilisateurs, et peut être sélectionné seul. Le prix d'appel de l'offre Business, 4,20 € HT par collaborateur et par mois, correspond au portail RH, un autre module (relevé du 30 décembre 2026). Le détail figure dans l'[avis sur Eurécia]({{< relref "avis-eurecia.md" >}}).
 
 ### Factorial : des plannings illimités, un prix à vérifier
 
@@ -133,7 +133,7 @@ Les heures planifiées au-delà de la durée légale ouvrent droit à majoration
 ## Les limites de ce comparatif
 
 - Aucun logiciel n'a été testé : les informations sont celles publiées par les éditeurs.
-- Les prix ne se comparent pas directement : par établissement (Combo), par tranche d'utilisateurs actifs et par établissement (Skello), par utilisateur (Planday, Factorial) ou par salarié (Kelio).
+- Les prix ne se comparent pas directement : par établissement (Combo), par tranche d'utilisateurs actifs et par établissement (Skello), par utilisateur (Planday, Eurécia, Factorial) ou par salarié (Kelio).
 - Skello et Planday ne précisent pas sur leur page de tarifs si leurs prix sont hors taxes. Pour Skello, les conditions générales indiquent des prix hors TVA.
 - Shiftbase, autre logiciel de planning, n'avait pas de page de tarifs consultable en français le 16 novembre 2026 et n'a pas été retenu.
 
@@ -149,7 +149,7 @@ Il n'existe pas de meilleur logiciel de planning dans l'absolu : tout dépend du
 <details>
 <summary>Combien coûte un logiciel de planning ?</summary>
 
-Le 16 novembre 2026, Combo affichait 68 euros par établissement et par mois (offre Time), Skello 79 ou 109 euros par mois pour ses offres de planning, Planday 2,99 euros par utilisateur et par mois (5 utilisateurs minimum) et Kelio 5,75 euros hors taxes par salarié et par mois pour 50 salariés avec la planification avancée. Eurécia et Factorial intègrent le planning à un SIRH facturé par collaborateur.
+Le 16 novembre 2026, Combo affichait 68 euros par établissement et par mois (offre Time), Skello 79 ou 109 euros par mois pour ses offres de planning, Planday 2,99 euros par utilisateur et par mois (5 utilisateurs minimum) et Kelio 5,75 euros hors taxes par salarié et par mois pour 50 salariés avec la planification avancée. Eurécia affiche 3,50 euros hors taxes par utilisateur et par mois pour son module Planning dans son simulateur (relevé du 30 décembre 2026). Factorial intègre le planning à son SIRH.
 
 </details>
 
@@ -176,6 +176,6 @@ Oui, chez plusieurs éditeurs. Le 16 novembre 2026, Planday proposait 30 jours g
 - Skello, [Conditions Générales de Services](https://www.skello.io/landing/conditions-generales), version du 1er décembre 2025, consultées le 23 novembre 2026.
 - Planday, [Tarifs et formules](https://www.planday.com/fr/tarifs), page consultée le 16 novembre 2026.
 - Kelio, [Planning](https://www.kelio.com/fr/fonctionnalites/gestion-des-temps-gta/planning.html) (consultée le 16 novembre 2026) et [Tarifs](https://www.kelio.com/fr/tarifs.html) (consultée le 9 novembre 2026).
-- Eurécia, [Logiciel de planning](https://www.eurecia.com/logiciel-planning) et [Tarifs](https://www.eurecia.com/tarifs), pages consultées le 16 novembre 2026.
+- Eurécia, [Logiciel de planning](https://www.eurecia.com/logiciel-planning) et [Tarifs](https://www.eurecia.com/tarifs), pages consultées le 16 novembre 2026, prix du module relevé le 30 décembre 2026.
 - Factorial, [Logiciel de planning](https://factorial.fr/logiciel-planning) et [Tarifs](https://factorial.fr/tarifs), pages consultées le 16 novembre 2026.
 - Service-Public, [Durée du travail d'un salarié du secteur privé à temps plein âgé d'au moins 18 ans](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), fiche vérifiée le 25 septembre 2025, consultée le 16 novembre 2026.

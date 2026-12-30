@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de formation ?"
 translationKey: "article-meilleur-logiciel-formation"
 date: 2026-11-27T08:00:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T18:00:00+01:00
 description: "Meilleur logiciel de formation : 10 LMS et outils de gestion comparés sur leurs prix publiés, essais, engagements et sécurité."
 categories: ["Comparatifs"]
 tags: ["logiciel de formation", "LMS", "e-learning", "plan de développement des compétences", "comparatif"]
@@ -12,7 +12,7 @@ imageAlt: "Participants attentifs assis en salle pendant une séance de formatio
 imageCredit: "Photo : Mushvig Niftaliyev sur Unsplash"
 faq:
   - question: "Quel est le meilleur logiciel de formation ?"
-    answer: "Il n'existe pas de meilleur logiciel de formation dans l'absolu. Sur les critères vérifiables relevés le 24 novembre 2026, 360Learning arrive en tête (8 euros par utilisateur et par mois jusqu'à 100 utilisateurs, sans engagement, 30 jours d'essai). Suivent iSpring LMS (de 6,61 à 3,78 euros par utilisateur actif et par mois en annuel), TalentLMS (gratuit jusqu'à 5 utilisateurs, puis à partir de 119 dollars par mois), Moodle (logiciel open source), Lucca (module Formation à 3,21 euros HT par collaborateur) et Eurécia (module de son SIRH). Didask affiche un tarif à partir de 10 000 euros par an, tandis que Rise Up, Docebo et Teach Up fonctionnent sur devis."
+    answer: "Il n'existe pas de meilleur logiciel de formation dans l'absolu. Sur les critères vérifiables relevés le 24 novembre 2026, 360Learning arrive en tête (8 euros par utilisateur et par mois jusqu'à 100 utilisateurs, sans engagement, 30 jours d'essai). Suivent iSpring LMS (de 6,61 à 3,78 euros par utilisateur actif et par mois en annuel), TalentLMS (gratuit jusqu'à 5 utilisateurs, puis à partir de 119 dollars par mois), Moodle (logiciel open source), Lucca (module Formation à 3,21 euros HT par collaborateur) et Eurécia (module Formation à 1,50 ou 2,50 euros HT par utilisateur dans son simulateur). Didask affiche un tarif à partir de 10 000 euros par an, tandis que Rise Up, Docebo et Teach Up fonctionnent sur devis."
   - question: "Quelle différence entre un LMS et un logiciel de gestion de la formation ?"
     answer: "Un LMS (learning management system) sert à créer, diffuser et suivre des formations en ligne : modules d'e-learning, parcours, quiz, classes virtuelles. Un logiciel de gestion de la formation sert à piloter le plan de formation : catalogue, demandes des salariés, validation par les managers, sessions et budget. Dans ce comparatif, 360Learning, iSpring LMS, TalentLMS, Moodle, Didask, Rise Up, Docebo et Teach Up relèvent de la première famille, les modules Formation de Lucca et d'Eurécia de la seconde."
   - question: "Combien coûte un LMS ?"
@@ -25,11 +25,11 @@ faq:
 > 1. Ce comparatif classe 10 **logiciels de formation** sur des critères vérifiables relevés le 24 novembre 2026 : 360Learning, iSpring LMS, TalentLMS, Moodle, Lucca, Eurécia, Didask, Rise Up, Docebo et Teach Up.
 > 2. 360Learning arrive en tête : 8 € par utilisateur et par mois jusqu'à 100 utilisateurs, offre mensuelle sans engagement annuel, 30 jours d'essai et certifications ISO 27001 et SOC 2 annoncées.
 > 3. iSpring LMS (6,61 € à 3,78 € par utilisateur actif et par mois en annuel) et TalentLMS (gratuit jusqu'à 5 utilisateurs, puis dès 119 $ par mois) publient aussi leurs grilles. Moodle est un logiciel open source à installer sur son serveur.
-> 4. Lucca (3,21 € HT par collaborateur) et Eurécia gèrent le plan de formation plutôt que l'e-learning. Didask affiche « à partir de 10 000 €/an », Rise Up, Docebo et Teach Up fonctionnent sur devis.
+> 4. Lucca (3,21 € HT par collaborateur) et Eurécia (1,50 ou 2,50 € HT par utilisateur) gèrent le plan de formation plutôt que l'e-learning. Didask affiche « à partir de 10 000 €/an », Rise Up, Docebo et Teach Up fonctionnent sur devis.
 
 ## Tableau comparatif des meilleurs logiciels de formation
 
-Les informations ci-dessous ont été relevées le 24 novembre 2026 sur les pages publiques des éditeurs. La mention « non relevé » signale une information absente des pages consultées. Quand la page ne précise pas si un prix est hors taxes, il est reproduit tel quel.
+Les informations ci-dessous ont été relevées le 24 novembre 2026 sur les pages publiques des éditeurs. La mention « non relevé » signale une information absente des pages consultées. Quand la page ne précise pas si un prix est hors taxes, il est reproduit tel quel. Le prix d'Eurécia a été relevé le 30 décembre 2026.
 
 | Rang | Logiciel | Type | Prix publié | Essai ou engagement | À retenir |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Les informations ci-dessous ont été relevées le 24 novembre 2026 sur les page
 | 3 | TalentLMS | LMS | Gratuit jusqu'à 5 utilisateurs, puis 119 $, 229 $ ou 449 $ par mois (annuel) | Offre gratuite sans carte bancaire | Prix en dollars, 20 % de remise en annuel |
 | 4 | Moodle | LMS open source | Logiciel à installer sur son serveur, prix de MoodleCloud non relevé | MoodleCloud : 28 jours d'essai sans carte bancaire | Code ouvert, nécessite un hébergement |
 | 5 | Lucca | Gestion de la formation | 3,21 € HT par collaborateur et par mois (plus de 100 collaborateurs) | Non relevé | Catalogue, demandes, sessions, budget |
-| 6 | Eurécia | Gestion de la formation | Module du SIRH, offre Business dès 4,20 € HT par collaborateur (tous modules) | Essai gratuit de 30 jours sans engagement | Plan de formation et catalogue |
+| 6 | Eurécia | Gestion de la formation | 1,50 € (Light) ou 2,50 € HT (Pro) par utilisateur et par mois, simulateur pour 10 utilisateurs | Essai gratuit de 30 jours sans engagement | Plan de formation et catalogue |
 | 7 | Didask | LMS | À partir de 10 000 € par an | Non relevé | Pas de frais d'installation annoncés |
 | 8 | Rise Up | LMS | Sur devis | Non relevé | ISO 27001, hébergement en Europe annoncés |
 | 9 | Docebo | LMS | Sur devis | Contrat d'un an minimum | La plupart des clients signent pour 3 à 5 ans |
@@ -131,7 +131,7 @@ Le module communique avec Lucca Performance : les souhaits de formation exprimé
 
 ### Eurécia : un module de la plateforme RH
 
-Eurécia propose un module de gestion de la formation dans son SIRH : création du plan de formation, calcul des coûts, suivi du budget, catalogue et collecte des certifications. Son offre Business, pour 11 à 500 collaborateurs, est affichée à partir de 4,20 € HT par collaborateur et par mois pour l'ensemble des modules, avec un tarif dégressif. L'essai gratuit de 30 jours est présenté comme sans engagement.
+Eurécia propose un module de gestion de la formation dans son SIRH : création du plan de formation, calcul des coûts, suivi du budget, catalogue et collecte des certifications. Son offre Business, pour 11 à 500 collaborateurs, est affichée à partir de 4,20 € HT par collaborateur et par mois, avec un tarif dégressif. Ce montant correspond au portail RH seul : dans le simulateur de la page de tarifs, chaque module a son prix. Le module Formation y coûte 1,50 € HT par utilisateur et par mois en offre Light et 2,50 € HT en offre Pro, pour 10 utilisateurs, et peut être sélectionné sans le portail RH (relevé du 30 décembre 2026). L'essai gratuit de 30 jours est présenté comme sans engagement.
 
 ## Didask, Rise Up, Docebo et Teach Up : des offres sur devis
 
@@ -180,7 +180,7 @@ Pour une entreprise qui cherche un outil RH plus large, le comparatif du [meille
 <details>
 <summary>Quel est le meilleur logiciel de formation ?</summary>
 
-Il n'existe pas de meilleur logiciel de formation dans l'absolu. Sur les critères vérifiables relevés le 24 novembre 2026, 360Learning arrive en tête (8 euros par utilisateur et par mois jusqu'à 100 utilisateurs, sans engagement, 30 jours d'essai). Suivent iSpring LMS (de 6,61 à 3,78 euros par utilisateur actif et par mois en annuel), TalentLMS (gratuit jusqu'à 5 utilisateurs, puis à partir de 119 dollars par mois), Moodle (logiciel open source), Lucca (module Formation à 3,21 euros HT par collaborateur) et Eurécia (module de son SIRH). Didask affiche un tarif à partir de 10 000 euros par an, tandis que Rise Up, Docebo et Teach Up fonctionnent sur devis.
+Il n'existe pas de meilleur logiciel de formation dans l'absolu. Sur les critères vérifiables relevés le 24 novembre 2026, 360Learning arrive en tête (8 euros par utilisateur et par mois jusqu'à 100 utilisateurs, sans engagement, 30 jours d'essai). Suivent iSpring LMS (de 6,61 à 3,78 euros par utilisateur actif et par mois en annuel), TalentLMS (gratuit jusqu'à 5 utilisateurs, puis à partir de 119 dollars par mois), Moodle (logiciel open source), Lucca (module Formation à 3,21 euros HT par collaborateur) et Eurécia (module Formation à 1,50 ou 2,50 euros HT par utilisateur dans son simulateur). Didask affiche un tarif à partir de 10 000 euros par an, tandis que Rise Up, Docebo et Teach Up fonctionnent sur devis.
 
 </details>
 
@@ -213,7 +213,7 @@ Selon Service-Public, seules les formations non obligatoires du plan de dévelop
 - Moodle, [Moodle downloads](https://download.moodle.org/), page consultée le 24 novembre 2026.
 - Lucca, [Combien coûte un SIRH ? Tarifs des solutions et logiciels rh Lucca](https://www.lucca.fr/tarifs), page consultée le 24 novembre 2026.
 - Lucca, [Formation](https://www.lucca.fr/gestion-rh/formation), page consultée le 24 novembre 2026.
-- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs), page consultée le 24 novembre 2026.
+- Eurécia, [Offres & Tarifs logiciel RH](https://www.eurecia.com/tarifs), page consultée les 24 novembre et 30 décembre 2026 (prix du module).
 - Eurécia, [Logiciel de Gestion de Formation, Construisez un plan de formation efficace](https://www.eurecia.com/logiciel-formations), page consultée le 24 novembre 2026.
 - Didask, [Tarifs & Fonctionnalités Didask](https://www.didask.com/tarifs), page consultée le 24 novembre 2026.
 - Rise Up, [Des prix sur mesure pour vos besoins en formation digitale](https://www.riseup.ai/tarifs), page consultée le 24 novembre 2026.
