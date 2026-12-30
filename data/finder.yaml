@@ -16,12 +16,13 @@ steps:
     label: { fr: "Besoin", en: "Need" }
     question: { fr: "Quel est votre besoin principal ?", en: "What is your main need?" }
     help:
-      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, planning, congés, recrutement, onboarding, entretiens annuels, formation, notes de frais ou CSE."
-      en: "Your main need determines the type of software: payroll, HRIS, time management, scheduling, leave, recruitment, onboarding, performance reviews, training, expense reports or works council (CSE)."
+      fr: "Le besoin principal détermine le type de logiciel : paie, SIRH, gestion des temps, horaires complexes (GTA), planning, congés, recrutement, onboarding, entretiens annuels, formation, notes de frais ou CSE."
+      en: "Your main need determines the type of software: payroll, HRIS, time management, complex schedules, scheduling, leave, recruitment, onboarding, performance reviews, training, expense reports or works council (CSE)."
     options:
       - { value: paie, label: { fr: "Produire la paie et la DSN", en: "Run payroll and the DSN" }, hint: { fr: "Bulletins, déclarations sociales, conventions collectives", en: "Payslips, social security returns, collective agreements" } }
       - { value: sirh, label: { fr: "Centraliser la gestion RH", en: "Centralise HR management" }, hint: { fr: "Dossiers du personnel, congés et absences, entretiens", en: "Employee records, leave and absence, reviews" } }
       - { value: temps, label: { fr: "Suivre les temps de travail", en: "Track working time" }, hint: { fr: "Pointage, feuilles de temps, absences", en: "Clocking, timesheets, absences" } }
+      - { value: gta, label: { fr: "Gérer des horaires complexes", en: "Manage complex schedules" }, hint: { fr: "Équipes postées, annualisation, temps par projet (GTA)", en: "Shift work, annualised hours, time by project" } }
       - { value: planning, label: { fr: "Organiser les plannings des équipes", en: "Schedule teams" }, hint: { fr: "Horaires, rotations, alertes sur la durée du travail", en: "Shifts, rotations, working time alerts" } }
       - { value: conges, label: { fr: "Gérer les congés et absences", en: "Manage leave and absences" }, hint: { fr: "Demandes, validation, compteurs de congés", en: "Requests, approval, leave balances" } }
       - { value: recrutement, label: { fr: "Recruter", en: "Recruit" }, hint: { fr: "Offres d'emploi, candidatures, suivi des candidats", en: "Job ads, applications, candidate tracking" } }
@@ -58,6 +59,7 @@ articles:
   paie: { fr: meilleur-logiciel-de-paie.md, en: best-payroll-software-france.md }
   sirh: { fr: meilleur-logiciel-sirh.md, en: best-hris-software-france.md }
   temps: { fr: meilleur-logiciel-de-pointage.md, en: best-time-tracking-software-france.md }
+  gta: { fr: meilleur-logiciel-gta.md, en: best-time-and-attendance-software-france.md }
   recrutement: { fr: meilleur-logiciel-de-recrutement.md, en: best-recruitment-software-france.md }
   formation: { fr: meilleur-logiciel-formation.md, en: best-lms-training-software-france.md }
   frais: { fr: meilleur-logiciel-note-de-frais.md, en: best-expense-report-software-france.md }
@@ -80,14 +82,14 @@ vendors:
       en: "Payroll is the core of the offer: payslips, DSN and event-based returns. €20 to €32 excl. VAT per employee per month plus a €49 subscription, or €27 with no subscription for a first payroll, plans with no commitment. Payroll service run by its experts, expense reports as an option at €3 per employee per month, ISO 27001 certification and data hosted in France."
     checked: { fr: "Relevé des 12 et 29 octobre et des 5, 16 et 28 novembre 2026", en: "Checked on 12 and 29 October and 5, 16 and 28 November 2026" }
   - name: Kelio
-    needs: { paie: 2, temps: 3, planning: 4, conges: 4 }
+    needs: { paie: 2, temps: 3, gta: 1, planning: 4, conges: 4 }
     sizes: [s3, s4]
     flags: { price: true, secure: true, service: true }
     target: { fr: "Grille publiée à partir de 50 salariés", en: "Price grid published from 50 employees" }
     fact:
-      fr: "Gestion des temps reliée à la paie (123Paie, plus de 200 conventions collectives annoncées). À partir de 3,05 € HT par salarié et par mois pour 50 salariés (5,75 € HT avec la planification avancée), engagement initial de 3 ans, hébergement et support annoncés en France, externalisation de la paie proposée."
-      en: "Time management linked to payroll (123Paie, over 200 collective agreements stated). From €3.05 excl. VAT per employee per month for 50 employees (€5.75 excl. VAT with advanced scheduling), 3-year initial commitment, hosting and support stated as based in France, payroll outsourcing offered."
-    checked: { fr: "Relevé des 7 et 12 octobre et des 5 et 9 novembre 2026", en: "Checked on 7 and 12 October and 5 and 9 November 2026" }
+      fr: "Gestion des temps reliée à la paie (123Paie, plus de 200 conventions collectives annoncées), avec horaires postés, modulation et annualisation. À partir de 3,05 € HT par salarié et par mois pour 50 salariés (5,75 € HT avec la planification avancée), engagement initial de 3 ans, hébergement et support annoncés en France, externalisation de la paie proposée."
+      en: "Time management linked to payroll (123Paie, over 200 collective agreements stated), with shift work, flexible and annualised hours. From €3.05 excl. VAT per employee per month for 50 employees (€5.75 excl. VAT with advanced scheduling), 3-year initial commitment, hosting and support stated as based in France, payroll outsourcing offered."
+    checked: { fr: "Relevé des 7 et 12 octobre, des 5 et 9 novembre et du 30 décembre 2026", en: "Checked on 7 and 12 October, 5 and 9 November and 30 December 2026" }
   - name: Silae
     needs: { paie: 3 }
     sizes: [s1, s2, s3]
@@ -116,23 +118,23 @@ vendors:
       en: "Two payroll products: Sage Business Cloud Paie for small businesses, Sage 100 Paie & RH for SMEs and mid-sized companies. Payroll outsourcing mentioned, no price found."
     checked: { fr: "Relevé du 12 octobre 2026", en: "Checked on 12 October 2026" }
   - name: Lucca
-    needs: { sirh: 1, temps: 2, recrutement: 3, formation: 5, frais: 4, conges: 1, onboarding: 1, entretiens: 1 }
+    needs: { sirh: 1, temps: 2, gta: 2, recrutement: 3, formation: 5, frais: 4, conges: 1, onboarding: 1, entretiens: 1 }
     sizes: [s3, s4]
     flags: { price: true, flex: true, secure: true }
     target: { fr: "Tarifs publiés au-delà de 100 collaborateurs", en: "Prices published for over 100 employees" }
     fact:
       fr: "Un prix publié pour chaque module, par exemple 3,21 € HT par collaborateur et par mois pour le socle RH, la formation ou le recrutement, 3,97 € pour la performance (entretiens), 3,00 € pour les feuilles de temps, 3,11 € pour les absences et 5,81 € HT par déclarant pour les frais professionnels, sans durée d'engagement. Hébergement chez OVH en France et en Allemagne, certification ISO 27001."
       en: "A published price for each module, for example €3.21 excl. VAT per employee per month for core HR, training or recruitment, €3.97 for performance (reviews), €3.00 for timesheets, €3.11 for absences and €5.81 excl. VAT per claimant for business expenses, with no minimum term. Hosting with OVH in France and Germany, ISO 27001 certification."
-    checked: { fr: "Relevé des 21 et 25 octobre, des 16, 24 et 28 novembre et du 11 décembre 2026", en: "Checked on 21 and 25 October, 16, 24 and 28 November and 11 December 2026" }
+    checked: { fr: "Relevé des 21 et 25 octobre, des 16, 24 et 28 novembre et des 11 et 30 décembre 2026", en: "Checked on 21 and 25 October, 16, 24 and 28 November and 11 and 30 December 2026" }
   - name: Eurécia
-    needs: { sirh: 2, temps: 4, formation: 6, frais: 6, planning: 5, conges: 2, onboarding: 2, entretiens: 2 }
+    needs: { sirh: 2, temps: 4, gta: 3, formation: 6, frais: 6, planning: 5, conges: 2, onboarding: 2, entretiens: 2 }
     sizes: [s1, s2, s3, s4]
     flags: { price: true, flex: true, secure: true }
     target: { fr: "De 1 à plus de 500 collaborateurs", en: "From 1 to over 500 employees" }
     fact:
-      fr: "À partir de 4,20 € HT par collaborateur et par mois (offre Business, 11 à 500 collaborateurs, tous modules dont le planning, la formation et les notes de frais), essai gratuit de 30 jours sans engagement (conditions de l'abonnement fixées dans le contrat), hébergement annoncé en France. Offre Starter de 1 à 10 collaborateurs via le cabinet d'expertise comptable."
-      en: "From €4.20 excl. VAT per employee per month (Business plan, 11 to 500 employees, all modules including scheduling, training and expense reports), 30-day free trial with no commitment (subscription terms set in the contract), hosting stated as based in France. Starter plan for 1 to 10 employees through the accounting firm."
-    checked: { fr: "Relevé des 21 octobre, 5, 16 et 24 novembre 2026", en: "Checked on 21 October, 5, 16 and 24 November 2026" }
+      fr: "À partir de 4,20 € HT par collaborateur et par mois pour le portail RH (offre Business, 11 à 500 collaborateurs). Les autres modules s'ajoutent, par exemple 3,50 € pour les temps et activités et 3,50 € pour le planning dans le simulateur (10 utilisateurs). Essai gratuit de 30 jours sans engagement (conditions de l'abonnement fixées dans le contrat), hébergement annoncé en France. Offre Starter de 1 à 10 collaborateurs via le cabinet d'expertise comptable."
+      en: "From €4.20 excl. VAT per employee per month for the HR portal (Business plan, 11 to 500 employees). Other modules are added, for example €3.50 for time and activities and €3.50 for scheduling in the simulator (10 users). 30-day free trial with no commitment (subscription terms set in the contract), hosting stated as based in France. Starter plan for 1 to 10 employees through the accounting firm."
+    checked: { fr: "Relevé des 21 octobre, 5, 16 et 24 novembre et 30 décembre 2026", en: "Checked on 21 October, 5, 16 and 24 November and 30 December 2026" }
   - name: Factorial
     needs: { sirh: 3, temps: 6, planning: 6, conges: 7, onboarding: 4, entretiens: 4 }
     sizes: [s1, s2, s3, s4]
@@ -458,6 +460,33 @@ vendors:
       fr: "Billetterie, cartes cadeaux, portail personnalisé, enquêtes et notifications dans la même application que les titres-restaurant Swile. Comptabilité citée sans détail, aucun prix publié, accès sur démonstration."
       en: "Ticketing, gift cards, customised portal, surveys and notifications in the same app as Swile meal vouchers. Accounting mentioned without details, no published price, access through a demo."
     checked: { fr: "Relevé du 22 décembre 2026", en: "Checked on 22 December 2026" }
+  - name: Asys
+    needs: { gta: 4 }
+    sizes: []
+    flags: { price: true }
+    target: { fr: "PME aux besoins complexes (So'Horsys), grandes organisations (Chronos)", en: "SMEs with complex needs (So'Horsys), large organisations (Chronos)" }
+    fact:
+      fr: "Horaires fixes, variables, postés ou au forfait, annualisation, plusieurs sociétés et conventions collectives. So'Horsys à partir de 200 € par mois, Chronos sans prix publié. Abonnement reconduit par périodes d'un an, avec un préavis de 90 jours."
+      en: "Fixed, variable, shift or annual contract schedules, annualised hours, several companies and collective agreements. So'Horsys from €200 per month, no published price for Chronos. Subscription renewed for one-year periods, with 90 days' notice."
+    checked: { fr: "Relevé du 30 décembre 2026", en: "Checked on 30 December 2026" }
+  - name: Horoquartz
+    needs: { gta: 5 }
+    sizes: []
+    flags: { secure: true }
+    target: { fr: "Tous types d'organisations (eTemptation), PME (eTSentiel)", en: "All types of organisations (eTemptation), SMEs (eTSentiel)" }
+    fact:
+      fr: "Horaires variables, postés en 2x8, 3x8 ou 5x8 et annualisés, modulation, plus de 150 logiciels de paie connectés. Offre PME eTSentiel hébergée en France. Aucun prix publié, accès sur devis."
+      en: "Variable, shift and annualised schedules, flexible hours, over 150 connected payroll tools. eTSentiel plan for SMEs hosted in France. No published price, access on quote."
+    checked: { fr: "Relevé du 30 décembre 2026", en: "Checked on 30 December 2026" }
+  - name: Chronotime Workplace
+    needs: { gta: 6 }
+    sizes: []
+    flags: { secure: true }
+    target: { fr: "Entreprises, établissements de santé et secteur public", en: "Companies, healthcare organisations and the public sector" }
+    fact:
+      fr: "Solution de Nexpublica : forfait jours, heures de nuit, de week-end et astreintes, prévision des effectifs, planification et analyse des données. Certifications ISO 27001 et HDS pour les activités Cloud de l'éditeur. Aucun prix publié, accès sur démonstration."
+      en: "Nexpublica solution: annual working days contracts, night, weekend and on-call hours, workforce forecasting, scheduling and data analysis. ISO 27001 and HDS certifications for the vendor's cloud activities. No published price, access through a demo."
+    checked: { fr: "Relevé du 30 décembre 2026", en: "Checked on 30 December 2026" }
 
 # Les cinq critères affichés sous le questionnaire (repris des comparatifs SIRH et paie)
 criteria:
