@@ -2,7 +2,7 @@
 title: "What is the best time and attendance software in France?"
 translationKey: "article-meilleur-logiciel-gta"
 date: 2026-12-30T18:24:00+01:00
-lastmod: 2026-12-30T18:24:00+01:00
+lastmod: 2026-12-30T19:00:00+01:00
 description: "Best time and attendance software in France: Kelio, Lucca, Eurécia, Asys, Horoquartz and Chronotime compared on prices and terms."
 categories: ["Comparisons"]
 tags: ["time and attendance software", "working time management", "annualised hours", "comparison", "Kelio", "Lucca", "Horoquartz"]
@@ -12,9 +12,9 @@ imageAlt: "Woman in profile holding a pen in front of a monthly calendar and an 
 imageCredit: "Photo: Hanna Pad on Pexels"
 faq:
   - question: "What is the best time and attendance software in France?"
-    answer: "No single time and attendance software is best for every company. On the verifiable criteria checked on 30 December 2026, Kelio comes first, with a published grid from €3.05 excluding VAT per employee per month for 50 employees and shift work management. It is followed by Lucca (€3.00 excluding VAT, no minimum term), Eurécia (€3.50 excluding VAT for the time module, plus the HR portal), Asys (So'Horsys from €200 per month), Horoquartz and Chronotime Workplace, which do not publish their prices."
+    answer: "No single time and attendance software is best for every company. On the verifiable criteria checked on 30 December 2026, Kelio comes first, with a published grid from €3.05 excluding VAT per employee per month for 50 employees and shift work management. It is followed by Lucca (€3.00 excluding VAT, no minimum term), Eurécia (€3.50 excluding VAT per user for the Time and activities module), Asys (So'Horsys from €200 per month), Horoquartz and Chronotime Workplace, which do not publish their prices."
   - question: "How much does time and attendance software cost in France?"
-    answer: "Prices checked on 30 December 2026 range from €1.10 excluding VAT per employee per month (Kelio, simple time management, 1,000 employees) to €7.70 excluding VAT per user (Eurécia, HR portal and time module, 10 users). Lucca shows €3.00 excluding VAT above 100 employees. Set-up costs and physical time clocks usually come on top of the subscription."
+    answer: "Prices checked on 30 December 2026 start at €1.10 excluding VAT per employee per month at Kelio (simple time management, 1,000 employees), or €3.05 for 50 employees. Lucca shows €3.00 excluding VAT above 100 employees and Eurécia €3.50 excluding VAT per user for its Time and activities module (10 users). Set-up costs and physical time clocks usually come on top of the subscription."
   - question: "What does GTA mean in French HR?"
     answer: "GTA stands for gestion des temps et des activités, or time and activity management. It covers the tracking of working hours, absences and time spent by project or activity, then the calculation of balances and variables sent to payroll."
   - question: "Is time and attendance software mandatory in France?"
@@ -25,7 +25,7 @@ faq:
 > **In short:**
 > 1. **Time and attendance software**, known in France as GTA (gestion des temps et des activités), calculates hours, absences, balances and payroll variables according to company rules. This comparison ranks Kelio, Lucca, Eurécia, Asys, Horoquartz and Chronotime Workplace on verifiable criteria, checked on 30 December 2026.
 > 2. Kelio comes first: published price grid from €3.05 excluding VAT per employee per month for 50 employees, shift work, flexible and annualised hours announced, but a 3-year initial commitment.
-> 3. Lucca (€3.00 excluding VAT per employee per month, no minimum term) and Eurécia (time module at €3.50 excluding VAT, on top of the HR portal at €4.20) follow.
+> 3. Lucca (€3.00 excluding VAT per employee per month, no minimum term) and Eurécia (Time and activities module at €3.50 excluding VAT per user) follow.
 > 4. Asys publishes a single entry price, €200 per month for So'Horsys. Horoquartz and Chronotime Workplace show no prices and also target large organisations.
 
 ## Comparison table of the best time and attendance software
@@ -36,7 +36,7 @@ The information below was checked on 30 December 2026 on the vendors' public pag
 |---|---|---|---|---|
 | 1 | Kelio | From €3.05 excl. VAT per employee per month (50 employees) | 3 years, then yearly renewal | France, ISO 27001, HDS |
 | 2 | Lucca | €3.00 excl. VAT per employee per month (over 100 employees) | No minimum term | France and Germany, ISO 27001 |
-| 3 | Eurécia | €3.50 excl. VAT per user per month, plus the HR portal at €4.20 | Set in the contract, 30-day trial | France |
+| 3 | Eurécia | €3.50 excl. VAT per user per month (Time and activities module, 10 users) | Set in the contract, 30-day trial | France |
 | 4 | Asys (So'Horsys, Chronos) | So'Horsys from €200 per month, Chronos on request | Renewed for one-year periods, 90 days' notice | Country not found |
 | 5 | Horoquartz (eTemptation, eTSentiel) | None, quote only | Not found | France for eTSentiel |
 | 6 | Chronotime Workplace (Nexpublica) | None, demo only | Not found | Cloud certified ISO 27001 and HDS |
@@ -120,7 +120,7 @@ Eurécia's simulator shows the following prices for 10 users on the Business pla
 | Scheduling | €35 | €3.50 |
 | Total for all three | €112 | €11.20 |
 
-These amounts are presented as estimates, and licences are sold in packs of 10.
+These amounts are presented as estimates, and licences are sold in packs of 10. Each module has its own price and can be selected on its own in the simulator, without the HR portal.
 
 - **Contracts**: full-time, part-time, annual working days contracts, annualised and flexible hours.
 - **Calculations**: overtime and bonuses according to company rules and caps.
@@ -200,14 +200,14 @@ Service-Public gives a clear example: an employee on annualised hours who worked
 <details>
 <summary>What is the best time and attendance software in France?</summary>
 
-No single time and attendance software is best for every company. On the verifiable criteria checked on 30 December 2026, Kelio comes first, with a published grid from €3.05 excluding VAT per employee per month for 50 employees and shift work management. It is followed by Lucca (€3.00 excluding VAT, no minimum term), Eurécia (€3.50 excluding VAT for the time module, plus the HR portal), Asys (So'Horsys from €200 per month), Horoquartz and Chronotime Workplace, which do not publish their prices.
+No single time and attendance software is best for every company. On the verifiable criteria checked on 30 December 2026, Kelio comes first, with a published grid from €3.05 excluding VAT per employee per month for 50 employees and shift work management. It is followed by Lucca (€3.00 excluding VAT, no minimum term), Eurécia (€3.50 excluding VAT per user for the Time and activities module), Asys (So'Horsys from €200 per month), Horoquartz and Chronotime Workplace, which do not publish their prices.
 
 </details>
 
 <details>
 <summary>How much does time and attendance software cost in France?</summary>
 
-Prices checked on 30 December 2026 range from €1.10 excluding VAT per employee per month (Kelio, simple time management, 1,000 employees) to €7.70 excluding VAT per user (Eurécia, HR portal and time module, 10 users). Lucca shows €3.00 excluding VAT above 100 employees. Set-up costs and physical time clocks usually come on top of the subscription.
+Prices checked on 30 December 2026 start at €1.10 excluding VAT per employee per month at Kelio (simple time management, 1,000 employees), or €3.05 for 50 employees. Lucca shows €3.00 excluding VAT above 100 employees and Eurécia €3.50 excluding VAT per user for its Time and activities module (10 users). Set-up costs and physical time clocks usually come on top of the subscription.
 
 </details>
 

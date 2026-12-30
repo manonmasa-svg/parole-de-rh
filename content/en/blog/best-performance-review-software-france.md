@@ -2,7 +2,7 @@
 title: "What is the best performance review software?"
 translationKey: "article-meilleur-logiciel-entretien-annuel"
 date: 2026-12-11T10:45:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T19:00:00+01:00
 description: "Best performance review software in France: Lucca, Eurécia, PayFit, Factorial, Zola and Elevo compared on price and features."
 categories: ["Comparisons"]
 tags: ["performance review software", "annual performance review", "career path review", "comparison", "Lucca", "Zola"]
@@ -12,9 +12,9 @@ imageAlt: "Meeting at a desk: a person takes notes facing a man in a shirt, with
 imageCredit: "Photo: Sora Shimazaki on Pexels"
 faq:
   - question: "What is the best performance review software?"
-    answer: "There is no single best performance review software. On the verifiable criteria checked on 11 December 2026 (published price, commitment, features announced), Lucca comes first: its Performance module costs 3.97 euros excluding VAT per employee per month above 100 employees, with no minimum commitment, and reminds users of the career path reviews to schedule. It is followed by Eurécia (Business plan from an average of 4.20 euros excluding VAT, 30-day trial), PayFit (reviews included in the HR+ plan at 32 euros excluding VAT per employee plus a 49-euro subscription), Factorial (Performance module in a custom plan, no module price published), then the specialists Zola and Elevo, which do not publish prices."
+    answer: "There is no single best performance review software. On the verifiable criteria checked on 11 December 2026 (published price, commitment, features announced), Lucca comes first: its Performance module costs 3.97 euros excluding VAT per employee per month above 100 employees, with no minimum commitment, and reminds users of the career path reviews to schedule. It is followed by Eurécia (Reviews module at 2.50 euros excluding VAT per user per month in its simulator, 30-day trial), PayFit (reviews included in the HR+ plan at 32 euros excluding VAT per employee plus a 49-euro subscription), Factorial (Performance module in a custom plan, no module price published), then the specialists Zola and Elevo, which do not publish prices."
   - question: "How much does performance review software cost?"
-    answer: "On 11 December 2026, Lucca showed 3.97 euros excluding VAT per employee per month for its Performance module (over 100 employees), Eurécia an average rate from 4.20 euros excluding VAT per employee per month for its Business plan, and PayFit 32 euros excluding VAT per employee per month plus a 49-euro subscription for its HR+ plan, which includes payroll. Factorial, Zola and Elevo do not publish the price of their review module."
+    answer: "On 11 December 2026, Lucca showed 3.97 euros excluding VAT per employee per month for its Performance module (over 100 employees) and PayFit 32 euros excluding VAT per employee per month plus a 49-euro subscription for its HR+ plan, which includes payroll. Eurécia shows 2.50 euros excluding VAT per user per month for its Reviews module in its simulator, for 10 users (checked on 30 December 2026). Factorial, Zola and Elevo do not publish the price of their review module."
   - question: "Is the annual performance review mandatory in France?"
     answer: "No. According to Service-Public, the employer may set up performance reviews as part of its management authority, but it is not an obligation, unless the collective agreement requires it. The career path review (entretien de parcours professionnel), however, is mandatory: within the first year after hiring, then every 4 years, with a summary review every 8 years."
   - question: "Does performance review software also handle the career path review?"
@@ -24,17 +24,17 @@ faq:
 > **In brief:**
 > 1. This comparison ranks 6 **performance review software** tools on verifiable criteria checked on 11 December 2026: Lucca, Eurécia, PayFit, Factorial, Zola and Elevo.
 > 2. Lucca comes first: Performance module at 3.97 euros excluding VAT per employee per month above 100 employees, with no minimum commitment, reminders for career path reviews and export of the 8-year summary.
-> 3. Eurécia (Business plan from an average of 4.20 euros excluding VAT, 30-day free trial) and PayFit (reviews included in the HR+ plan, 32 euros excluding VAT per employee plus a 49-euro monthly subscription) follow. Factorial offers a Performance module in a custom plan, with no module price published.
+> 3. Eurécia (Reviews module at 2.50 euros excluding VAT per user per month, 30-day free trial) and PayFit (reviews included in the HR+ plan, 32 euros excluding VAT per employee plus a 49-euro monthly subscription) follow. Factorial offers a Performance module in a custom plan, with no module price published.
 > 4. Zola and Elevo, talent management specialists, do not publish their prices. Zola states ISO 27001 certification and data hosted in France.
 
 ## Comparison table of the best performance review software
 
-The information below was checked on 11 December 2026 on the vendors' public French pages. "Not published" means the information was missing from the pages consulted.
+The information below was checked on 11 December 2026 on the vendors' public French pages. "Not published" means the information was missing from the pages consulted. The Eurécia price was checked on 30 December 2026.
 
 | Rank | Software | Type | Published price | Trial or commitment | Features announced |
 |---|---|---|---|---|---|
 | 1 | Lucca | Modular HRIS | 3.97 euros excl. VAT per employee per month (Performance module, over 100 employees) | No minimum commitment | Campaigns, objectives, skills, career path review reminders, 8-year summary export |
-| 2 | Eurécia | Full HRIS | From an average of 4.20 euros excl. VAT per employee per month (Business plan, 11 to 500 employees) | 30-day free trial with no commitment | Scheduling, self-assessment, job-specific questionnaires, training needs |
+| 2 | Eurécia | Full HRIS | 2.50 euros excl. VAT per user per month (Reviews module, simulator for 10 users) | 30-day free trial with no commitment | Scheduling, self-assessment, job-specific questionnaires, training needs |
 | 3 | PayFit | Payroll and HR | 32 euros excl. VAT per employee per month plus a 49-euro subscription (HR+ plan) | No commitment | Review campaigns, objectives, one-to-ones, 360 feedback |
 | 4 | Factorial | Full HRIS | Custom plan, Performance module price not published | Not stated for this module | 180 and 360 reviews, objectives, signed reports, AI summaries |
 | 5 | Zola | Talent specialist | Not published (quote) | Not published | All review types, objectives, updated templates, ISO 27001, data in France |
@@ -82,12 +82,12 @@ Eurécia offers a Reviews module within its HR platform. According to its page c
 - preparation: self-assessment and questionnaires that can be customised by job;
 - reporting back to HR and visibility of the training needs identified.
 
-On the pricing page, the Business plan (11 to 500 employees) shows an average rate from 4.20 euros excluding VAT per employee per month, decreasing with the number of employees. The page simulator lists reviews as a module to add to the HR Portal, but does not show its price without a selection.
+On the pricing page, the Business plan (11 to 500 employees) shows an average rate from 4.20 euros excluding VAT per employee per month, decreasing with the number of employees. This amount corresponds to the HR portal alone. In the simulator, the Reviews module costs 2.50 euros excluding VAT per user per month for 10 users, and can be selected without the HR portal. The Objectives and Skills modules are shown at the same price (checked on 30 December 2026).
 
 The free trial lasts 30 days and the page describes it as "100% without commitment". More details in the [Eurécia review]({{< relref "eurecia-review.md" >}}).
 
 - **Strength**: 30-day trial, reviews linked to other modules (skills, training).
-- **Limitation**: Reviews module price not shown directly.
+- **Limitation**: Reviews module price only visible in the simulator, as an estimate.
 
 ### 3. PayFit, reviews in the HR+ plan
 
@@ -168,7 +168,7 @@ Before signing, a few points are worth checking: the actual module price for the
 ## Limitations of this comparison
 
 - **No testing**: the features described are those announced by the vendors.
-- **Partial prices**: Lucca shows only one company size, Eurécia an average rate, and three vendors do not publish their module price.
+- **Partial prices**: Lucca shows only one company size, Eurécia an estimated price in its simulator, and three vendors do not publish their module price.
 - **Scope**: other software also offers reviews. They are not included here, as they were not checked on this point while preparing this comparison.
 
 ## Frequently asked questions
@@ -176,14 +176,14 @@ Before signing, a few points are worth checking: the actual module price for the
 <details>
 <summary>What is the best performance review software?</summary>
 
-There is no single best performance review software. On the verifiable criteria checked on 11 December 2026 (published price, commitment, features announced), Lucca comes first: its Performance module costs 3.97 euros excluding VAT per employee per month above 100 employees, with no minimum commitment, and reminds users of the career path reviews to schedule. It is followed by Eurécia (Business plan from an average of 4.20 euros excluding VAT, 30-day trial), PayFit (reviews included in the HR+ plan at 32 euros excluding VAT per employee plus a 49-euro subscription), Factorial (Performance module in a custom plan, no module price published), then the specialists Zola and Elevo, which do not publish prices.
+There is no single best performance review software. On the verifiable criteria checked on 11 December 2026 (published price, commitment, features announced), Lucca comes first: its Performance module costs 3.97 euros excluding VAT per employee per month above 100 employees, with no minimum commitment, and reminds users of the career path reviews to schedule. It is followed by Eurécia (Reviews module at 2.50 euros excluding VAT per user per month in its simulator, 30-day trial), PayFit (reviews included in the HR+ plan at 32 euros excluding VAT per employee plus a 49-euro subscription), Factorial (Performance module in a custom plan, no module price published), then the specialists Zola and Elevo, which do not publish prices.
 
 </details>
 
 <details>
 <summary>How much does performance review software cost?</summary>
 
-On 11 December 2026, Lucca showed 3.97 euros excluding VAT per employee per month for its Performance module (over 100 employees), Eurécia an average rate from 4.20 euros excluding VAT per employee per month for its Business plan, and PayFit 32 euros excluding VAT per employee per month plus a 49-euro subscription for its HR+ plan, which includes payroll. Factorial, Zola and Elevo do not publish the price of their review module.
+On 11 December 2026, Lucca showed 3.97 euros excluding VAT per employee per month for its Performance module (over 100 employees) and PayFit 32 euros excluding VAT per employee per month plus a 49-euro subscription for its HR+ plan, which includes payroll. Eurécia shows 2.50 euros excluding VAT per user per month for its Reviews module in its simulator, for 10 users (checked on 30 December 2026). Factorial, Zola and Elevo do not publish the price of their review module.
 
 </details>
 
@@ -204,7 +204,7 @@ All six vendors compared state that they handle several types of reviews. Lucca 
 ## Sources
 
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/) (pricing, in French) and [Entretiens](https://www.lucca.fr/gestion-rh/entretiens) (reviews, in French), pages consulted on 11 December 2026.
-- Eurécia, [Offres et tarifs](https://www.eurecia.com/tarifs) (pricing, in French) and [Logiciel de gestion des entretiens](https://www.eurecia.com/logiciel-entretien-individuel) (reviews, in French), pages consulted on 11 December 2026.
+- Eurécia, [Offres et tarifs](https://www.eurecia.com/tarifs) (pricing, in French) and [Logiciel de gestion des entretiens](https://www.eurecia.com/logiciel-entretien-individuel) (reviews, in French), pages consulted on 11 December 2026, module price checked on 30 December 2026.
 - PayFit, [Nos offres](https://payfit.com/fr/nos-offres/) (plans, in French), page consulted on 11 December 2026.
 - Factorial, [Tarifs](https://factorial.fr/tarifs) (pricing, in French) and [Gestion des performances](https://factorial.fr/gestion-des-performances) (performance management, in French), pages consulted on 11 December 2026.
 - Zola, [Logiciel entretien annuel](https://www.zola.fr/module/logiciel-entretien-annuel) (in French), page consulted on 11 December 2026.

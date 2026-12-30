@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel GTA (gestion des temps) ?"
 translationKey: "article-meilleur-logiciel-gta"
 date: 2026-12-30T18:24:00+01:00
-lastmod: 2026-12-30T18:24:00+01:00
+lastmod: 2026-12-30T19:00:00+01:00
 description: "Meilleur logiciel GTA : Kelio, Lucca, Eurécia, Asys, Horoquartz et Chronotime comparés sur leurs prix, horaires gérés et engagements."
 categories: ["Comparatifs"]
 tags: ["logiciel GTA", "gestion des temps et des activités", "annualisation", "comparatif", "Kelio", "Lucca", "Horoquartz"]
@@ -12,9 +12,9 @@ imageAlt: "Femme de profil, un stylo à la main, devant un calendrier mensuel et
 imageCredit: "Photo : Hanna Pad sur Pexels"
 faq:
   - question: "Quel est le meilleur logiciel GTA ?"
-    answer: "Il n'existe pas de meilleur logiciel GTA pour toutes les entreprises. Sur les critères vérifiables retenus le 30 décembre 2026, Kelio arrive en tête, avec une grille publiée dès 3,05 € HT par salarié et par mois pour 50 salariés et la gestion des horaires postés. Suivent Lucca (3,00 € HT, sans durée d'engagement), Eurécia (3,50 € HT pour le module temps, plus le portail RH), Asys (So'Horsys à partir de 200 € par mois), Horoquartz et Chronotime Workplace, qui ne publient pas leurs prix."
+    answer: "Il n'existe pas de meilleur logiciel GTA pour toutes les entreprises. Sur les critères vérifiables retenus le 30 décembre 2026, Kelio arrive en tête, avec une grille publiée dès 3,05 € HT par salarié et par mois pour 50 salariés et la gestion des horaires postés. Suivent Lucca (3,00 € HT, sans durée d'engagement), Eurécia (3,50 € HT par utilisateur pour le module Temps et activités), Asys (So'Horsys à partir de 200 € par mois), Horoquartz et Chronotime Workplace, qui ne publient pas leurs prix."
   - question: "Combien coûte un logiciel de gestion des temps ?"
-    answer: "Les prix relevés le 30 décembre 2026 vont de 1,10 € HT par salarié et par mois (Kelio, GTA simple, 1 000 salariés) à 7,70 € HT par utilisateur (Eurécia, portail RH et module temps, 10 utilisateurs). Lucca affiche 3,00 € HT au-delà de 100 collaborateurs. Les frais de mise en place et les pointeuses physiques s'ajoutent le plus souvent à l'abonnement."
+    answer: "Les prix relevés le 30 décembre 2026 commencent à 1,10 € HT par salarié et par mois chez Kelio (GTA simple, 1 000 salariés), 3,05 € HT pour 50 salariés. Lucca affiche 3,00 € HT au-delà de 100 collaborateurs et Eurécia 3,50 € HT par utilisateur pour son module Temps et activités (10 utilisateurs). Les frais de mise en place et les pointeuses physiques s'ajoutent le plus souvent à l'abonnement."
   - question: "Que signifie GTA en ressources humaines ?"
     answer: "GTA signifie gestion des temps et des activités. Le terme désigne le suivi des heures de travail, des absences et du temps passé par projet ou par activité, puis le calcul des compteurs et des variables transmises à la paie."
   - question: "Un logiciel GTA est-il obligatoire ?"
@@ -25,7 +25,7 @@ faq:
 > **En bref :**
 > 1. Un **logiciel GTA** (gestion des temps et des activités) calcule les heures, les absences, les compteurs et les variables de paie selon les règles de l'entreprise. Ce comparatif classe Kelio, Lucca, Eurécia, Asys, Horoquartz et Chronotime Workplace sur des critères vérifiables, relevés le 30 décembre 2026.
 > 2. Kelio arrive en tête : grille de prix publiée dès 3,05 € HT par salarié et par mois pour 50 salariés, horaires postés, modulation et annualisation annoncés, mais engagement initial de 3 ans.
-> 3. Lucca (3,00 € HT par collaborateur et par mois, sans durée d'engagement) et Eurécia (module temps à 3,50 € HT, en plus du portail RH à 4,20 € HT) suivent.
+> 3. Lucca (3,00 € HT par collaborateur et par mois, sans durée d'engagement) et Eurécia (module Temps et activités à 3,50 € HT par utilisateur) suivent.
 > 4. Asys publie un seul prix d'entrée, 200 € par mois pour So'Horsys. Horoquartz et Chronotime Workplace n'affichent aucun tarif et s'adressent aussi aux grandes organisations.
 
 ## Tableau comparatif des meilleurs logiciels GTA
@@ -36,7 +36,7 @@ Les informations ci-dessous ont été relevées le 30 décembre 2026 sur les pag
 |---|---|---|---|---|
 | 1 | Kelio | Dès 3,05 € HT par salarié et par mois (50 salariés) | 3 ans, puis reconduction annuelle | France, ISO 27001, HDS |
 | 2 | Lucca | 3,00 € HT par collaborateur et par mois (plus de 100 collaborateurs) | Sans durée d'engagement | France et Allemagne, ISO 27001 |
-| 3 | Eurécia | 3,50 € HT par utilisateur et par mois, plus le portail RH à 4,20 € | Fixé au contrat, essai de 30 jours | France |
+| 3 | Eurécia | 3,50 € HT par utilisateur et par mois (module Temps et activités, 10 utilisateurs) | Fixé au contrat, essai de 30 jours | France |
 | 4 | Asys (So'Horsys, Chronos) | So'Horsys à partir de 200 € par mois, Chronos sur demande | Reconduction par périodes d'un an, préavis de 90 jours | Pays non relevé |
 | 5 | Horoquartz (eTemptation, eTSentiel) | Aucun, devis | Non relevé | France pour eTSentiel |
 | 6 | Chronotime Workplace (Nexpublica) | Aucun, démonstration | Non relevé | Cloud certifié ISO 27001 et HDS |
@@ -118,7 +118,7 @@ Le simulateur d'Eurécia affiche, pour 10 utilisateurs de l'offre Business, les 
 | Planning | 35 € | 3,50 € |
 | Total des trois | 112 € | 11,20 € |
 
-Ces montants sont présentés comme estimatifs, et les licences se vendent par paquets de 10.
+Ces montants sont présentés comme estimatifs, et les licences se vendent par paquets de 10. Chaque module a son propre prix et peut être sélectionné seul dans le simulateur, sans le portail RH.
 
 - **Contrats** : temps pleins, temps partiels, forfaits jours, annualisation et modulation.
 - **Calculs** : heures supplémentaires et primes selon les règles et plafonds de l'entreprise.
@@ -198,14 +198,14 @@ Service-Public donne un exemple parlant : un salarié annualisé qui a travaill�
 <details>
 <summary>Quel est le meilleur logiciel GTA ?</summary>
 
-Il n'existe pas de meilleur logiciel GTA pour toutes les entreprises. Sur les critères vérifiables retenus le 30 décembre 2026, Kelio arrive en tête, avec une grille publiée dès 3,05 € HT par salarié et par mois pour 50 salariés et la gestion des horaires postés. Suivent Lucca (3,00 € HT, sans durée d'engagement), Eurécia (3,50 € HT pour le module temps, plus le portail RH), Asys (So'Horsys à partir de 200 € par mois), Horoquartz et Chronotime Workplace, qui ne publient pas leurs prix.
+Il n'existe pas de meilleur logiciel GTA pour toutes les entreprises. Sur les critères vérifiables retenus le 30 décembre 2026, Kelio arrive en tête, avec une grille publiée dès 3,05 € HT par salarié et par mois pour 50 salariés et la gestion des horaires postés. Suivent Lucca (3,00 € HT, sans durée d'engagement), Eurécia (3,50 € HT par utilisateur pour le module Temps et activités), Asys (So'Horsys à partir de 200 € par mois), Horoquartz et Chronotime Workplace, qui ne publient pas leurs prix.
 
 </details>
 
 <details>
 <summary>Combien coûte un logiciel de gestion des temps ?</summary>
 
-Les prix relevés le 30 décembre 2026 vont de 1,10 € HT par salarié et par mois (Kelio, GTA simple, 1 000 salariés) à 7,70 € HT par utilisateur (Eurécia, portail RH et module temps, 10 utilisateurs). Lucca affiche 3,00 € HT au-delà de 100 collaborateurs. Les frais de mise en place et les pointeuses physiques s'ajoutent le plus souvent à l'abonnement.
+Les prix relevés le 30 décembre 2026 commencent à 1,10 € HT par salarié et par mois chez Kelio (GTA simple, 1 000 salariés), 3,05 € HT pour 50 salariés. Lucca affiche 3,00 € HT au-delà de 100 collaborateurs et Eurécia 3,50 € HT par utilisateur pour son module Temps et activités (10 utilisateurs). Les frais de mise en place et les pointeuses physiques s'ajoutent le plus souvent à l'abonnement.
 
 </details>
 

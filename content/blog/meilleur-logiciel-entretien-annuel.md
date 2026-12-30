@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel d'entretien annuel ?"
 translationKey: "article-meilleur-logiciel-entretien-annuel"
 date: 2026-12-11T10:45:00+01:00
-lastmod: 2026-12-13T22:19:00+01:00
+lastmod: 2026-12-30T19:00:00+01:00
 description: "Meilleur logiciel entretien annuel : Lucca, Eurécia, PayFit, Factorial, Zola et Elevo comparés sur prix, engagement et fonctions."
 categories: ["Comparatifs"]
 tags: ["logiciel entretien annuel", "entretien annuel d'évaluation", "entretien de parcours professionnel", "comparatif", "Lucca", "Zola"]
@@ -12,9 +12,9 @@ imageAlt: "Entretien à un bureau : une personne prend des notes face à un homm
 imageCredit: "Photo : Sora Shimazaki sur Pexels"
 faq:
   - question: "Quel est le meilleur logiciel d'entretien annuel ?"
-    answer: "Il n'existe pas de meilleur logiciel d'entretien annuel dans l'absolu. Sur les critères vérifiables relevés le 11 décembre 2026 (prix publié, engagement, fonctions annoncées), Lucca arrive en tête : son module Performance coûte 3,97 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, et rappelle les entretiens de parcours professionnel à prévoir. Suivent Eurécia (offre Business dès 4,20 euros HT en moyenne, essai de 30 jours), PayFit (entretiens inclus dans l'offre RH+ à 32 euros HT par collaborateur plus 49 euros d'abonnement), Factorial (module Performance dans un plan sur mesure, sans prix de module publié), puis les spécialistes Zola et Elevo, qui ne publient pas de prix."
+    answer: "Il n'existe pas de meilleur logiciel d'entretien annuel dans l'absolu. Sur les critères vérifiables relevés le 11 décembre 2026 (prix publié, engagement, fonctions annoncées), Lucca arrive en tête : son module Performance coûte 3,97 euros HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, et rappelle les entretiens de parcours professionnel à prévoir. Suivent Eurécia (module Entretiens à 2,50 euros HT par utilisateur et par mois dans son simulateur, essai de 30 jours), PayFit (entretiens inclus dans l'offre RH+ à 32 euros HT par collaborateur plus 49 euros d'abonnement), Factorial (module Performance dans un plan sur mesure, sans prix de module publié), puis les spécialistes Zola et Elevo, qui ne publient pas de prix."
   - question: "Combien coûte un logiciel d'entretien annuel ?"
-    answer: "Le 11 décembre 2026, Lucca affichait 3,97 euros HT par collaborateur et par mois pour son module Performance (plus de 100 collaborateurs), Eurécia un tarif moyen à partir de 4,20 euros HT par collaborateur et par mois pour son offre Business, et PayFit 32 euros HT par collaborateur et par mois plus 49 euros d'abonnement pour l'offre RH+, qui comprend la paie. Factorial, Zola et Elevo ne publient pas le prix de leur module d'entretiens."
+    answer: "Le 11 décembre 2026, Lucca affichait 3,97 euros HT par collaborateur et par mois pour son module Performance (plus de 100 collaborateurs) et PayFit 32 euros HT par collaborateur et par mois plus 49 euros d'abonnement pour l'offre RH+, qui comprend la paie. Eurécia affiche 2,50 euros HT par utilisateur et par mois pour son module Entretiens dans son simulateur, pour 10 utilisateurs (relevé du 30 décembre 2026). Factorial, Zola et Elevo ne publient pas le prix de leur module d'entretiens."
   - question: "L'entretien annuel d'évaluation est-il obligatoire ?"
     answer: "Non. Selon Service-Public, l'employeur peut mettre en place des entretiens d'évaluation dans le cadre de son pouvoir de direction, mais ce n'est pas une obligation, sauf si la convention collective l'impose. L'entretien de parcours professionnel, lui, est obligatoire : dans la première année suivant l'embauche, puis tous les 4 ans, avec un état des lieux récapitulatif tous les 8 ans."
   - question: "Un logiciel d'entretien annuel gère-t-il aussi l'entretien de parcours professionnel ?"
@@ -24,17 +24,17 @@ faq:
 > **En bref :**
 > 1. Ce comparatif classe 6 **logiciels d'entretien annuel** sur des critères vérifiables relevés le 11 décembre 2026 : Lucca, Eurécia, PayFit, Factorial, Zola et Elevo.
 > 2. Lucca arrive en tête : module Performance à 3,97 € HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, avec rappel des entretiens de parcours professionnel et export du bilan à 8 ans.
-> 3. Eurécia (offre Business dès 4,20 € HT en moyenne, essai gratuit de 30 jours) et PayFit (entretiens inclus dans l'offre RH+, 32 € HT par collaborateur plus 49 € d'abonnement mensuel) suivent. Factorial propose un module Performance dans un plan sur mesure, sans prix de module publié.
+> 3. Eurécia (module Entretiens à 2,50 € HT par utilisateur et par mois, essai gratuit de 30 jours) et PayFit (entretiens inclus dans l'offre RH+, 32 € HT par collaborateur plus 49 € d'abonnement mensuel) suivent. Factorial propose un module Performance dans un plan sur mesure, sans prix de module publié.
 > 4. Zola et Elevo, spécialistes de la gestion des talents, ne publient pas leurs prix. Zola affiche la certification ISO 27001 et un hébergement des données en France.
 
 ## Tableau comparatif des meilleurs logiciels d'entretien annuel
 
-Les informations ci-dessous ont été relevées le 11 décembre 2026 sur les pages publiques des éditeurs. La mention « non publié » signale une information absente des pages consultées.
+Les informations ci-dessous ont été relevées le 11 décembre 2026 sur les pages publiques des éditeurs. La mention « non publié » signale une information absente des pages consultées. Le prix d'Eurécia a été relevé le 30 décembre 2026.
 
 | Rang | Logiciel | Type | Prix publié | Essai ou engagement | Fonctions annoncées |
 |---|---|---|---|---|---|
 | 1 | Lucca | SIRH modulaire | 3,97 € HT par collaborateur et par mois (module Performance, plus de 100 collaborateurs) | Sans durée d'engagement | Campagnes, objectifs, compétences, rappel des entretiens de parcours professionnel, export du bilan à 8 ans |
-| 2 | Eurécia | SIRH complet | Dès 4,20 € HT par collaborateur et par mois en moyenne (offre Business, 11 à 500 collaborateurs) | Essai gratuit de 30 jours sans engagement | Planification, auto-évaluation, questionnaires par métier, besoins de formation |
+| 2 | Eurécia | SIRH complet | 2,50 € HT par utilisateur et par mois (module Entretiens, simulateur pour 10 utilisateurs) | Essai gratuit de 30 jours sans engagement | Planification, auto-évaluation, questionnaires par métier, besoins de formation |
 | 3 | PayFit | Paie et RH | 32 € HT par collaborateur et par mois plus 49 € d'abonnement (offre RH+) | Sans engagement | Campagnes d'entretiens, objectifs, échanges individuels, feedback 360 |
 | 4 | Factorial | SIRH complet | Plan sur mesure, prix du module Performance non publié | Non précisé pour ce module | Évaluations 180 et 360, objectifs, comptes rendus signés, synthèses par IA |
 | 5 | Zola | Spécialiste talents | Non publié (devis) | Non publié | Tous types d'entretiens, objectifs, modèles mis à jour, ISO 27001, données en France |
@@ -82,12 +82,12 @@ Eurécia propose un module Entretiens au sein de sa plateforme RH. Selon sa page
 - la préparation : auto-évaluation et questionnaires personnalisables par métier ;
 - la restitution au service RH et la visibilité sur les besoins en formation détectés.
 
-Sur la page de tarifs, l'offre Business (11 à 500 collaborateurs) affiche un tarif moyen à partir de 4,20 € HT par collaborateur et par mois, dégressif selon le nombre de collaborateurs. Le simulateur de la page liste les entretiens comme un module à ajouter au Portail RH, mais n'affiche pas leur prix sans sélection.
+Sur la page de tarifs, l'offre Business (11 à 500 collaborateurs) affiche un tarif moyen à partir de 4,20 € HT par collaborateur et par mois, dégressif selon le nombre de collaborateurs. Ce montant correspond au portail RH seul. Dans le simulateur, le module Entretiens coûte 2,50 € HT par utilisateur et par mois pour 10 utilisateurs, et peut être sélectionné sans le portail RH. Les modules Objectifs et Compétences sont affichés au même prix (relevé du 30 décembre 2026).
 
 L'essai gratuit dure 30 jours et la page le dit « 100 % sans engagement ». Plus de détails dans l'[avis sur Eurécia]({{< relref "avis-eurecia.md" >}}).
 
 - **Point fort** : essai de 30 jours, entretiens reliés aux autres modules (compétences, formation).
-- **Limite** : prix du module Entretiens non affiché directement.
+- **Limite** : prix du module Entretiens visible seulement dans le simulateur, à titre estimatif.
 
 ### 3. PayFit, les entretiens dans l'offre RH+
 
@@ -168,7 +168,7 @@ Avant de signer, plusieurs points méritent d'être vérifiés : le prix réel d
 ## Limites de ce comparatif
 
 - **Aucun test** : les fonctions décrites sont celles que les éditeurs annoncent.
-- **Prix partiels** : Lucca n'affiche qu'une taille d'entreprise, Eurécia un tarif moyen, et trois éditeurs ne publient pas le prix de leur module.
+- **Prix partiels** : Lucca n'affiche qu'une taille d'entreprise, Eurécia un prix estimatif dans son simulateur, et trois éditeurs ne publient pas le prix de leur module.
 - **Périmètre** : d'autres logiciels proposent des entretiens. Ils ne sont pas retenus ici, faute de relevé sur ce point pendant la préparation de ce comparatif.
 
 ## Questions fréquentes
@@ -176,14 +176,14 @@ Avant de signer, plusieurs points méritent d'être vérifiés : le prix réel d
 <details>
 <summary>Quel est le meilleur logiciel d'entretien annuel ?</summary>
 
-Il n'existe pas de meilleur logiciel d'entretien annuel dans l'absolu. Sur les critères vérifiables relevés le 11 décembre 2026 (prix publié, engagement, fonctions annoncées), Lucca arrive en tête : son module Performance coûte 3,97 € HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, et rappelle les entretiens de parcours professionnel à prévoir. Suivent Eurécia (offre Business dès 4,20 € HT en moyenne, essai de 30 jours), PayFit (entretiens inclus dans l'offre RH+ à 32 € HT par collaborateur plus 49 € d'abonnement), Factorial (module Performance dans un plan sur mesure, sans prix de module publié), puis les spécialistes Zola et Elevo, qui ne publient pas de prix.
+Il n'existe pas de meilleur logiciel d'entretien annuel dans l'absolu. Sur les critères vérifiables relevés le 11 décembre 2026 (prix publié, engagement, fonctions annoncées), Lucca arrive en tête : son module Performance coûte 3,97 € HT par collaborateur et par mois au-delà de 100 collaborateurs, sans durée d'engagement, et rappelle les entretiens de parcours professionnel à prévoir. Suivent Eurécia (module Entretiens à 2,50 € HT par utilisateur et par mois dans son simulateur, essai de 30 jours), PayFit (entretiens inclus dans l'offre RH+ à 32 € HT par collaborateur plus 49 € d'abonnement), Factorial (module Performance dans un plan sur mesure, sans prix de module publié), puis les spécialistes Zola et Elevo, qui ne publient pas de prix.
 
 </details>
 
 <details>
 <summary>Combien coûte un logiciel d'entretien annuel ?</summary>
 
-Le 11 décembre 2026, Lucca affichait 3,97 € HT par collaborateur et par mois pour son module Performance (plus de 100 collaborateurs), Eurécia un tarif moyen à partir de 4,20 € HT par collaborateur et par mois pour son offre Business, et PayFit 32 € HT par collaborateur et par mois plus 49 € d'abonnement pour l'offre RH+, qui comprend la paie. Factorial, Zola et Elevo ne publient pas le prix de leur module d'entretiens.
+Le 11 décembre 2026, Lucca affichait 3,97 € HT par collaborateur et par mois pour son module Performance (plus de 100 collaborateurs) et PayFit 32 € HT par collaborateur et par mois plus 49 € d'abonnement pour l'offre RH+, qui comprend la paie. Eurécia affiche 2,50 € HT par utilisateur et par mois pour son module Entretiens dans son simulateur, pour 10 utilisateurs (relevé du 30 décembre 2026). Factorial, Zola et Elevo ne publient pas le prix de leur module d'entretiens.
 
 </details>
 
@@ -204,7 +204,7 @@ Les six éditeurs comparés annoncent gérer plusieurs types d'entretiens. Lucca
 ## Sources
 
 - Lucca, [Tarifs](https://www.lucca.fr/tarifs/) et [Logiciel de gestion des entretiens professionnels](https://www.lucca.fr/gestion-rh/entretiens), pages consultées le 11 décembre 2026.
-- Eurécia, [Offres et tarifs](https://www.eurecia.com/tarifs) et [Logiciel de gestion des entretiens](https://www.eurecia.com/logiciel-entretien-individuel), pages consultées le 11 décembre 2026.
+- Eurécia, [Offres et tarifs](https://www.eurecia.com/tarifs) et [Logiciel de gestion des entretiens](https://www.eurecia.com/logiciel-entretien-individuel), pages consultées le 11 décembre 2026, prix du module relevé le 30 décembre 2026.
 - PayFit, [Nos offres](https://payfit.com/fr/nos-offres/), page consultée le 11 décembre 2026.
 - Factorial, [Tarifs](https://factorial.fr/tarifs) et [Logiciel d'entretien professionnel](https://factorial.fr/gestion-des-performances), pages consultées le 11 décembre 2026.
 - Zola, [Logiciel entretien annuel](https://www.zola.fr/module/logiciel-entretien-annuel), page consultée le 11 décembre 2026.
