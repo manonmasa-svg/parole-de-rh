@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel CSE ?"
 translationKey: "article-meilleur-logiciel-cse"
 date: 2026-12-23T08:00:00+01:00
-lastmod: 2026-12-23T08:00:00+01:00
+lastmod: 2026-12-31T08:00:00+01:00
 description: "Meilleur logiciel CSE : Happy-Compta, Kalidea, Leeto, Edenred, HappyPal et Swile comparés sur les prix, la comptabilité et la billetterie."
 categories: ["Comparatifs"]
 tags: ["logiciel CSE", "comité social et économique", "comptabilité CSE", "billetterie CSE", "comparatif"]
@@ -169,6 +169,8 @@ Le bon choix dépend surtout du budget et des avantages que le comité veut prop
 Ces outils contiennent des informations sur les salariés et parfois sur leur famille. Les règles sur les [données personnelles dans un logiciel RH]({{< relref "logiciel-rh-donnees-personnelles-rgpd.md" >}}) donnent les points à vérifier : durée de conservation, accès et sous-traitance.
 
 Le logiciel du CSE reste distinct de celui de l'employeur. Pour les congés, la paie ou les dossiers du personnel, le comparatif du [meilleur logiciel RH]({{< relref "meilleur-logiciel-rh.md" >}}) présente d'autres outils.
+
+{{< des-parution "/blog/gepp-gpec-definition" >}}Le rôle du comité dépasse aussi la gestion de ses budgets. Il est notamment consulté sur les orientations stratégiques de l'entreprise, y compris sur l'évolution des emplois et des compétences. La définition de la [GEPP, l'ancienne GPEC](LIEN) détaille ce rôle.{{< /des-parution >}}
 
 ## Limites de ce comparatif
 

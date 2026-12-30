@@ -2,7 +2,7 @@
 title: "Career path review in France: rules and frequency"
 translationKey: "article-entretien-parcours-professionnel"
 date: 2026-10-04T16:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-31T08:00:00+01:00
 description: "Career path review (entretien de parcours professionnel): who is covered, the 4-year frequency, content and employer penalties."
 categories: ["Management"]
 tags: ["career path review", "professional review", "training", "employer duties"]
@@ -44,6 +44,8 @@ The review covers:
 - career development advice (conseil en évolution professionnelle, CEP).
 
 It does not assess the employee's work, which is the purpose of the annual appraisal.
+
+{{< des-parution "/blog/gepp-gpec-france-definition" >}}These discussions also help the company identify available skills and future needs. They feed into [GEPP (formerly GPEC)](LIEN), the French approach to planning jobs and career paths.{{< /des-parution >}}
 
 ## The required frequency
 

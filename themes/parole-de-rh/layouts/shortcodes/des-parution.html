@@ -1,0 +1,7 @@
+{{- /* Texte affiche seulement quand l article cible est publie. LIEN est remplace par son adresse.
+       Usage : {{< des-parution "/blog/mon-article" >}}Phrase avec [ancre](LIEN).{{< /des-parution >}} */ -}}
+{{- $texte := .Inner -}}
+{{- $page := .Page -}}
+{{- with site.GetPage (.Get 0) -}}
+<p>{{ replace $texte "LIEN" .RelPermalink | $page.RenderString }}</p>
+{{- end -}}

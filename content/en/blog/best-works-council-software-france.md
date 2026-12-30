@@ -2,7 +2,7 @@
 title: "What is the best works council (CSE) software in France?"
 translationKey: "article-meilleur-logiciel-cse"
 date: 2026-12-23T08:00:00+01:00
-lastmod: 2026-12-23T08:00:00+01:00
+lastmod: 2026-12-31T08:00:00+01:00
 description: "Best works council (CSE) software in France: Happy-Compta, Kalidea, Leeto, Edenred, HappyPal and Swile compared on price and features."
 categories: ["Comparisons"]
 tags: ["CSE software", "works council", "CSE accounting", "employee benefits", "comparison"]
@@ -169,6 +169,8 @@ The right choice mainly depends on the budget and the benefits the committee wan
 These tools contain information about employees and sometimes their families. The rules on [personal data in HR software]({{< relref "hr-software-personal-data-gdpr.md" >}}) set out the points to check: retention period, access and subcontracting.
 
 CSE software remains separate from the employer's own tools. For leave, payroll or employee files, the comparison of the [best HR software in France]({{< relref "best-hr-software-france.md" >}}) presents other products.
+
+{{< des-parution "/blog/gepp-gpec-france-definition" >}}The committee's role also goes beyond managing its budgets. It is consulted in particular on the company's strategic direction, including changes in jobs and skills. The definition of [GEPP (formerly GPEC)](LIEN) explains this role.{{< /des-parution >}}
 
 ## Limits of this comparison
 

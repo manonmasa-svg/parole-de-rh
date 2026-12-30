@@ -2,7 +2,7 @@
 title: "Entretien de parcours professionnel : règles et périodicité"
 translationKey: "article-entretien-parcours-professionnel"
 date: 2026-10-04T16:30:00+02:00
-lastmod: 2026-10-07T12:00:00+02:00
+lastmod: 2026-12-31T08:00:00+01:00
 description: "Entretien de parcours professionnel : salariés concernés, périodicité de 4 ans, contenu et sanctions pour l'employeur."
 categories: ["Management"]
 tags: ["entretien de parcours professionnel", "entretien professionnel", "formation", "obligations employeur"]
@@ -44,6 +44,8 @@ L'entretien porte sur :
 - le conseil en évolution professionnelle (CEP).
 
 Il ne porte pas sur l'évaluation du travail, qui relève de l'entretien annuel.
+
+{{< des-parution "/blog/gepp-gpec-definition" >}}Ces échanges aident aussi l'entreprise à repérer les compétences disponibles et les besoins à venir. Ils alimentent la [GEPP, l'ancienne GPEC](LIEN), qui organise l'évolution des métiers et des parcours professionnels.{{< /des-parution >}}
 
 ## La périodicité à respecter
 
