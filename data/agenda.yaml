@@ -8,7 +8,7 @@
 # - Les echeances passees sont masquees automatiquement (au build et dans le navigateur),
 #   mais il faut les retirer d'ici et ajouter les suivantes a chaque session de travail sur le site.
 # - `page` (facultatif) : cle de data/home.yaml > pages, pour lier l'article du site qui traite le sujet.
-# - Derniere revue complete : 2026-10-07. Echeances listees a partir de decembre 2026 (demande de Manon).
+# - Derniere revue complete : 2027-01-01. Echeances listees a partir de decembre 2026 (demande de Manon).
 
 # Rappel permanent affiche en tete de l'agenda (echeance mensuelle)
 recurring:
@@ -20,32 +20,10 @@ recurring:
     en: "No later than the 5th of the following month for companies with 50 or more employees, the 15th for those with fewer than 50. If the deadline falls on a non-working day, it moves to the next working day."
   source: "Entreprendre.Service-Public"
   url: "https://entreprendre.service-public.gouv.fr/vosdroits/F34059"
-  checked: "2026-10-07"
+  checked: "2027-01-01"
   page: "dsn"
 
 events:
-  - date: "2026-12-31"
-    title:
-      fr: "Rachat de jours de RTT : fin de la période couverte"
-      en: "Buy-back of RTT days: end of the period covered"
-    text:
-      fr: "Le dispositif de rachat par l'employeur s'applique aux journées de RTT acquises entre le 1er janvier 2022 et le 31 décembre 2026."
-      en: "The employer buy-back scheme applies to RTT rest days earned between 1 January 2022 and 31 December 2026."
-    source: "Service-Public"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34151"
-    checked: "2026-10-07"
-
-  - date: "2026-12-31"
-    title:
-      fr: "Passeport de prévention : fin de la période transitoire"
-      en: "Prevention passport: end of the transitional period"
-    text:
-      fr: "Jusqu'à cette date, les employeurs ne déclarent que certaines catégories de formations en santé et sécurité au travail et disposent d'un délai de 9 mois. Ce délai sera ensuite réduit à 6 mois."
-      en: "Until this date, employers only declare certain categories of occupational health and safety training and have 9 months to do so. This period will then be reduced to 6 months."
-    source: "Entreprendre.Service-Public"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F39616"
-    checked: "2026-10-07"
-
   - date: "2027-01-01"
     title:
       fr: "Smic : hausse à Mayotte, montant inchangé ailleurs"
@@ -63,11 +41,11 @@ events:
       fr: "Cotisations du 4e trimestre 2026 : paiement trimestriel"
       en: "Q4 2026 contributions: quarterly payment"
     text:
-      fr: "Les employeurs de 1 à 9 salariés qui ont opté pour le paiement trimestriel règlent leurs cotisations le 15 du mois qui suit le trimestre."
-      en: "Employers with 1 to 9 employees who opted for quarterly payment pay their contributions on the 15th of the month following the quarter."
+      fr: "Au régime général, les employeurs de moins de 11 salariés qui ont opté pour le paiement trimestriel règlent leurs cotisations le 15 du mois qui suit le trimestre."
+      en: "Under the general scheme, employers with fewer than 11 employees who opted for quarterly payment pay their contributions on the 15th of the month following the quarter."
     source: "Entreprendre.Service-Public"
     url: "https://entreprendre.service-public.gouv.fr/vosdroits/F34059"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
 
   - date: "2027-02-28"
     title:
@@ -78,7 +56,7 @@ events:
       en: "Vouchers issued in 2026 can still be used in January and February 2027."
     source: "Service-Public"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21059"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
     page: "titres-restaurant"
 
   - date: "2027-03-01"
@@ -86,12 +64,26 @@ events:
       fr: "Index de l'égalité professionnelle : date limite de publication"
       en: "Professional equality index: publication deadline"
     text:
-      fr: "Les entreprises d'au moins 50 salariés publient leur index chaque année au plus tard le 1er mars. Les entreprises concernées déclarent au même moment les écarts de représentation parmi leurs cadres dirigeants. Le projet de loi sur la transparence des salaires prévoit de faire évoluer ce dispositif."
-      en: "Companies with at least 50 employees publish their index every year by 1 March at the latest. The companies concerned declare representation gaps among their senior executives at the same time. The pay transparency bill plans to change this scheme."
+      fr: "Les entreprises d'au moins 50 salariés publient leur index chaque année au plus tard le 1er mars. Les entreprises concernées déclarent au même moment les écarts de représentation parmi leurs cadres dirigeants. L'index est maintenu en 2027 avec des modalités de déclaration inchangées. Il sera ensuite remplacé par de nouveaux indicateurs, prévus par le projet de loi sur la transparence salariale."
+      en: "Companies with at least 50 employees publish their index every year by 1 March at the latest. The companies concerned declare representation gaps among their senior executives at the same time. The index is maintained in 2027 with unchanged reporting rules. It will then be replaced by new indicators, provided for in the pay transparency bill."
     source: "Entreprendre.Service-Public"
     url: "https://entreprendre.service-public.gouv.fr/vosdroits/F35103"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
     page: "transparence"
+
+  - date: "2027-03-31"
+    label:
+      fr: "Avant le 1er avril 2027"
+      en: "Before 1 April 2027"
+    title:
+      fr: "Passeport de prévention : premières formations à déclarer"
+      en: "Prevention passport: first training courses to declare"
+    text:
+      fr: "L'employeur déclare avant cette date les formations qu'il a dispensées et qui se sont achevées entre le 16 et le 31 mars 2026."
+      en: "Before this date, employers declare the training they delivered that ended between 16 and 31 March 2026."
+    source: "Entreprendre.Service-Public"
+    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F39616"
+    checked: "2027-01-01"
 
   - date: "2027-05-01"
     title:
@@ -102,13 +94,13 @@ events:
       en: "In all cases, paid leave is taken in the period from 1 May to 31 October each year."
     source: "Service-Public"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
     page: "conges"
 
-  - date: "2027-05-05"
+  - date: "2027-05-15"
     label:
-      fr: "Mai 2027"
-      en: "May 2027"
+      fr: "5 ou 15 mai 2027"
+      en: "5 or 15 May 2027"
     title:
       fr: "DOETH : déclaration annuelle d'emploi des travailleurs handicapés"
       en: "DOETH: annual declaration on the employment of disabled workers"
@@ -117,7 +109,7 @@ events:
       en: "The annual declaration is made in the April DSN, filed at the May deadline."
     source: "Entreprendre.Service-Public"
     url: "https://entreprendre.service-public.gouv.fr/vosdroits/F22523"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
     page: "dsn"
 
   - date: "2027-05-06"
@@ -132,7 +124,7 @@ events:
       en: "The balance of the apprenticeship tax is declared once a year in the April DSN, filed at the May deadline. Companies in Alsace-Moselle are not concerned."
     source: "Entreprendre.Service-Public"
     url: "https://entreprendre.service-public.gouv.fr/vosdroits/F22574"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
     page: "dsn"
 
   - date: "2027-05-31"
@@ -144,7 +136,7 @@ events:
       en: "The profit-sharing bonus is paid no later than the last day of the 5th month after the end of the financial year, that is 31 May for a year ending on 31 December."
     source: "Service-Public"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2141"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
 
   - date: "2027-05-31"
     title:
@@ -155,7 +147,52 @@ events:
       en: "Unless an agreement sets different dates, the period for earning leave runs from 1 June of the previous year to 31 May of the current year."
     source: "Service-Public"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258"
-    checked: "2026-10-07"
+    checked: "2027-01-01"
+    page: "conges"
+
+  - date: "2027-05-31"
+    title:
+      fr: "Intéressement : date limite de versement"
+      en: "Incentive bonus (intéressement): payment deadline"
+    text:
+      fr: "Les sommes sont versées au plus tard le dernier jour du 5e mois qui suit la clôture de l'exercice, soit le 31 mai pour un exercice clos le 31 décembre."
+      en: "Sums are paid no later than the last day of the 5th month after the end of the financial year, that is 31 May for a year ending on 31 December."
+    source: "Service-Public"
+    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2140"
+    checked: "2027-01-01"
+
+  - date: "2027-06-30"
+    title:
+      fr: "Prime de partage de la valeur : fin de l'exonération d'impôt dans les entreprises de 50 salariés ou plus"
+      en: "Value-sharing bonus: end of the tax exemption in companies with 50 or more employees"
+    text:
+      fr: "L'exonération d'impôt sur le revenu, de CSG et de CRDS s'applique, sous conditions, aux primes versées jusqu'à cette date. Dans les entreprises de moins de 50 salariés, elle court jusqu'au 31 décembre 2027."
+      en: "The exemption from income tax, CSG and CRDS applies, under conditions, to bonuses paid up to this date. In companies with fewer than 50 employees, it runs until 31 December 2027."
+    source: "Ministère de l'Économie"
+    url: "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
+    checked: "2027-01-01"
+
+  - date: "2027-07-01"
+    title:
+      fr: "Fin de contrat : l'attestation France Travail passe en ligne"
+      en: "End of contract: the France Travail certificate goes online"
+    text:
+      fr: "L'employeur n'a en principe plus à la remettre au salarié. France Travail la met à disposition sur mesdroitssociaux.gouv.fr."
+      en: "Employers no longer have to hand it to the employee, in principle. France Travail makes it available on mesdroitssociaux.gouv.fr."
+    source: "Entreprendre.Service-Public"
+    url: "https://entreprendre.service-public.gouv.fr/actualites/A19205"
+    checked: "2027-01-01"
+
+  - date: "2027-10-31"
+    title:
+      fr: "Congés payés : fin de la période légale de prise"
+      en: "Paid leave: end of the legal period for taking leave"
+    text:
+      fr: "Un congé d'au moins 12 jours ouvrables en continu doit être pris entre le 1er mai et le 31 octobre."
+      en: "At least 12 consecutive working days of leave must be taken between 1 May and 31 October."
+    source: "Service-Public"
+    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258"
+    checked: "2027-01-01"
     page: "conges"
 
   - date: "2027-12-02"
@@ -163,11 +200,11 @@ events:
       fr: "Règlement européen sur l'IA : règles des systèmes à haut risque"
       en: "EU AI Act: rules for high-risk systems"
     text:
-      fr: "Date d'application annoncée par la Commission européenne pour les systèmes à haut risque, dont les outils d'IA utilisés dans le recrutement."
-      en: "Application date announced by the European Commission for high-risk systems, including AI tools used in recruitment."
+      fr: "Les règles s'appliquent à cette date aux systèmes à haut risque de certains domaines, dont l'emploi."
+      en: "From this date, the rules apply to high-risk systems in certain areas, including employment."
     source: "Commission européenne"
     url: "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai"
-    checked: "2026-10-04"
+    checked: "2027-01-01"
     page: "ia"
 
   - date: "2028-01-01"
@@ -181,3 +218,14 @@ events:
     url: "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026"
     checked: "2026-12-28"
     page: "titres-restaurant"
+
+  - date: "2028-01-01"
+    title:
+      fr: "Nouveau modèle de bulletin de paie obligatoire"
+      en: "New payslip template becomes mandatory"
+    text:
+      fr: "Prévu au 1er janvier 2027, il a été reporté d'un an. Le modèle actuel reste utilisable jusqu'au 31 décembre 2027."
+      en: "Planned for 1 January 2027, it was postponed by one year. The current template can be used until 31 December 2027."
+    source: "Entreprendre.Service-Public"
+    url: "https://entreprendre.service-public.gouv.fr/actualites/A19192"
+    checked: "2027-01-01"
